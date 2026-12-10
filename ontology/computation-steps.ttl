@@ -1,0 +1,193 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#computation-steps> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings computation steps"@en ;
+    rdfs:comment "Step tree of Accname 1.2 section 4.3.2. Parent links follow the ordered-list nesting in the pinned edition. A total order would be false of that tree. CSS visibility used by the hidden step is a citation, not an import."@en .
+
+aam:Step-comp_init a aam:ComputationStep ;
+    rdfs:label "Initialization"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_computation a aam:ComputationStep ;
+    rdfs:label "Computation"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_hidden_not_referenced a aam:ComputationStep ;
+    rdfs:label "Hidden Not Referenced"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_computation .
+
+aam:Step-comp_labelledby a aam:ComputationStep ;
+    rdfs:label "LabelledBy"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_labelledby_reset a aam:ComputationStep ;
+    rdfs:label "LabelledBy reset"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby .
+
+aam:Step-comp_labelledby_foreach a aam:ComputationStep ;
+    rdfs:label "LabelledBy each reference"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby .
+
+aam:Step-comp_labelledby_set_current a aam:ComputationStep ;
+    rdfs:label "LabelledBy set current"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby_foreach .
+
+aam:Step-comp_labelledby_traversal a aam:ComputationStep ;
+    rdfs:label "LabelledBy Traversal"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby_foreach .
+
+aam:Step-comp_labelledby_append a aam:ComputationStep ;
+    rdfs:label "LabelledBy append"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby_foreach .
+
+aam:Step-comp_labelledby_return a aam:ComputationStep ;
+    rdfs:label "LabelledBy return"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_labelledby .
+
+aam:Step-comp_embedded_control a aam:ComputationStep ;
+    rdfs:label "Embedded Control"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_embedded_control_textbox a aam:ComputationStep ;
+    rdfs:label "Textbox"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control .
+
+aam:Step-comp_embedded_control_combobox_or_listbox a aam:ComputationStep ;
+    rdfs:label "Combobox or listbox"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control .
+
+aam:Step-comp_embedded_control_range a aam:ComputationStep ;
+    rdfs:label "Range"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control .
+
+aam:Step-comp_embedded_control_range_valuetext a aam:ComputationStep ;
+    rdfs:label "Range value text"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control_range .
+
+aam:Step-comp_embedded_control_range_valuenow a aam:ComputationStep ;
+    rdfs:label "Range value now"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control_range .
+
+aam:Step-comp_embedded_control_range_host_language_value a aam:ComputationStep ;
+    rdfs:label "Range host value"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_embedded_control_range .
+
+aam:Step-comp_label a aam:ComputationStep ;
+    rdfs:label "AriaLabel"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_host_language_label a aam:ComputationStep ;
+    rdfs:label "Host Language Label"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_name_from_content a aam:ComputationStep ;
+    rdfs:label "Name From Content"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_name_from_content_reset a aam:ComputationStep ;
+    rdfs:label "Name From Content Reset"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content .
+
+aam:Step-comp_name_from_content_pseudo_element a aam:ComputationStep ;
+    rdfs:label "Name From Generated Content"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content .
+
+aam:Step-comp_name_from_content_pseudo_element_marker a aam:ComputationStep ;
+    rdfs:label "Generated marker"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_pseudo_element .
+
+aam:Step-comp_name_from_content_pseudo_element_before a aam:ComputationStep ;
+    rdfs:label "Generated before"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_pseudo_element .
+
+aam:Step-comp_name_from_content_pseudo_element_after a aam:ComputationStep ;
+    rdfs:label "Generated after"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_pseudo_element .
+
+aam:Step-comp_name_from_content_find_child a aam:ComputationStep ;
+    rdfs:label "Determine Child Nodes"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content .
+
+aam:Step-comp_name_from_content_find_child_has_shadow_root a aam:ComputationStep ;
+    rdfs:label "Child has shadow root"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_find_child .
+
+aam:Step-comp_name_from_content_find_child_is_slot a aam:ComputationStep ;
+    rdfs:label "Child is slot"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_find_child .
+
+aam:Step-comp_name_from_content_find_child_otherwise a aam:ComputationStep ;
+    rdfs:label "Child otherwise"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_find_child .
+
+aam:Step-comp_name_from_content_for_each_child a aam:ComputationStep ;
+    rdfs:label "Name From Each Child"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content .
+
+aam:Step-comp_name_from_content_for_each_child_set_current a aam:ComputationStep ;
+    rdfs:label "Set child current"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_for_each_child .
+
+aam:Step-comp_name_from_content_for_each_child_recursion a aam:ComputationStep ;
+    rdfs:label "Recurse into child"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_for_each_child .
+
+aam:Step-comp_for_each_child_append a aam:ComputationStep ;
+    rdfs:label "Append child text"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content_for_each_child .
+
+aam:Step-comp_name_from_content_return a aam:ComputationStep ;
+    rdfs:label "Return content name"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps ;
+    aam:parentStep aam:Step-comp_name_from_content .
+
+aam:Step-comp_text_node a aam:ComputationStep ;
+    rdfs:label "Text Node"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_recursive_name_from_content a aam:ComputationStep ;
+    rdfs:label "Recursive Name From Content"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_tooltip a aam:ComputationStep ;
+    rdfs:label "Tooltip"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_append a aam:ComputationStep ;
+    rdfs:label "Append accumulated text"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+
+aam:Step-comp_complete a aam:ComputationStep ;
+    rdfs:label "Complete"@en ;
+    aam:stepOf aam:Rule-x4-3-2-computation-steps .
+

@@ -1,0 +1,80 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows used here, before these axioms.
+# CSS 2.1 is T2. Steps that consult CSS do not import https://hiltonroscoe.com/ns/gufo/css#.
+# DOM is T2. A computation step is not a DOM node.
+# The step tree is aam:parentStep. A single total order would be false: the
+# algorithm branches. No SHACL sequence is added, because the parent link
+# states the tree OWL 2 DL can state.
+
+<https://hiltonroscoe.com/ns/gufo/aam#computation> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings computation"@en ;
+    rdfs:comment "Phase P4. Name and description runs, the rule they apply, and exposure events."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+
+aam:AccessibleTextComputation a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    rdfs:label "accessible text computation"@en ;
+    skos:definition "An event in which a user agent computes an accessible text equivalent of a node."@en ;
+    rdfs:comment "Event. The user agent is not this event."@en .
+
+aam:NameComputation a owl:Class , gufo:EventType ;
+    rdfs:subClassOf aam:AccessibleTextComputation ;
+    rdfs:label "name computation"@en ;
+    skos:definition "An event in which a user agent computes an accessible name."@en ;
+    rdfs:comment "No owner axiom of aam:AccessibleTextComputation is false of this class. Every name computation computes an accessible text equivalent."@en .
+
+aam:DescriptionComputation a owl:Class , gufo:EventType ;
+    rdfs:subClassOf aam:AccessibleTextComputation ;
+    owl:disjointWith aam:NameComputation ;
+    rdfs:label "description computation"@en ;
+    skos:definition "An event in which a user agent computes an accessible description."@en ;
+    rdfs:comment "No owner axiom of aam:AccessibleTextComputation is false of this class. A description computation is not a name computation."@en .
+
+aam:ComputationRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    owl:disjointWith aam:AccessibleTextComputation ;
+    rdfs:label "computation rule"@en ;
+    skos:definition "The rule a name or description computation applies. The rule is not the run."@en ;
+    rdfs:comment "Abstract individual. Disjoint with the computation event."@en .
+
+aam:ComputationStep a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "computation step"@en ;
+    skos:definition "One step of the text-equivalent rule. Steps form a tree, not a single sequence."@en ;
+    rdfs:comment "Abstract individual. A step is not a run and not a CSS box."@en .
+
+aam:stepOf a owl:ObjectProperty ;
+    rdfs:label "step of"@en ;
+    skos:definition "The computation rule a step belongs to."@en ;
+    rdfs:domain aam:ComputationStep ;
+    rdfs:range aam:ComputationRule .
+
+aam:parentStep a owl:ObjectProperty ;
+    rdfs:label "parent step"@en ;
+    skos:definition "The step that contains this step in the algorithm tree."@en ;
+    rdfs:domain aam:ComputationStep ;
+    rdfs:range aam:ComputationStep .
+
+aam:ExposureEvent a owl:Class , gufo:EventType ;
+    rdfs:subClassOf gufo:Event ;
+    owl:disjointWith aam:MappingRule ;
+    rdfs:label "exposure event"@en ;
+    skos:definition "An event in which a user agent tells a platform accessibility API that a tree node changed."@en ;
+    rdfs:comment "Event. Disjoint with aam:MappingRule: the rule is not the notification. aam:MappingRule is declared in the mappings module; both files are in the gate union."@en .
+
+aam:EventRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    rdfs:label "event rule"@en ;
+    skos:definition "A mapping rule that states when an exposure event fires."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class. The rule is not the exposure event."@en .

@@ -1,0 +1,81 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation records. This module imports the citation vocabulary and the spine.
+# A reasoned gate does not load this file. The spine does not import it.
+# T2 records carry both edition strings. T4 records are referenced publications
+# with no modeledBy, because no ontology of that edition exists.
+
+<https://hiltonroscoe.com/ns/gufo/aam#references> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> , <https://hiltonroscoe.com/ns/gufo/citation#> ;
+    dc:title "gUFO-Accessibility API Mappings citations"@en ;
+    rdfs:comment "Bookkeeping for editions this family cites and does not import."@en .
+
+aam:citedHtmlStandard a markup:ReferencedPublication ;
+    rdfs:label "HTML Standard"@en ;
+    cit:citedEdition "HTML Standard, the living standard cited by HTML Accessibility API Mappings 1.0, Working Draft 26 October 2026" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/html#> .
+
+<https://hiltonroscoe.com/ns/gufo/html#> cit:modeledEdition "HTML5, W3C Recommendation, 28 October 2014" .
+
+aam:citedDomStandard a markup:ReferencedPublication ;
+    rdfs:label "DOM Standard"@en ;
+    cit:citedEdition "DOM Standard, the living standard cited by Accessible Name and Description Computation 1.2, Working Draft 4 November 2026" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/dom#> .
+
+<https://hiltonroscoe.com/ns/gufo/dom#> cit:modeledEdition "DOM Standard Review Draft, 15 June 2020" .
+
+aam:citedCss21 a markup:ReferencedPublication ;
+    rdfs:label "CSS 2.1"@en ;
+    cit:citedEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1) Specification, cited by Accessible Name and Description Computation 1.2, Working Draft 4 November 2026" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/css#> .
+
+<https://hiltonroscoe.com/ns/gufo/css#> cit:modeledEdition "Cascading Style Sheets Level 2 Revision 1 (CSS 2.1), W3C Recommendation 07 June 2011, edited in place 12 April 2016 and 07 December 2021" .
+
+aam:citedAria12 a markup:ReferencedPublication ;
+    rdfs:label "WAI-ARIA 1.2"@en ;
+    rdfs:comment "T4. No ontology declares classes for the Recommendation of 6 June 2023."@en .
+
+aam:citedAria11 a markup:ReferencedPublication ;
+    rdfs:label "WAI-ARIA 1.1"@en ;
+    rdfs:comment "T4. No ontology of the Recommendation of 14 December 2017."@en .
+
+aam:citedAria10 a markup:ReferencedPublication ;
+    rdfs:label "WAI-ARIA 1.0"@en ;
+    rdfs:comment "T4. No ontology of the Recommendation of 20 March 2014."@en .
+
+aam:citedRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    rdfs:comment "T4. No ontology of the key-word RFC."@en .
+
+aam:citedRfc8174 a markup:ReferencedPublication ;
+    rdfs:label "RFC 8174"@en ;
+    rdfs:comment "T4. No ontology of the case-sensitivity RFC."@en .
+
+aam:citedInfra a markup:ReferencedPublication ;
+    rdfs:label "Infra Standard"@en ;
+    rdfs:comment "T4. No ontology of the WHATWG Infra Standard."@en .
+
+aam:citedIAccessible2 a markup:ReferencedPublication ;
+    rdfs:label "IAccessible2"@en ;
+    rdfs:comment "T4. No ontology of IAccessible2. The mapping target is aam:iaccessible2."@en .
+
+aam:citedMsaa a markup:ReferencedPublication ;
+    rdfs:label "MSAA"@en ;
+    rdfs:comment "T4. No ontology of Microsoft Active Accessibility."@en .
+
+aam:citedUia a markup:ReferencedPublication ;
+    rdfs:label "UI Automation"@en ;
+    rdfs:comment "T4. No ontology of UI Automation."@en .
+
+aam:citedAtk a markup:ReferencedPublication ;
+    rdfs:label "ATK"@en ;
+    rdfs:comment "T4. No ontology of ATK or AT-SPI."@en .
+
+aam:citedAxApi a markup:ReferencedPublication ;
+    rdfs:label "AX API"@en ;
+    rdfs:comment "T4. No ontology of the Apple accessibility API."@en .

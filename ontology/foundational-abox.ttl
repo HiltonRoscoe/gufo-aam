@@ -1,0 +1,8 @@
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#foundational-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> , <http://purl.org/nemo/gufo#> ;
+    dc:title "gUFO-Accessibility API Mappings spine examples"@en ;
+    rdfs:comment "Phase 1 A-box. Domain individuals live in the later A-box files. This file stays empty of domain individuals."@en .

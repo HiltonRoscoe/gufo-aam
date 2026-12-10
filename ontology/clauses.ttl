@@ -1,0 +1,5793 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#clauses> a owl:Ontology ;
+    dc:title "gUFO-Accessibility API Mappings clause manifest"@en ;
+    rdfs:comment "Leaf-clause enumeration. Numbers and headings only. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology. A repeated HTML id is prefixed with its file name."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+cov:isLeaf a owl:DatatypeProperty .
+cov:owningPhase a owl:DatatypeProperty .
+cov:Clause a owl:Class .
+
+aam:Clause-accname-1-1-title a cov:Clause ;
+    cov:clauseNumber "accname-1.1#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label "Accessible Name and Description Computation 1.1"@en .
+
+aam:Clause-w3c-recommendation-18-december-2018 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-18-december-2018" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "          W3C  Recommendation          18 December 2018        "@en .
+
+aam:Clause-accname-1-1-abstract a cov:Clause ;
+    cov:clauseNumber "accname-1.1#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-accname-1-1-sotd a cov:Clause ;
+    cov:clauseNumber "accname-1.1#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-accname-1-1-table-of-contents a cov:Clause ;
+    cov:clauseNumber "accname-1.1#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-accname-1-1-x1-introduction a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x1-introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction  "@en .
+
+aam:Clause-accname-1-1-x2-conformance a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x2-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance  "@en .
+
+aam:Clause-accname-1-1-x2-1-rfc-2119-keywords a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x2-1-rfc-2119-keywords" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.1  RFC-2119 Keywords  "@en .
+
+aam:Clause-accname-1-1-x2-2-normative-and-informative-sections a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x2-2-normative-and-informative-sections" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.2  Normative and Informative Sections  "@en .
+
+aam:Clause-accname-1-1-x3-important-terms a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x3-important-terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 3.  Important Terms  "@en .
+
+aam:Clause-accname-1-1-x4-name-and-description a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x4-name-and-description" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.  Name and Description  "@en .
+
+aam:Clause-accname-1-1-x4-1-name-computation a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x4-1-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1  Name Computation  "@en .
+
+aam:Clause-accname-1-1-x4-2-description-computation a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x4-2-description-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.2  Description Computation  "@en .
+
+aam:Clause-x4-3-accessible-name-and-description-computation a cov:Clause ;
+    cov:clauseNumber "x4-3-accessible-name-and-description-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.3  Accessible Name and Description Computation  "@en .
+
+aam:Clause-accname-1-1-x4-3-1-terminology a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x4-3-1-terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.3.1  Terminology  "@en .
+
+aam:Clause-accname-1-1-x5-accessible-name-and-description-mapping a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x5-accessible-name-and-description-mapping" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.  Accessible Name and Description Mapping  "@en .
+
+aam:Clause-accname-1-1-x6-appendices a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x6-appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Appendices  "@en .
+
+aam:Clause-accname-1-1-x6-1-change-log a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x6-1-change-log" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1  Change Log  "@en .
+
+aam:Clause-accname-1-1-x6-1-1-substantive-changes-since-the-last-public-working-draft a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x6-1-1-substantive-changes-since-the-last-public-working-draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1.1  Substantive changes since the  last public working draft   "@en .
+
+aam:Clause-x6-1-2-other-substantive-changes-since-the-wai-aria-1-0-user-agent-implementation-guide-recommendation a cov:Clause ;
+    cov:clauseNumber "x6-1-2-other-substantive-changes-since-the-wai-aria-1-0-user-agent-implementation-guide-recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1.2  Other substantive changes since the   WAI-ARIA  1.0 User Agent Implementation Guide Recommendation   "@en .
+
+aam:Clause-accname-1-1-x6-2-acknowledgments a cov:Clause ;
+    cov:clauseNumber "accname-1.1#x6-2-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2  Acknowledgments  "@en .
+
+aam:Clause-x6-2-1-participants-active-in-the-aria-wg-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "x6-2-1-participants-active-in-the-aria-wg-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2.1  Participants active in the ARIA WG at the time of publication  "@en .
+
+aam:Clause-x6-2-2-other-aria-contributors-commenters-and-previously-active-participants a cov:Clause ;
+    cov:clauseNumber "x6-2-2-other-aria-contributors-commenters-and-previously-active-participants" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2.2  Other ARIA contributors, commenters, and previously active participants  "@en .
+
+aam:Clause-x6-2-3-enabling-funders a cov:Clause ;
+    cov:clauseNumber "x6-2-3-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2.3  Enabling funders  "@en .
+
+aam:Clause-accname-1-1-a-references a cov:Clause ;
+    cov:clauseNumber "accname-1.1#a-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  References  "@en .
+
+aam:Clause-accname-1-1-a-1-normative-references a cov:Clause ;
+    cov:clauseNumber "accname-1.1#a-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Normative references  "@en .
+
+aam:Clause-accname-1-1-a-2-informative-references a cov:Clause ;
+    cov:clauseNumber "accname-1.1#a-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Informative references  "@en .
+
+aam:Clause-accname-1-2-title a cov:Clause ;
+    cov:clauseNumber "accname-1.2#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label "Accessible Name and Description Computation 1.2"@en .
+
+aam:Clause-accname-1-2-abstract a cov:Clause ;
+    cov:clauseNumber "accname-1.2#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-accname-1-2-sotd a cov:Clause ;
+    cov:clauseNumber "accname-1.2#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-accname-1-2-table-of-contents a cov:Clause ;
+    cov:clauseNumber "accname-1.2#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-accname-1-2-x1-introduction a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x1-introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction"@en .
+
+aam:Clause-x2-important-terms a cov:Clause ;
+    cov:clauseNumber "x2-important-terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Important Terms"@en .
+
+aam:Clause-x3-conformance a cov:Clause ;
+    cov:clauseNumber "x3-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 3.  Conformance"@en .
+
+aam:Clause-accname-1-2-x4-name-and-description a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x4-name-and-description" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.  Name and Description"@en .
+
+aam:Clause-accname-1-2-x4-1-name-computation a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x4-1-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1  Name Computation"@en .
+
+aam:Clause-accname-1-2-x4-2-description-computation a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x4-2-description-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.2  Description Computation"@en .
+
+aam:Clause-x4-3-text-equivalent-computation a cov:Clause ;
+    cov:clauseNumber "x4-3-text-equivalent-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.3  Text Equivalent Computation"@en .
+
+aam:Clause-accname-1-2-x4-3-1-terminology a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x4-3-1-terminology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.3.1  Terminology"@en .
+
+aam:Clause-x4-3-2-computation-steps a cov:Clause ;
+    cov:clauseNumber "x4-3-2-computation-steps" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.3.2  Computation steps"@en .
+
+aam:Clause-accname-1-2-x5-accessible-name-and-description-mapping a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x5-accessible-name-and-description-mapping" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.  Accessible Name and Description Mapping"@en .
+
+aam:Clause-accname-1-2-x6-appendices a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x6-appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Appendices"@en .
+
+aam:Clause-accname-1-2-x6-1-change-log a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x6-1-change-log" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1  Change Log"@en .
+
+aam:Clause-accname-1-2-x6-1-1-substantive-changes-since-the-last-public-working-draft a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x6-1-1-substantive-changes-since-the-last-public-working-draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1.1  Substantive changes since the last public working draft"@en .
+
+aam:Clause-x6-1-2-substantive-changes-since-the-accessible-name-and-description-computation-1-1-recommendation a cov:Clause ;
+    cov:clauseNumber "x6-1-2-substantive-changes-since-the-accessible-name-and-description-computation-1-1-recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 6.1.2  Substantive changes since the  Accessible Name and Description Computation 1.1 Recommendation "@en .
+
+aam:Clause-accname-1-2-x6-2-acknowledgments a cov:Clause ;
+    cov:clauseNumber "accname-1.2#x6-2-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2  Acknowledgments"@en .
+
+aam:Clause-x6-2-1-aria-wg-participants-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "x6-2-1-aria-wg-participants-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2.1  ARIA WG participants at the time of publication"@en .
+
+aam:Clause-x6-2-2-enabling-funders a cov:Clause ;
+    cov:clauseNumber "x6-2-2-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2.2  Enabling funders"@en .
+
+aam:Clause-accname-1-2-a-references a cov:Clause ;
+    cov:clauseNumber "accname-1.2#a-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  References"@en .
+
+aam:Clause-accname-1-2-a-1-normative-references a cov:Clause ;
+    cov:clauseNumber "accname-1.2#a-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Normative references"@en .
+
+aam:Clause-accname-1-2-a-2-informative-references a cov:Clause ;
+    cov:clauseNumber "accname-1.2#a-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Informative references"@en .
+
+aam:Clause-core-aam-1-1-title a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Core Accessibility  API  Mappings 1.1"@en .
+
+aam:Clause-w3c-recommendation-14-december-2017 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-14-december-2017" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " W3C  Recommendation  14 December 2017 &nbsp;"@en .
+
+aam:Clause-abstract-0 a cov:Clause ;
+    cov:clauseNumber "abstract-0" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-status-of-this-document a cov:Clause ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-core-aam-1-1-table-of-contents a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents&nbsp;"@en .
+
+aam:Clause-core-aam-1-1-x1-introduction a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x1-introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-x1-1-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x1-1-accessibility-apis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.1  Accessibility  APIs  &nbsp;   §   "@en .
+
+aam:Clause-x1-2-the-accessibility-tree-and-the-dom-tree a cov:Clause ;
+    cov:clauseNumber "x1-2-the-accessibility-tree-and-the-dom-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2  The Accessibility Tree and the  DOM  Tree&nbsp;   §   "@en .
+
+aam:Clause-x1-3-comparing-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x1-3-comparing-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.3  Comparing Accessibility  APIs &nbsp;   §   "@en .
+
+aam:Clause-x1-3-1-atk-at-spi a cov:Clause ;
+    cov:clauseNumber "x1-3-1-atk-at-spi" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.3.1   ATK / AT-SPI &nbsp;   §   "@en .
+
+aam:Clause-x1-3-2-uia-ui-automation a cov:Clause ;
+    cov:clauseNumber "x1-3-2-uia-ui-automation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.3.2   UIA  ( UI  Automation)&nbsp;   §   "@en .
+
+aam:Clause-x1-3-3-accessible-names-and-descriptions a cov:Clause ;
+    cov:clauseNumber "x1-3-3-accessible-names-and-descriptions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 1.3.3  Accessible Names and Descriptions&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-x2-conformance a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x2-conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-x2-1-rfc-2119-keywords a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x2-1-rfc-2119-keywords" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.1  RFC-2119 Keywords&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-x2-2-normative-and-informative-sections a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x2-2-normative-and-informative-sections" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.2  Normative and Informative Sections&nbsp;   §   "@en .
+
+aam:Clause-x2-3-features-deprecated-in-wai-aria a cov:Clause ;
+    cov:clauseNumber "x2-3-features-deprecated-in-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.3  Features Deprecated in  WAI-ARIA &nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-x3-important-terms a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#x3-important-terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 3.  Important Terms&nbsp;   §   "@en .
+
+aam:Clause-x4-supporting-keyboard-navigation a cov:Clause ;
+    cov:clauseNumber "x4-supporting-keyboard-navigation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.  Supporting Keyboard Navigation&nbsp;   §   "@en .
+
+aam:Clause-x4-1-focus-states-and-events-table a cov:Clause ;
+    cov:clauseNumber "x4-1-focus-states-and-events-table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1  Focus States and Events Table&nbsp;   §   "@en .
+
+aam:Clause-x4-2-controlling-focus-with-tabindex a cov:Clause ;
+    cov:clauseNumber "x4-2-controlling-focus-with-tabindex" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.2  Controlling focus with  tabindex &nbsp;   §   "@en .
+
+aam:Clause-x4-3-controlling-focus-with-aria-activedescendant a cov:Clause ;
+    cov:clauseNumber "x4-3-controlling-focus-with-aria-activedescendant" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.3  Controlling focus with  aria-activedescendant &nbsp;   §   "@en .
+
+aam:Clause-x4-4-handling-focus-changes-from-the-assistive-technology a cov:Clause ;
+    cov:clauseNumber "x4-4-handling-focus-changes-from-the-assistive-technology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.4  Handling focus changes from the Assistive Technology&nbsp;   §   "@en .
+
+aam:Clause-x5-mapping-wai-aria-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x5-mapping-wai-aria-to-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.  Mapping  WAI-ARIA  to Accessibility  APIs &nbsp;   §   "@en .
+
+aam:Clause-x5-1-general-rules-for-exposing-wai-aria-semantics a cov:Clause ;
+    cov:clauseNumber "x5-1-general-rules-for-exposing-wai-aria-semantics" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.1  General rules for exposing  WAI-ARIA  semantics&nbsp;   §   "@en .
+
+aam:Clause-x5-1-1-excluding-elements-from-the-accessibility-tree a cov:Clause ;
+    cov:clauseNumber "x5-1-1-excluding-elements-from-the-accessibility-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.1.1  Excluding Elements from the Accessibility Tree&nbsp;   §   "@en .
+
+aam:Clause-x5-1-2-including-elements-in-the-accessibility-tree a cov:Clause ;
+    cov:clauseNumber "x5-1-2-including-elements-in-the-accessibility-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.1.2  Including Elements in the Accessibility Tree&nbsp;   §   "@en .
+
+aam:Clause-x5-1-3-notification-of-state-changes a cov:Clause ;
+    cov:clauseNumber "x5-1-3-notification-of-state-changes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.1.3  Notification of State Changes&nbsp;   §   "@en .
+
+aam:Clause-x5-2-conflicts-between-native-markup-semantics-and-wai-aria a cov:Clause ;
+    cov:clauseNumber "x5-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2  Conflicts between native markup semantics and  WAI-ARIA &nbsp;   §   "@en .
+
+aam:Clause-x5-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a cov:Clause ;
+    cov:clauseNumber "x5-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.3  Exposing attributes that do not directly map to accessibility  API  properties&nbsp;   §   "@en .
+
+aam:Clause-x5-4-role-mapping a cov:Clause ;
+    cov:clauseNumber "x5-4-role-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.4  Role mapping&nbsp;   §   "@en .
+
+aam:Clause-x5-4-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x5-4-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.4.1  General rules&nbsp;   §   "@en .
+
+aam:Clause-x5-4-2-role-mapping-table a cov:Clause ;
+    cov:clauseNumber "x5-4-2-role-mapping-table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.4.2  Role Mapping Table&nbsp;   §   "@en .
+
+aam:Clause-x5-5-state-and-property-mapping a cov:Clause ;
+    cov:clauseNumber "x5-5-state-and-property-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.5  State and Property Mapping&nbsp;   §   "@en .
+
+aam:Clause-x5-5-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x5-5-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.5.1  General rules&nbsp;   §   "@en .
+
+aam:Clause-x5-5-2-state-and-property-mapping-table a cov:Clause ;
+    cov:clauseNumber "x5-5-2-state-and-property-mapping-table" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.5.2  State and Property Mapping Table&nbsp;   §   "@en .
+
+aam:Clause-x5-5-2-1-not-mapped a cov:Clause ;
+    cov:clauseNumber "x5-5-2-1-not-mapped" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.5.2.1  Not Mapped&nbsp;   §   "@en .
+
+aam:Clause-x5-6-special-processing-requiring-additional-computation a cov:Clause ;
+    cov:clauseNumber "x5-6-special-processing-requiring-additional-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.6  Special Processing Requiring Additional Computation&nbsp;   §   "@en .
+
+aam:Clause-x5-6-1-name-and-description a cov:Clause ;
+    cov:clauseNumber "x5-6-1-name-and-description" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.6.1  Name and Description&nbsp;   §   "@en .
+
+aam:Clause-x5-6-2-widget-values a cov:Clause ;
+    cov:clauseNumber "x5-6-2-widget-values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.2  Widget Values&nbsp;   §   "@en .
+
+aam:Clause-x5-6-3-relations a cov:Clause ;
+    cov:clauseNumber "x5-6-3-relations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.3  Relations&nbsp;   §   "@en .
+
+aam:Clause-x5-6-3-1-id-reference-error-processing a cov:Clause ;
+    cov:clauseNumber "x5-6-3-1-id-reference-error-processing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.3.1  ID Reference Error Processing&nbsp;   §   "@en .
+
+aam:Clause-x5-6-3-2-reverse-relations a cov:Clause ;
+    cov:clauseNumber "x5-6-3-2-reverse-relations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.3.2  Reverse Relations&nbsp;   §   "@en .
+
+aam:Clause-x5-6-3-3-implied-reverse-relations a cov:Clause ;
+    cov:clauseNumber "x5-6-3-3-implied-reverse-relations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.3.3  Implied reverse relations&nbsp;   §   "@en .
+
+aam:Clause-x5-6-4-group-position a cov:Clause ;
+    cov:clauseNumber "x5-6-4-group-position" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.6.4  Group Position&nbsp;   §   "@en .
+
+aam:Clause-x5-7-actions a cov:Clause ;
+    cov:clauseNumber "x5-7-actions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.7  Actions&nbsp;   §   "@en .
+
+aam:Clause-x5-8-events a cov:Clause ;
+    cov:clauseNumber "x5-8-events" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.8  Events&nbsp;   §   "@en .
+
+aam:Clause-x5-8-1-state-and-property-change-events a cov:Clause ;
+    cov:clauseNumber "x5-8-1-state-and-property-change-events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.8.1  State and Property Change Events&nbsp;   §   "@en .
+
+aam:Clause-x5-8-2-changes-to-document-content-or-node-visibility a cov:Clause ;
+    cov:clauseNumber "x5-8-2-changes-to-document-content-or-node-visibility" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.8.2  Changes to document content or node visibility&nbsp;   §   "@en .
+
+aam:Clause-x5-8-3-selection a cov:Clause ;
+    cov:clauseNumber "x5-8-3-selection" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.8.3  Selection&nbsp;   §   "@en .
+
+aam:Clause-x5-8-4-special-events-for-menus a cov:Clause ;
+    cov:clauseNumber "x5-8-4-special-events-for-menus" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 5.8.4  Special Events for Menus&nbsp;   §   "@en .
+
+aam:Clause-x6-special-document-handling-procedures a cov:Clause ;
+    cov:clauseNumber "x6-special-document-handling-procedures" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Special Document Handling Procedures&nbsp;   §   "@en .
+
+aam:Clause-x6-1-css-selectors a cov:Clause ;
+    cov:clauseNumber "x6-1-css-selectors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.1   CSS  Selectors&nbsp;   §   "@en .
+
+aam:Clause-x6-2-author-errors a cov:Clause ;
+    cov:clauseNumber "x6-2-author-errors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.2  Author Errors&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-a-appendices a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#a-appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  Appendices&nbsp;   §   "@en .
+
+aam:Clause-a-1-change-log-substantive-changes-since-the-wai-aria-1-0-user-agent-implementation-guide-recommendation a cov:Clause ;
+    cov:clauseNumber "a-1-change-log-substantive-changes-since-the-wai-aria-1-0-user-agent-implementation-guide-recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Change Log: substantive changes since the   WAI-ARIA  1.0 User Agent Implementation Guide Recommendation &nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-a-2-acknowledgments a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#a-2-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Acknowledgments&nbsp;   §   "@en .
+
+aam:Clause-a-2-1-participants-active-in-the-aria-wg-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "a-2-1-participants-active-in-the-aria-wg-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2.1  Participants active in the ARIA WG at the time of publication&nbsp;   §   "@en .
+
+aam:Clause-a-2-2-other-aria-contributors-commenters-and-previously-active-participants a cov:Clause ;
+    cov:clauseNumber "a-2-2-other-aria-contributors-commenters-and-previously-active-participants" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2.2  Other ARIA contributors, commenters, and previously active participants&nbsp;   §   "@en .
+
+aam:Clause-a-2-3-enabling-funders a cov:Clause ;
+    cov:clauseNumber "a-2-3-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2.3  Enabling funders&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-b-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#b-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.  References&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-b-1-normative-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#b-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.1  Normative references&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-1-b-2-informative-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.1#b-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.2  Informative references&nbsp;   §   "@en .
+
+aam:Clause-core-aam-1-2-title a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Core Accessibility API Mappings 1.2"@en .
+
+aam:Clause-core-aam-1-2-abstract a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-core-aam-1-2-sotd a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-core-aam-1-2-table-of-contents a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-core-aam-1-2-x1-introduction a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x1-introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction"@en .
+
+aam:Clause-core-aam-1-2-x1-1-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x1-1-accessibility-apis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.1  Accessibility  APIs "@en .
+
+aam:Clause-x1-2-comparing-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x1-2-comparing-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2  Comparing Accessibility  APIs "@en .
+
+aam:Clause-x1-2-1-atk-at-spi a cov:Clause ;
+    cov:clauseNumber "x1-2-1-atk-at-spi" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2.1   ATK / AT -SPI"@en .
+
+aam:Clause-x1-2-2-uia-ui-automation a cov:Clause ;
+    cov:clauseNumber "x1-2-2-uia-ui-automation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2.2   UIA  (UI Automation)"@en .
+
+aam:Clause-x1-2-3-android-accessibility-api a cov:Clause ;
+    cov:clauseNumber "x1-2-3-android-accessibility-api" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2.3  Android Accessibility  API "@en .
+
+aam:Clause-x1-2-4-accessible-names-and-descriptions a cov:Clause ;
+    cov:clauseNumber "x1-2-4-accessible-names-and-descriptions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 1.2.4  Accessible Names and Descriptions"@en .
+
+aam:Clause-core-aam-1-2-x2-conformance a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x2-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance"@en .
+
+aam:Clause-x2-1-features-deprecated-in-wai-aria a cov:Clause ;
+    cov:clauseNumber "x2-1-features-deprecated-in-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.1  Features Deprecated in  WAI-ARIA "@en .
+
+aam:Clause-x3-mapping-wai-aria-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x3-mapping-wai-aria-to-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.  Mapping  WAI-ARIA  to Accessibility  APIs "@en .
+
+aam:Clause-core-aam-1-2-x3-1-general-rules-for-exposing-wai-aria-semantics a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x3-1-general-rules-for-exposing-wai-aria-semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.1  General rules for exposing  WAI-ARIA  semantics"@en .
+
+aam:Clause-core-aam-1-2-x3-2-conflicts-between-native-markup-semantics-and-wai-aria a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x3-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.2  Conflicts between native markup semantics and  WAI-ARIA "@en .
+
+aam:Clause-x3-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a cov:Clause ;
+    cov:clauseNumber "x3-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.3  Exposing attributes that do not directly map to accessibility  API  properties"@en .
+
+aam:Clause-x3-4-role-mapping a cov:Clause ;
+    cov:clauseNumber "x3-4-role-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4  Role mapping"@en .
+
+aam:Clause-x3-4-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x3-4-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.1  General rules"@en .
+
+aam:Clause-x3-4-2-computed-role a cov:Clause ;
+    cov:clauseNumber "x3-4-2-computed-role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.2  Computed Role"@en .
+
+aam:Clause-x3-4-3-role-mapping-tables a cov:Clause ;
+    cov:clauseNumber "x3-4-3-role-mapping-tables" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3  Role Mapping Tables"@en .
+
+aam:Clause-role-map-alert a cov:Clause ;
+    cov:clauseNumber "role-map-alert" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.1   alert "@en .
+
+aam:Clause-role-map-alertdialog a cov:Clause ;
+    cov:clauseNumber "role-map-alertdialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.2   alertdialog "@en .
+
+aam:Clause-role-map-application a cov:Clause ;
+    cov:clauseNumber "role-map-application" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.3   application "@en .
+
+aam:Clause-role-map-article a cov:Clause ;
+    cov:clauseNumber "role-map-article" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.4   article "@en .
+
+aam:Clause-role-map-banner a cov:Clause ;
+    cov:clauseNumber "role-map-banner" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.5   banner "@en .
+
+aam:Clause-role-map-blockquote a cov:Clause ;
+    cov:clauseNumber "role-map-blockquote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.6   blockquote "@en .
+
+aam:Clause-role-map-button a cov:Clause ;
+    cov:clauseNumber "role-map-button" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.7   button  with default values for  aria-pressed  and  aria-haspopup "@en .
+
+aam:Clause-role-map-button-haspopup a cov:Clause ;
+    cov:clauseNumber "role-map-button-haspopup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.8   button  with non- false  value for  aria-haspopup "@en .
+
+aam:Clause-role-map-button-pressed a cov:Clause ;
+    cov:clauseNumber "role-map-button-pressed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.9   button  with defined value for  aria-pressed "@en .
+
+aam:Clause-role-map-caption a cov:Clause ;
+    cov:clauseNumber "role-map-caption" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.10   caption "@en .
+
+aam:Clause-role-map-cell a cov:Clause ;
+    cov:clauseNumber "role-map-cell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.11   cell "@en .
+
+aam:Clause-role-map-checkbox a cov:Clause ;
+    cov:clauseNumber "role-map-checkbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.12   checkbox "@en .
+
+aam:Clause-role-map-code a cov:Clause ;
+    cov:clauseNumber "role-map-code" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.13   code "@en .
+
+aam:Clause-role-map-columnheader a cov:Clause ;
+    cov:clauseNumber "role-map-columnheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.14   columnheader "@en .
+
+aam:Clause-role-map-combobox a cov:Clause ;
+    cov:clauseNumber "role-map-combobox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.15   combobox "@en .
+
+aam:Clause-role-map-comment a cov:Clause ;
+    cov:clauseNumber "role-map-comment" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.16   comment "@en .
+
+aam:Clause-role-map-complementary a cov:Clause ;
+    cov:clauseNumber "role-map-complementary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.17   complementary "@en .
+
+aam:Clause-role-map-contentinfo a cov:Clause ;
+    cov:clauseNumber "role-map-contentinfo" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.18   contentinfo "@en .
+
+aam:Clause-role-map-definition a cov:Clause ;
+    cov:clauseNumber "role-map-definition" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.19   definition "@en .
+
+aam:Clause-role-map-deletion a cov:Clause ;
+    cov:clauseNumber "role-map-deletion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.20   deletion "@en .
+
+aam:Clause-role-map-dialog a cov:Clause ;
+    cov:clauseNumber "role-map-dialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.21   dialog "@en .
+
+aam:Clause-role-map-directory a cov:Clause ;
+    cov:clauseNumber "role-map-directory" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.22   directory  (deprecated)"@en .
+
+aam:Clause-role-map-document a cov:Clause ;
+    cov:clauseNumber "role-map-document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.23   document "@en .
+
+aam:Clause-role-map-emphasis a cov:Clause ;
+    cov:clauseNumber "role-map-emphasis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.24   emphasis "@en .
+
+aam:Clause-role-map-feed a cov:Clause ;
+    cov:clauseNumber "role-map-feed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.25   feed "@en .
+
+aam:Clause-role-map-figure a cov:Clause ;
+    cov:clauseNumber "role-map-figure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.26   figure "@en .
+
+aam:Clause-role-map-form a cov:Clause ;
+    cov:clauseNumber "role-map-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.4.3.27   form  with an accessible name"@en .
+
+aam:Clause-role-map-form-nameless a cov:Clause ;
+    cov:clauseNumber "role-map-form-nameless" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.4.3.28   form  without an accessible name"@en .
+
+aam:Clause-role-map-generic a cov:Clause ;
+    cov:clauseNumber "role-map-generic" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.29   generic "@en .
+
+aam:Clause-role-map-grid a cov:Clause ;
+    cov:clauseNumber "role-map-grid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.30   grid "@en .
+
+aam:Clause-role-map-gridcell a cov:Clause ;
+    cov:clauseNumber "role-map-gridcell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.31   gridcell "@en .
+
+aam:Clause-role-map-group a cov:Clause ;
+    cov:clauseNumber "role-map-group" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.32   group "@en .
+
+aam:Clause-role-map-heading a cov:Clause ;
+    cov:clauseNumber "role-map-heading" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.33   heading "@en .
+
+aam:Clause-core-aam-1-2-role-map-image a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#role-map-image" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.34   image "@en .
+
+aam:Clause-role-map-img a cov:Clause ;
+    cov:clauseNumber "role-map-img" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.35   img "@en .
+
+aam:Clause-role-map-insertion a cov:Clause ;
+    cov:clauseNumber "role-map-insertion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.36   insertion "@en .
+
+aam:Clause-role-map-link a cov:Clause ;
+    cov:clauseNumber "role-map-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.37   link "@en .
+
+aam:Clause-role-map-list a cov:Clause ;
+    cov:clauseNumber "role-map-list" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.38   list "@en .
+
+aam:Clause-role-map-listbox a cov:Clause ;
+    cov:clauseNumber "role-map-listbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.39   listbox  without an accessibility parent of  combobox "@en .
+
+aam:Clause-role-map-listbox-in-combobox a cov:Clause ;
+    cov:clauseNumber "role-map-listbox-in-combobox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.40   listbox  with an accessibility parent of  combobox "@en .
+
+aam:Clause-role-map-listitem a cov:Clause ;
+    cov:clauseNumber "role-map-listitem" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.41   listitem "@en .
+
+aam:Clause-role-map-log a cov:Clause ;
+    cov:clauseNumber "role-map-log" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.42   log "@en .
+
+aam:Clause-role-map-main a cov:Clause ;
+    cov:clauseNumber "role-map-main" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.43   main "@en .
+
+aam:Clause-role-map-mark a cov:Clause ;
+    cov:clauseNumber "role-map-mark" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.44   mark "@en .
+
+aam:Clause-role-map-marquee a cov:Clause ;
+    cov:clauseNumber "role-map-marquee" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.45   marquee "@en .
+
+aam:Clause-role-map-math a cov:Clause ;
+    cov:clauseNumber "role-map-math" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.46   math "@en .
+
+aam:Clause-role-map-menu a cov:Clause ;
+    cov:clauseNumber "role-map-menu" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.47   menu "@en .
+
+aam:Clause-role-map-menubar a cov:Clause ;
+    cov:clauseNumber "role-map-menubar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.48   menubar "@en .
+
+aam:Clause-role-map-menuitem a cov:Clause ;
+    cov:clauseNumber "role-map-menuitem" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.49   menuitem "@en .
+
+aam:Clause-role-map-menuitemcheckbox a cov:Clause ;
+    cov:clauseNumber "role-map-menuitemcheckbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.50   menuitemcheckbox "@en .
+
+aam:Clause-role-map-menuitemradio a cov:Clause ;
+    cov:clauseNumber "role-map-menuitemradio" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.51   menuitemradio "@en .
+
+aam:Clause-role-map-meter a cov:Clause ;
+    cov:clauseNumber "role-map-meter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.52   meter "@en .
+
+aam:Clause-role-map-navigation a cov:Clause ;
+    cov:clauseNumber "role-map-navigation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.53   navigation "@en .
+
+aam:Clause-role-map-none a cov:Clause ;
+    cov:clauseNumber "role-map-none" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.54   none "@en .
+
+aam:Clause-role-map-note a cov:Clause ;
+    cov:clauseNumber "role-map-note" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.55   note "@en .
+
+aam:Clause-role-map-option a cov:Clause ;
+    cov:clauseNumber "role-map-option" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.56   option  not inside  combobox "@en .
+
+aam:Clause-role-map-option-in-combobox a cov:Clause ;
+    cov:clauseNumber "role-map-option-in-combobox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.57   option  inside  combobox "@en .
+
+aam:Clause-role-map-paragraph a cov:Clause ;
+    cov:clauseNumber "role-map-paragraph" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.58   paragraph "@en .
+
+aam:Clause-role-map-presentation a cov:Clause ;
+    cov:clauseNumber "role-map-presentation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.59   presentation "@en .
+
+aam:Clause-role-map-progressbar a cov:Clause ;
+    cov:clauseNumber "role-map-progressbar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.60   progressbar "@en .
+
+aam:Clause-role-map-radio a cov:Clause ;
+    cov:clauseNumber "role-map-radio" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.61   radio "@en .
+
+aam:Clause-role-map-radiogroup a cov:Clause ;
+    cov:clauseNumber "role-map-radiogroup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.62   radiogroup "@en .
+
+aam:Clause-role-map-region a cov:Clause ;
+    cov:clauseNumber "role-map-region" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.4.3.63   region  with an accessible name"@en .
+
+aam:Clause-role-map-region-nameless a cov:Clause ;
+    cov:clauseNumber "role-map-region-nameless" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.4.3.64   region  without an accessible name"@en .
+
+aam:Clause-role-map-row a cov:Clause ;
+    cov:clauseNumber "role-map-row" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.65   row  not inside  treegrid "@en .
+
+aam:Clause-role-map-row-in-treegrid a cov:Clause ;
+    cov:clauseNumber "role-map-row-in-treegrid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.66   row  inside  treegrid "@en .
+
+aam:Clause-role-map-rowgroup a cov:Clause ;
+    cov:clauseNumber "role-map-rowgroup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.67   rowgroup "@en .
+
+aam:Clause-role-map-rowheader a cov:Clause ;
+    cov:clauseNumber "role-map-rowheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.68   rowheader "@en .
+
+aam:Clause-role-map-scrollbar a cov:Clause ;
+    cov:clauseNumber "role-map-scrollbar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.69   scrollbar "@en .
+
+aam:Clause-role-map-search a cov:Clause ;
+    cov:clauseNumber "role-map-search" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.70   search "@en .
+
+aam:Clause-role-map-searchbox a cov:Clause ;
+    cov:clauseNumber "role-map-searchbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.71   searchbox "@en .
+
+aam:Clause-role-map-sectionfooter a cov:Clause ;
+    cov:clauseNumber "role-map-sectionfooter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.72   sectionfooter "@en .
+
+aam:Clause-role-map-sectionheader a cov:Clause ;
+    cov:clauseNumber "role-map-sectionheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.73   sectionheader "@en .
+
+aam:Clause-role-map-separator a cov:Clause ;
+    cov:clauseNumber "role-map-separator" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.74   separator  (non-focusable)"@en .
+
+aam:Clause-role-map-separator-focusable a cov:Clause ;
+    cov:clauseNumber "role-map-separator-focusable" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.75   separator  (focusable)"@en .
+
+aam:Clause-role-map-slider a cov:Clause ;
+    cov:clauseNumber "role-map-slider" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.76   slider "@en .
+
+aam:Clause-role-map-spinbutton a cov:Clause ;
+    cov:clauseNumber "role-map-spinbutton" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.77   spinbutton "@en .
+
+aam:Clause-role-map-status a cov:Clause ;
+    cov:clauseNumber "role-map-status" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.78   status "@en .
+
+aam:Clause-role-map-strong a cov:Clause ;
+    cov:clauseNumber "role-map-strong" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.79   strong "@en .
+
+aam:Clause-role-map-subscript a cov:Clause ;
+    cov:clauseNumber "role-map-subscript" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.80   subscript "@en .
+
+aam:Clause-role-map-suggestion a cov:Clause ;
+    cov:clauseNumber "role-map-suggestion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.81   suggestion "@en .
+
+aam:Clause-role-map-superscript a cov:Clause ;
+    cov:clauseNumber "role-map-superscript" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.82   superscript "@en .
+
+aam:Clause-core-aam-1-2-role-map-switch a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#role-map-switch" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.83   switch "@en .
+
+aam:Clause-role-map-tab a cov:Clause ;
+    cov:clauseNumber "role-map-tab" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.84   tab "@en .
+
+aam:Clause-role-map-table a cov:Clause ;
+    cov:clauseNumber "role-map-table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.85   table "@en .
+
+aam:Clause-role-map-tablist a cov:Clause ;
+    cov:clauseNumber "role-map-tablist" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.86   tablist "@en .
+
+aam:Clause-role-map-tabpanel a cov:Clause ;
+    cov:clauseNumber "role-map-tabpanel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.87   tabpanel "@en .
+
+aam:Clause-role-map-term a cov:Clause ;
+    cov:clauseNumber "role-map-term" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.88   term "@en .
+
+aam:Clause-role-map-textbox a cov:Clause ;
+    cov:clauseNumber "role-map-textbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.89   textbox  when  aria-multiline  is  false "@en .
+
+aam:Clause-role-map-textbox-multiline a cov:Clause ;
+    cov:clauseNumber "role-map-textbox-multiline" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.90   textbox  when  aria-multiline  is  true "@en .
+
+aam:Clause-role-map-time a cov:Clause ;
+    cov:clauseNumber "role-map-time" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.91   time "@en .
+
+aam:Clause-role-map-timer a cov:Clause ;
+    cov:clauseNumber "role-map-timer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.92   timer "@en .
+
+aam:Clause-role-map-toolbar a cov:Clause ;
+    cov:clauseNumber "role-map-toolbar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.93   toolbar "@en .
+
+aam:Clause-role-map-tooltip a cov:Clause ;
+    cov:clauseNumber "role-map-tooltip" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.94   tooltip "@en .
+
+aam:Clause-role-map-tree a cov:Clause ;
+    cov:clauseNumber "role-map-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.95   tree "@en .
+
+aam:Clause-role-map-treegrid a cov:Clause ;
+    cov:clauseNumber "role-map-treegrid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.96   treegrid "@en .
+
+aam:Clause-role-map-treeitem a cov:Clause ;
+    cov:clauseNumber "role-map-treeitem" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4.3.97   treeitem "@en .
+
+aam:Clause-x3-5-state-and-property-mapping a cov:Clause ;
+    cov:clauseNumber "x3-5-state-and-property-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5  State and Property Mapping"@en .
+
+aam:Clause-x3-5-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x3-5-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.1  General rules"@en .
+
+aam:Clause-x3-5-2-computed-accessibility-properties a cov:Clause ;
+    cov:clauseNumber "x3-5-2-computed-accessibility-properties" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.2  Computed Accessibility Properties"@en .
+
+aam:Clause-x3-5-2-1-computed-accessibility-properties-derived-from-aria-states-and-attributes a cov:Clause ;
+    cov:clauseNumber "x3-5-2-1-computed-accessibility-properties-derived-from-aria-states-and-attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.2.1  Computed Accessibility Properties derived from ARIA States and Attributes"@en .
+
+aam:Clause-x3-5-2-2-additional-computed-accessibility-properties a cov:Clause ;
+    cov:clauseNumber "x3-5-2-2-additional-computed-accessibility-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.2.2  Additional Computed Accessibility Properties"@en .
+
+aam:Clause-x3-5-3-state-and-property-mapping-tables a cov:Clause ;
+    cov:clauseNumber "x3-5-3-state-and-property-mapping-tables" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3  State and Property Mapping Tables"@en .
+
+aam:Clause-x3-5-3-1-not-mapped a cov:Clause ;
+    cov:clauseNumber "x3-5-3-1-not-mapped" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.1  Not Mapped"@en .
+
+aam:Clause-ariaActiveDescendant a cov:Clause ;
+    cov:clauseNumber "ariaActiveDescendant" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.2   aria-activedescendant "@en .
+
+aam:Clause-ariaAtomicTrue a cov:Clause ;
+    cov:clauseNumber "ariaAtomicTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.3   aria-atomic = true "@en .
+
+aam:Clause-ariaAtomicFalse a cov:Clause ;
+    cov:clauseNumber "ariaAtomicFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.4   aria-atomic = false "@en .
+
+aam:Clause-ariaAutocompleteInlineListBoth a cov:Clause ;
+    cov:clauseNumber "ariaAutocompleteInlineListBoth" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.5   aria-autocomplete = inline ,  list , or  both "@en .
+
+aam:Clause-ariaAutocompleteNone a cov:Clause ;
+    cov:clauseNumber "ariaAutocompleteNone" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.6   aria-autocomplete = none "@en .
+
+aam:Clause-ariaBraillelabel a cov:Clause ;
+    cov:clauseNumber "ariaBraillelabel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.7   aria-braillelabel "@en .
+
+aam:Clause-ariaBrailleroledescription a cov:Clause ;
+    cov:clauseNumber "ariaBrailleroledescription" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.8   aria-brailleroledescription "@en .
+
+aam:Clause-ariaBrailleroledescriptionUndefined a cov:Clause ;
+    cov:clauseNumber "ariaBrailleroledescriptionUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.9   aria-brailleroledescription  is undefined or the empty string"@en .
+
+aam:Clause-ariaBusyTrue a cov:Clause ;
+    cov:clauseNumber "ariaBusyTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.10   aria-busy = true "@en .
+
+aam:Clause-ariaBusyFalse a cov:Clause ;
+    cov:clauseNumber "ariaBusyFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.11   aria-busy = false "@en .
+
+aam:Clause-ariaCheckedTrue a cov:Clause ;
+    cov:clauseNumber "ariaCheckedTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.12   aria-checked = true "@en .
+
+aam:Clause-ariaCheckedFalse a cov:Clause ;
+    cov:clauseNumber "ariaCheckedFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.13   aria-checked = false "@en .
+
+aam:Clause-ariaCheckedMixed a cov:Clause ;
+    cov:clauseNumber "ariaCheckedMixed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.14   aria-checked = mixed "@en .
+
+aam:Clause-ariaCheckedUndefined a cov:Clause ;
+    cov:clauseNumber "ariaCheckedUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.15   aria-checked  is undefined"@en .
+
+aam:Clause-ariaColCount a cov:Clause ;
+    cov:clauseNumber "ariaColCount" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.16   aria-colcount "@en .
+
+aam:Clause-ariaColIndex a cov:Clause ;
+    cov:clauseNumber "ariaColIndex" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.17   aria-colindex "@en .
+
+aam:Clause-ariaColIndexText a cov:Clause ;
+    cov:clauseNumber "ariaColIndexText" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.18   aria-colindextext "@en .
+
+aam:Clause-ariaColSpan a cov:Clause ;
+    cov:clauseNumber "ariaColSpan" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.19   aria-colspan "@en .
+
+aam:Clause-ariaControls a cov:Clause ;
+    cov:clauseNumber "ariaControls" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.20   aria-controls "@en .
+
+aam:Clause-ariaCurrent a cov:Clause ;
+    cov:clauseNumber "ariaCurrent" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.21   aria-current  with non- false  allowed value"@en .
+
+aam:Clause-ariaCurrentUnrecognizedValue a cov:Clause ;
+    cov:clauseNumber "ariaCurrentUnrecognizedValue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.22   aria-current  with unrecognized value"@en .
+
+aam:Clause-ariaCurrentUndefined a cov:Clause ;
+    cov:clauseNumber "ariaCurrentUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.23   aria-current  is  false  or undefined"@en .
+
+aam:Clause-ariaDescribedBy a cov:Clause ;
+    cov:clauseNumber "ariaDescribedBy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.24   aria-describedby "@en .
+
+aam:Clause-ariaDescription a cov:Clause ;
+    cov:clauseNumber "ariaDescription" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.25   aria-description "@en .
+
+aam:Clause-ariaDetails a cov:Clause ;
+    cov:clauseNumber "ariaDetails" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.26   aria-details "@en .
+
+aam:Clause-ariaDisabledTrue a cov:Clause ;
+    cov:clauseNumber "ariaDisabledTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.27   aria-disabled = true "@en .
+
+aam:Clause-ariaDisabledFalse a cov:Clause ;
+    cov:clauseNumber "ariaDisabledFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.28   aria-disabled = false "@en .
+
+aam:Clause-ariaDropeffectMoveLinkExecutePopup a cov:Clause ;
+    cov:clauseNumber "ariaDropeffectMoveLinkExecutePopup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.29                aria-dropeffect = copy ,  move ,  link ,  execute , or  popup  (deprecated)           "@en .
+
+aam:Clause-ariaDropeffectNone a cov:Clause ;
+    cov:clauseNumber "ariaDropeffectNone" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.30   aria-dropeffect = none  (deprecated)"@en .
+
+aam:Clause-ariaErrorMessage a cov:Clause ;
+    cov:clauseNumber "ariaErrorMessage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.31   aria-errormessage "@en .
+
+aam:Clause-ariaExpandedTrue a cov:Clause ;
+    cov:clauseNumber "ariaExpandedTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.32   aria-expanded = true "@en .
+
+aam:Clause-ariaExpandedFalse a cov:Clause ;
+    cov:clauseNumber "ariaExpandedFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.33   aria-expanded = false "@en .
+
+aam:Clause-ariaExpandedUndefined a cov:Clause ;
+    cov:clauseNumber "ariaExpandedUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.34   aria-expanded  is undefined"@en .
+
+aam:Clause-ariaFlowto a cov:Clause ;
+    cov:clauseNumber "ariaFlowto" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.35   aria-flowto "@en .
+
+aam:Clause-ariaGrabbedTrue a cov:Clause ;
+    cov:clauseNumber "ariaGrabbedTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.36   aria-grabbed = true "@en .
+
+aam:Clause-ariaGrabbedFalse a cov:Clause ;
+    cov:clauseNumber "ariaGrabbedFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.37   aria-grabbed = false "@en .
+
+aam:Clause-ariaGrabbedUndefined a cov:Clause ;
+    cov:clauseNumber "ariaGrabbedUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.38   aria-grabbed  is undefined"@en .
+
+aam:Clause-ariaHaspopupTrue a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.39   aria-haspopup = true "@en .
+
+aam:Clause-ariaHaspopupFalse a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.40   aria-haspopup = false "@en .
+
+aam:Clause-ariaHaspopupDialog a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupDialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.41   aria-haspopup = dialog "@en .
+
+aam:Clause-ariaHaspopupGrid a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupGrid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.42   aria-haspopup = grid "@en .
+
+aam:Clause-ariaHaspopupListbox a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupListbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.43   aria-haspopup = listbox "@en .
+
+aam:Clause-ariaHaspopupMenu a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupMenu" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.44   aria-haspopup = menu "@en .
+
+aam:Clause-ariaHaspopupTree a cov:Clause ;
+    cov:clauseNumber "ariaHaspopupTree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.45   aria-haspopup = tree "@en .
+
+aam:Clause-ariaHiddenTrue a cov:Clause ;
+    cov:clauseNumber "ariaHiddenTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.46   aria-hidden = true  on unfocused element"@en .
+
+aam:Clause-ariaHiddenTrueElementExposed a cov:Clause ;
+    cov:clauseNumber "ariaHiddenTrueElementExposed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.47   aria-hidden = true  when element is focused or fires an accessibility event"@en .
+
+aam:Clause-ariaHiddenFalse a cov:Clause ;
+    cov:clauseNumber "ariaHiddenFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.48   aria-hidden = false "@en .
+
+aam:Clause-ariaInvalidTrue a cov:Clause ;
+    cov:clauseNumber "ariaInvalidTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.49   aria-invalid = true "@en .
+
+aam:Clause-ariaInvalidFalse a cov:Clause ;
+    cov:clauseNumber "ariaInvalidFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.50   aria-invalid = false "@en .
+
+aam:Clause-ariaInvalidSpellingGrammar a cov:Clause ;
+    cov:clauseNumber "ariaInvalidSpellingGrammar" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.51   aria-invalid = spelling  or  grammar "@en .
+
+aam:Clause-ariaInvalidUnrecognizedValue a cov:Clause ;
+    cov:clauseNumber "ariaInvalidUnrecognizedValue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.52   aria-invalid  with unrecognized value"@en .
+
+aam:Clause-ariaKeyshortcuts a cov:Clause ;
+    cov:clauseNumber "ariaKeyshortcuts" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.53   aria-keyshortcuts "@en .
+
+aam:Clause-ariaLabel a cov:Clause ;
+    cov:clauseNumber "ariaLabel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.54   aria-label "@en .
+
+aam:Clause-ariaLabelledBy a cov:Clause ;
+    cov:clauseNumber "ariaLabelledBy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.55   aria-labelledby "@en .
+
+aam:Clause-ariaLevel a cov:Clause ;
+    cov:clauseNumber "ariaLevel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.56   aria-level  on non- heading "@en .
+
+aam:Clause-ariaLevelHeading a cov:Clause ;
+    cov:clauseNumber "ariaLevelHeading" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.57   aria-level  on  heading "@en .
+
+aam:Clause-ariaLiveAssertive a cov:Clause ;
+    cov:clauseNumber "ariaLiveAssertive" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.58   aria-live = assertive "@en .
+
+aam:Clause-ariaLivePolite a cov:Clause ;
+    cov:clauseNumber "ariaLivePolite" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.59   aria-live = polite "@en .
+
+aam:Clause-ariaLiveOff a cov:Clause ;
+    cov:clauseNumber "ariaLiveOff" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.60   aria-live = off "@en .
+
+aam:Clause-ariaModalTrue a cov:Clause ;
+    cov:clauseNumber "ariaModalTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.61   aria-modal = true "@en .
+
+aam:Clause-ariaModalFalse a cov:Clause ;
+    cov:clauseNumber "ariaModalFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.62   aria-modal = false "@en .
+
+aam:Clause-ariaMultilineTrue a cov:Clause ;
+    cov:clauseNumber "ariaMultilineTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.63   aria-multiline = true "@en .
+
+aam:Clause-ariaMultilineFalse a cov:Clause ;
+    cov:clauseNumber "ariaMultilineFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.64   aria-multiline = false "@en .
+
+aam:Clause-ariaMultiselectableTrue a cov:Clause ;
+    cov:clauseNumber "ariaMultiselectableTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.65   aria-multiselectable = true "@en .
+
+aam:Clause-ariaMultiselectableFalse a cov:Clause ;
+    cov:clauseNumber "ariaMultiselectableFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.66   aria-multiselectable = false "@en .
+
+aam:Clause-ariaOrientationHorizontal a cov:Clause ;
+    cov:clauseNumber "ariaOrientationHorizontal" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.67   aria-orientation = horizontal "@en .
+
+aam:Clause-ariaOrientationVertical a cov:Clause ;
+    cov:clauseNumber "ariaOrientationVertical" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.68   aria-orientation = vertical "@en .
+
+aam:Clause-ariaOrientationUndefined a cov:Clause ;
+    cov:clauseNumber "ariaOrientationUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.69   aria-orientation  is undefined"@en .
+
+aam:Clause-ariaOwns a cov:Clause ;
+    cov:clauseNumber "ariaOwns" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.70   aria-owns "@en .
+
+aam:Clause-ariaPlaceholder a cov:Clause ;
+    cov:clauseNumber "ariaPlaceholder" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.71   aria-placeholder "@en .
+
+aam:Clause-ariaPosinset a cov:Clause ;
+    cov:clauseNumber "ariaPosinset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.72   aria-posinset "@en .
+
+aam:Clause-ariaPressedTrue a cov:Clause ;
+    cov:clauseNumber "ariaPressedTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.73   aria-pressed = true "@en .
+
+aam:Clause-ariaPressedMixed a cov:Clause ;
+    cov:clauseNumber "ariaPressedMixed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.74   aria-pressed = mixed "@en .
+
+aam:Clause-ariaPressedFalse a cov:Clause ;
+    cov:clauseNumber "ariaPressedFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.75   aria-pressed = false "@en .
+
+aam:Clause-ariaPressedUndefined a cov:Clause ;
+    cov:clauseNumber "ariaPressedUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.76   aria-pressed  is undefined"@en .
+
+aam:Clause-ariaReadonlyTrue a cov:Clause ;
+    cov:clauseNumber "ariaReadonlyTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.77   aria-readonly = true "@en .
+
+aam:Clause-ariaReadonlyFalse a cov:Clause ;
+    cov:clauseNumber "ariaReadonlyFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.78   aria-readonly = false "@en .
+
+aam:Clause-ariaReadonlyUnspecifiedOnGridcell a cov:Clause ;
+    cov:clauseNumber "ariaReadonlyUnspecifiedOnGridcell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.79   aria-readonly  is unspecified on  gridcell "@en .
+
+aam:Clause-ariaRelevant a cov:Clause ;
+    cov:clauseNumber "ariaRelevant" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.80   aria-relevant "@en .
+
+aam:Clause-ariaRequiredTrue a cov:Clause ;
+    cov:clauseNumber "ariaRequiredTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.81   aria-required = true "@en .
+
+aam:Clause-ariaRequiredFalse a cov:Clause ;
+    cov:clauseNumber "ariaRequiredFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.82   aria-required = false "@en .
+
+aam:Clause-ariaRoleDescription a cov:Clause ;
+    cov:clauseNumber "ariaRoleDescription" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.83   aria-roledescription "@en .
+
+aam:Clause-ariaRoleDescriptionEmptyString a cov:Clause ;
+    cov:clauseNumber "ariaRoleDescriptionEmptyString" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.5.3.84   aria-roledescription  is undefined or the empty string"@en .
+
+aam:Clause-ariaRowCount a cov:Clause ;
+    cov:clauseNumber "ariaRowCount" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.85   aria-rowcount "@en .
+
+aam:Clause-ariaRowIndex a cov:Clause ;
+    cov:clauseNumber "ariaRowIndex" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.86   aria-rowindex "@en .
+
+aam:Clause-ariaRowIndexText a cov:Clause ;
+    cov:clauseNumber "ariaRowIndexText" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.87   aria-rowindextext "@en .
+
+aam:Clause-ariaRowSpan a cov:Clause ;
+    cov:clauseNumber "ariaRowSpan" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.88   aria-rowspan "@en .
+
+aam:Clause-ariaSelectedTrue a cov:Clause ;
+    cov:clauseNumber "ariaSelectedTrue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.89   aria-selected = true "@en .
+
+aam:Clause-ariaSelectedFalse a cov:Clause ;
+    cov:clauseNumber "ariaSelectedFalse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.90   aria-selected = false "@en .
+
+aam:Clause-ariaSelectedUndefined a cov:Clause ;
+    cov:clauseNumber "ariaSelectedUndefined" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.91   aria-selected  is undefined"@en .
+
+aam:Clause-ariaSetsize a cov:Clause ;
+    cov:clauseNumber "ariaSetsize" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.92   aria-setsize "@en .
+
+aam:Clause-ariaSortAscending a cov:Clause ;
+    cov:clauseNumber "ariaSortAscending" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.93   aria-sort = ascending "@en .
+
+aam:Clause-ariaSortDescending a cov:Clause ;
+    cov:clauseNumber "ariaSortDescending" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.94   aria-sort = descending "@en .
+
+aam:Clause-ariaSortOther a cov:Clause ;
+    cov:clauseNumber "ariaSortOther" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.95   aria-sort = other "@en .
+
+aam:Clause-ariaSortNone a cov:Clause ;
+    cov:clauseNumber "ariaSortNone" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.96   aria-sort = none "@en .
+
+aam:Clause-ariaValueMax a cov:Clause ;
+    cov:clauseNumber "ariaValueMax" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.97   aria-valuemax "@en .
+
+aam:Clause-ariaValueMin a cov:Clause ;
+    cov:clauseNumber "ariaValueMin" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.98   aria-valuemin "@en .
+
+aam:Clause-ariaValueNow a cov:Clause ;
+    cov:clauseNumber "ariaValueNow" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.99   aria-valuenow "@en .
+
+aam:Clause-ariaValueText a cov:Clause ;
+    cov:clauseNumber "ariaValueText" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3.100   aria-valuetext "@en .
+
+aam:Clause-x3-6-special-processing-requiring-additional-computation a cov:Clause ;
+    cov:clauseNumber "x3-6-special-processing-requiring-additional-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.6  Special Processing Requiring Additional Computation"@en .
+
+aam:Clause-x3-6-1-name-and-description a cov:Clause ;
+    cov:clauseNumber "x3-6-1-name-and-description" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.6.1  Name and Description"@en .
+
+aam:Clause-x3-6-2-relations a cov:Clause ;
+    cov:clauseNumber "x3-6-2-relations" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.2  Relations"@en .
+
+aam:Clause-x3-6-2-1-reverse-relations a cov:Clause ;
+    cov:clauseNumber "x3-6-2-1-reverse-relations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.2.1  Reverse Relations"@en .
+
+aam:Clause-x3-6-2-2-implied-reverse-relations a cov:Clause ;
+    cov:clauseNumber "x3-6-2-2-implied-reverse-relations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.2.2  Implied reverse relations"@en .
+
+aam:Clause-x3-6-3-group-position a cov:Clause ;
+    cov:clauseNumber "x3-6-3-group-position" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.3  Group Position"@en .
+
+aam:Clause-x3-7-actions a cov:Clause ;
+    cov:clauseNumber "x3-7-actions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.7  Actions"@en .
+
+aam:Clause-x3-8-events a cov:Clause ;
+    cov:clauseNumber "x3-8-events" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8  Events"@en .
+
+aam:Clause-x3-8-1-state-and-property-change-events a cov:Clause ;
+    cov:clauseNumber "x3-8-1-state-and-property-change-events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1  State and Property Change Events"@en .
+
+aam:Clause-event-aria-activedescendant a cov:Clause ;
+    cov:clauseNumber "event-aria-activedescendant" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.1   aria-activedescendant "@en .
+
+aam:Clause-event-aria-busy a cov:Clause ;
+    cov:clauseNumber "event-aria-busy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.2   aria-busy  (state)"@en .
+
+aam:Clause-event-aria-checked a cov:Clause ;
+    cov:clauseNumber "event-aria-checked" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.3   aria-checked  (state)"@en .
+
+aam:Clause-event-aria-current a cov:Clause ;
+    cov:clauseNumber "event-aria-current" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.4   aria-current  (state)"@en .
+
+aam:Clause-event-aria-disabled a cov:Clause ;
+    cov:clauseNumber "event-aria-disabled" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.5   aria-disabled  (state)"@en .
+
+aam:Clause-event-aria-describedby a cov:Clause ;
+    cov:clauseNumber "event-aria-describedby" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.6   aria-describedby "@en .
+
+aam:Clause-event-aria-dropeffect a cov:Clause ;
+    cov:clauseNumber "event-aria-dropeffect" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.7   aria-dropeffect  (property, deprecated)"@en .
+
+aam:Clause-event-aria-expanded a cov:Clause ;
+    cov:clauseNumber "event-aria-expanded" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.8   aria-expanded  (state)"@en .
+
+aam:Clause-event-aria-grabbed a cov:Clause ;
+    cov:clauseNumber "event-aria-grabbed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.9   aria-grabbed  (state, deprecated)"@en .
+
+aam:Clause-event-aria-hidden a cov:Clause ;
+    cov:clauseNumber "event-aria-hidden" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.10   aria-hidden  (state)"@en .
+
+aam:Clause-event-aria-invalid a cov:Clause ;
+    cov:clauseNumber "event-aria-invalid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.11   aria-invalid  (state)"@en .
+
+aam:Clause-event-aria-label a cov:Clause ;
+    cov:clauseNumber "event-aria-label" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.12   aria-label  and  aria-labelledby "@en .
+
+aam:Clause-event-aria-pressed a cov:Clause ;
+    cov:clauseNumber "event-aria-pressed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.13   aria-pressed  (state)"@en .
+
+aam:Clause-event-aria-readonly a cov:Clause ;
+    cov:clauseNumber "event-aria-readonly" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.14   aria-readonly "@en .
+
+aam:Clause-event-aria-required a cov:Clause ;
+    cov:clauseNumber "event-aria-required" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.15   aria-required "@en .
+
+aam:Clause-event-aria-selected a cov:Clause ;
+    cov:clauseNumber "event-aria-selected" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.16   aria-selected  (state)"@en .
+
+aam:Clause-event-aria-valuenow a cov:Clause ;
+    cov:clauseNumber "event-aria-valuenow" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.17   aria-valuenow "@en .
+
+aam:Clause-event-aria-valuetext a cov:Clause ;
+    cov:clauseNumber "event-aria-valuetext" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.1.18   aria-valuetext "@en .
+
+aam:Clause-x3-8-2-changes-to-document-content-or-node-visibility a cov:Clause ;
+    cov:clauseNumber "x3-8-2-changes-to-document-content-or-node-visibility" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.8.2  Changes to document content or node visibility"@en .
+
+aam:Clause-x3-8-3-focus-changes a cov:Clause ;
+    cov:clauseNumber "x3-8-3-focus-changes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.8.3  Focus Changes"@en .
+
+aam:Clause-x3-8-4-selection a cov:Clause ;
+    cov:clauseNumber "x3-8-4-selection" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.8.4  Selection"@en .
+
+aam:Clause-x3-8-5-special-events-for-menus a cov:Clause ;
+    cov:clauseNumber "x3-8-5-special-events-for-menus" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 3.8.5  Special Events for Menus"@en .
+
+aam:Clause-x4-algorithms a cov:Clause ;
+    cov:clauseNumber "x4-algorithms" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.  Algorithms"@en .
+
+aam:Clause-x4-1-arianotifymixin-algorithm-mapping-tables a cov:Clause ;
+    cov:clauseNumber "x4-1-arianotifymixin-algorithm-mapping-tables" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1  ARIANotifyMixin Algorithm Mapping Tables"@en .
+
+aam:Clause-arianotifymixin-map-arianotify a cov:Clause ;
+    cov:clauseNumber "arianotifymixin-map-arianotify" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.1.1  ariaNotify"@en .
+
+aam:Clause-core-aam-1-2-x5-privacy-considerations a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x5-privacy-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.  Privacy considerations"@en .
+
+aam:Clause-core-aam-1-2-x6-security-considerations a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#x6-security-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Security considerations"@en .
+
+aam:Clause-core-aam-1-2-a-change-log a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#a-change-log" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  Change Log"@en .
+
+aam:Clause-core-aam-1-2-a-1-substantive-changes-since-the-last-candidate-recommendation-snapshot a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#a-1-substantive-changes-since-the-last-candidate-recommendation-snapshot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Substantive changes since the last  Candidate Recommendation Snapshot "@en .
+
+aam:Clause-a-2-substantive-changes-since-the-core-accessibility-api-mappings-1-1-recommendation a cov:Clause ;
+    cov:clauseNumber "a-2-substantive-changes-since-the-core-accessibility-api-mappings-1-1-recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Substantive changes since the  Core Accessibility  API  Mappings 1.1 Recommendation "@en .
+
+aam:Clause-core-aam-1-2-b-acknowledgments a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#b-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.  Acknowledgments"@en .
+
+aam:Clause-core-aam-1-2-b-1-aria-wg-participants-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#b-1-aria-wg-participants-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.1  ARIA WG participants at the time of publication"@en .
+
+aam:Clause-core-aam-1-2-b-2-enabling-funders a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#b-2-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.2  Enabling funders"@en .
+
+aam:Clause-core-aam-1-2-c-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#c-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.  References"@en .
+
+aam:Clause-core-aam-1-2-c-1-normative-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#c-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.1  Normative references"@en .
+
+aam:Clause-core-aam-1-2-c-2-informative-references a cov:Clause ;
+    cov:clauseNumber "core-aam-1.2#c-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.2  Informative references"@en .
+
+aam:Clause-dpub-aria-1-1-title a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Digital Publishing WAI-ARIA Module 1.1"@en .
+
+aam:Clause-dpub-aria-1-1-abstract a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-dpub-aria-1-1-sotd a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-dpub-aria-1-1-table-of-contents a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-dpub-aria-1-1-x1-introduction a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#x1-introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.  Introduction"@en .
+
+aam:Clause-x1-1-target-audience a cov:Clause ;
+    cov:clauseNumber "x1-1-target-audience" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.1  Target Audience"@en .
+
+aam:Clause-x1-2-user-agent-support a cov:Clause ;
+    cov:clauseNumber "x1-2-user-agent-support" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.2  User Agent Support"@en .
+
+aam:Clause-x1-3-co-evolution-of-wai-aria-and-host-languages a cov:Clause ;
+    cov:clauseNumber "x1-3-co-evolution-of-wai-aria-and-host-languages" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.3  Co-evolution of  WAI-ARIA  and Host Languages"@en .
+
+aam:Clause-x1-4-authoring-practices a cov:Clause ;
+    cov:clauseNumber "x1-4-authoring-practices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.4  Authoring Practices"@en .
+
+aam:Clause-x1-4-1-authoring-tools a cov:Clause ;
+    cov:clauseNumber "x1-4-1-authoring-tools" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.4.1  Authoring Tools"@en .
+
+aam:Clause-x1-4-2-testing-practices-and-tools a cov:Clause ;
+    cov:clauseNumber "x1-4-2-testing-practices-and-tools" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.4.2  Testing Practices and Tools"@en .
+
+aam:Clause-x1-5-assistive-technologies a cov:Clause ;
+    cov:clauseNumber "x1-5-assistive-technologies" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.5  Assistive Technologies"@en .
+
+aam:Clause-dpub-aria-1-1-x2-conformance a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#x2-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 2.  Conformance"@en .
+
+aam:Clause-x3-digital-publishing-roles a cov:Clause ;
+    cov:clauseNumber "x3-digital-publishing-roles" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.  Digital Publishing Roles"@en .
+
+aam:Clause-x3-1-definition-of-roles a cov:Clause ;
+    cov:clauseNumber "x3-1-definition-of-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.1  Definition of Roles"@en .
+
+aam:Clause-doc-abstract a cov:Clause ;
+    cov:clauseNumber "doc-abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-abstract   (role) "@en .
+
+aam:Clause-doc-acknowledgments a cov:Clause ;
+    cov:clauseNumber "doc-acknowledgments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-acknowledgments   (role) "@en .
+
+aam:Clause-doc-afterword a cov:Clause ;
+    cov:clauseNumber "doc-afterword" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-afterword   (role) "@en .
+
+aam:Clause-doc-appendix a cov:Clause ;
+    cov:clauseNumber "doc-appendix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-appendix   (role) "@en .
+
+aam:Clause-doc-backlink a cov:Clause ;
+    cov:clauseNumber "doc-backlink" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-backlink   (role) "@en .
+
+aam:Clause-doc-biblioentry a cov:Clause ;
+    cov:clauseNumber "doc-biblioentry" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-biblioentry   (role) "@en .
+
+aam:Clause-doc-bibliography a cov:Clause ;
+    cov:clauseNumber "doc-bibliography" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-bibliography   (role) "@en .
+
+aam:Clause-doc-biblioref a cov:Clause ;
+    cov:clauseNumber "doc-biblioref" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-biblioref   (role) "@en .
+
+aam:Clause-doc-chapter a cov:Clause ;
+    cov:clauseNumber "doc-chapter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-chapter   (role) "@en .
+
+aam:Clause-doc-colophon a cov:Clause ;
+    cov:clauseNumber "doc-colophon" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-colophon   (role) "@en .
+
+aam:Clause-doc-conclusion a cov:Clause ;
+    cov:clauseNumber "doc-conclusion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-conclusion   (role) "@en .
+
+aam:Clause-doc-cover a cov:Clause ;
+    cov:clauseNumber "doc-cover" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-cover   (role) "@en .
+
+aam:Clause-doc-credit a cov:Clause ;
+    cov:clauseNumber "doc-credit" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-credit   (role) "@en .
+
+aam:Clause-doc-credits a cov:Clause ;
+    cov:clauseNumber "doc-credits" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-credits   (role) "@en .
+
+aam:Clause-doc-dedication a cov:Clause ;
+    cov:clauseNumber "doc-dedication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-dedication   (role) "@en .
+
+aam:Clause-doc-endnote a cov:Clause ;
+    cov:clauseNumber "doc-endnote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-endnote   (role) "@en .
+
+aam:Clause-doc-endnotes a cov:Clause ;
+    cov:clauseNumber "doc-endnotes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-endnotes   (role) "@en .
+
+aam:Clause-doc-epigraph a cov:Clause ;
+    cov:clauseNumber "doc-epigraph" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-epigraph   (role) "@en .
+
+aam:Clause-doc-epilogue a cov:Clause ;
+    cov:clauseNumber "doc-epilogue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-epilogue   (role) "@en .
+
+aam:Clause-doc-errata a cov:Clause ;
+    cov:clauseNumber "doc-errata" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-errata   (role) "@en .
+
+aam:Clause-doc-example a cov:Clause ;
+    cov:clauseNumber "doc-example" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-example   (role) "@en .
+
+aam:Clause-doc-footnote a cov:Clause ;
+    cov:clauseNumber "doc-footnote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-footnote   (role) "@en .
+
+aam:Clause-doc-foreword a cov:Clause ;
+    cov:clauseNumber "doc-foreword" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-foreword   (role) "@en .
+
+aam:Clause-doc-glossary a cov:Clause ;
+    cov:clauseNumber "doc-glossary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-glossary   (role) "@en .
+
+aam:Clause-doc-glossref a cov:Clause ;
+    cov:clauseNumber "doc-glossref" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-glossref   (role) "@en .
+
+aam:Clause-doc-index a cov:Clause ;
+    cov:clauseNumber "doc-index" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-index   (role) "@en .
+
+aam:Clause-doc-introduction a cov:Clause ;
+    cov:clauseNumber "doc-introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-introduction   (role) "@en .
+
+aam:Clause-doc-noteref a cov:Clause ;
+    cov:clauseNumber "doc-noteref" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-noteref   (role) "@en .
+
+aam:Clause-doc-notice a cov:Clause ;
+    cov:clauseNumber "doc-notice" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-notice   (role) "@en .
+
+aam:Clause-doc-pagebreak a cov:Clause ;
+    cov:clauseNumber "doc-pagebreak" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-pagebreak   (role) "@en .
+
+aam:Clause-doc-pagefooter a cov:Clause ;
+    cov:clauseNumber "doc-pagefooter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-pagefooter   (role) "@en .
+
+aam:Clause-doc-pageheader a cov:Clause ;
+    cov:clauseNumber "doc-pageheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-pageheader   (role) "@en .
+
+aam:Clause-doc-pagelist a cov:Clause ;
+    cov:clauseNumber "doc-pagelist" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-pagelist   (role) "@en .
+
+aam:Clause-doc-part a cov:Clause ;
+    cov:clauseNumber "doc-part" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-part   (role) "@en .
+
+aam:Clause-doc-preface a cov:Clause ;
+    cov:clauseNumber "doc-preface" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-preface   (role) "@en .
+
+aam:Clause-doc-prologue a cov:Clause ;
+    cov:clauseNumber "doc-prologue" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-prologue   (role) "@en .
+
+aam:Clause-doc-pullquote a cov:Clause ;
+    cov:clauseNumber "doc-pullquote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-pullquote   (role) "@en .
+
+aam:Clause-doc-qna a cov:Clause ;
+    cov:clauseNumber "doc-qna" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-qna   (role) "@en .
+
+aam:Clause-doc-subtitle a cov:Clause ;
+    cov:clauseNumber "doc-subtitle" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-subtitle   (role) "@en .
+
+aam:Clause-doc-tip a cov:Clause ;
+    cov:clauseNumber "doc-tip" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-tip   (role) "@en .
+
+aam:Clause-doc-toc a cov:Clause ;
+    cov:clauseNumber "doc-toc" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " doc-toc   (role) "@en .
+
+aam:Clause-x4-security-considerations a cov:Clause ;
+    cov:clauseNumber "x4-security-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.  Security Considerations"@en .
+
+aam:Clause-dpub-aria-1-1-x5-privacy-considerations a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#x5-privacy-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 5.  Privacy Considerations"@en .
+
+aam:Clause-dpub-aria-1-1-a-change-log a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#a-change-log" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.  Change Log"@en .
+
+aam:Clause-dpub-aria-1-1-a-1-substantive-changes-since-the-last-candidate-recommendation-snapshot a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#a-1-substantive-changes-since-the-last-candidate-recommendation-snapshot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.1  Substantive changes since the  last Candidate Recommendation Snapshot "@en .
+
+aam:Clause-a-2-substantive-changes-since-the-dpub-aria-1-0-recommendation a cov:Clause ;
+    cov:clauseNumber "a-2-substantive-changes-since-the-dpub-aria-1-0-recommendation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.2  Substantive changes since the  DPUB-ARIA 1.0 Recommendation "@en .
+
+aam:Clause-dpub-aria-1-1-b-acknowledgments a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#b-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " B.  Acknowledgments"@en .
+
+aam:Clause-dpub-aria-1-1-b-1-aria-wg-participants-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#b-1-aria-wg-participants-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " B.1  ARIA WG participants at the time of publication"@en .
+
+aam:Clause-dpub-aria-1-1-b-2-enabling-funders a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#b-2-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " B.2  Enabling funders"@en .
+
+aam:Clause-dpub-aria-1-1-c-references a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#c-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " C.  References"@en .
+
+aam:Clause-dpub-aria-1-1-c-1-normative-references a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#c-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " C.1  Normative references"@en .
+
+aam:Clause-dpub-aria-1-1-c-2-informative-references a cov:Clause ;
+    cov:clauseNumber "dpub-aria-1.1#c-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " C.2  Informative references"@en .
+
+aam:Clause-graphics-aam-1-0-title a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Graphics Accessibility  API  Mappings"@en .
+
+aam:Clause-w3c-recommendation-02-october-2018 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-02-october-2018" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " W3C  Recommendation  02 October 2018 "@en .
+
+aam:Clause-graphics-aam-1-0-abstract a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-graphics-aam-1-0-sotd a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-graphics-aam-1-0-table-of-contents a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-graphics-aam-1-0-x1-introduction a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#x1-introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction  "@en .
+
+aam:Clause-graphics-aam-1-0-x2-conformance a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#x2-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance  "@en .
+
+aam:Clause-graphics-aam-1-0-x3-important-terms a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#x3-important-terms" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 3.  Important Terms  "@en .
+
+aam:Clause-graphics-aam-1-0-x4-mapping-wai-aria-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#x4-mapping-wai-aria-to-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.  Mapping  WAI-ARIA  to Accessibility  APIs   "@en .
+
+aam:Clause-graphics-aam-1-0-x4-1-general-rules-for-exposing-wai-aria-semantics a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.1  General rules for exposing  WAI-ARIA  semantics  "@en .
+
+aam:Clause-x5-conflicts-between-native-markup-semantics-and-wai-aria a cov:Clause ;
+    cov:clauseNumber "x5-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.  Conflicts between native markup semantics and  WAI-ARIA   "@en .
+
+aam:Clause-x6-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a cov:Clause ;
+    cov:clauseNumber "x6-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Exposing attributes that do not directly map to accessibility  API  properties  "@en .
+
+aam:Clause-x7-role-mapping a cov:Clause ;
+    cov:clauseNumber "x7-role-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.  Role mapping  "@en .
+
+aam:Clause-x7-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x7-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.1  General Rules  "@en .
+
+aam:Clause-x7-2-role-mapping-table a cov:Clause ;
+    cov:clauseNumber "x7-2-role-mapping-table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.2  Role Mapping Table  "@en .
+
+aam:Clause-graphics-aam-1-0-a-change-log a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#a-change-log" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  Change Log  "@en .
+
+aam:Clause-substantive-changes-since-the-last-public-working-draft a cov:Clause ;
+    cov:clauseNumber "substantive-changes-since-the-last-public-working-draft" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Substantive changes since the  last public working draft "@en .
+
+aam:Clause-a-1-substantive-changes-since-the-first-public-working-draft a cov:Clause ;
+    cov:clauseNumber "a-1-substantive-changes-since-the-first-public-working-draft" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1   Substantive changes since the  First Public Working Draft   "@en .
+
+aam:Clause-graphics-aam-1-0-b-acknowledgments a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#b-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.  Acknowledgments  "@en .
+
+aam:Clause-b-1-participants-active-in-the-svg-accessibility-task-force-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "b-1-participants-active-in-the-svg-accessibility-task-force-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.1  Participants active in the  SVG  accessibility task force at the time of publication  "@en .
+
+aam:Clause-b-2-participants-active-in-the-aria-wg-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "b-2-participants-active-in-the-aria-wg-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.2  Participants active in the ARIA WG at the time of publication  "@en .
+
+aam:Clause-b-3-enabling-funders a cov:Clause ;
+    cov:clauseNumber "b-3-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.3  Enabling funders  "@en .
+
+aam:Clause-graphics-aam-1-0-c-references a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#c-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.  References  "@en .
+
+aam:Clause-graphics-aam-1-0-c-1-normative-references a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#c-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.1  Normative references  "@en .
+
+aam:Clause-graphics-aam-1-0-c-2-informative-references a cov:Clause ;
+    cov:clauseNumber "graphics-aam-1.0#c-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " C.2  Informative references  "@en .
+
+aam:Clause-html-aam-1-0-title a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "HTML Accessibility API Mappings 1.0"@en .
+
+aam:Clause-html-aam-1-0-abstract a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-html-aam-1-0-sotd a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-html-aam-1-0-table-of-contents a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-html-aam-1-0-x1-introduction a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x1-introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction"@en .
+
+aam:Clause-html-aam-1-0-x1-1-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x1-1-accessibility-apis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.1  Accessibility  APIs "@en .
+
+aam:Clause-html-aam-1-0-x2-conformance a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x2-conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance"@en .
+
+aam:Clause-x2-1-deprecated a cov:Clause ;
+    cov:clauseNumber "x2-1-deprecated" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.1  Deprecated"@en .
+
+aam:Clause-x3-mapping-html-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x3-mapping-html-to-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.  Mapping  HTML  to Accessibility  APIs "@en .
+
+aam:Clause-html-aam-1-0-x3-1-general-rules-for-exposing-wai-aria-semantics a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x3-1-general-rules-for-exposing-wai-aria-semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.1  General Rules for Exposing  WAI-ARIA  Semantics"@en .
+
+aam:Clause-html-aam-1-0-x3-2-conflicts-between-native-markup-semantics-and-wai-aria a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x3-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.2  Conflicts Between Native Markup Semantics and  WAI-ARIA "@en .
+
+aam:Clause-x3-3-exposing-html-features-that-do-not-directly-map-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x3-3-exposing-html-features-that-do-not-directly-map-to-accessibility-apis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.3  Exposing  HTML  Features That Do Not Directly Map to Accessibility  APIs "@en .
+
+aam:Clause-minimum-role a cov:Clause ;
+    cov:clauseNumber "minimum-role" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.4  Exposing  HTML  Features That Require a Minimum Role"@en .
+
+aam:Clause-x3-5-html-element-role-mappings a cov:Clause ;
+    cov:clauseNumber "x3-5-html-element-role-mappings" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5   HTML  Element Role Mappings"@en .
+
+aam:Clause-platform-api-mapping-requirements a cov:Clause ;
+    cov:clauseNumber "platform-api-mapping-requirements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.1  Platform  API  mapping requirements"@en .
+
+aam:Clause-el-a a cov:Clause ;
+    cov:clauseNumber "el-a" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.2   a   (represents a hyperlink) "@en .
+
+aam:Clause-el-a-no-href a cov:Clause ;
+    cov:clauseNumber "el-a-no-href" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.3   a   (no  href  attribute) "@en .
+
+aam:Clause-el-abbr a cov:Clause ;
+    cov:clauseNumber "el-abbr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.4   abbr "@en .
+
+aam:Clause-el-address a cov:Clause ;
+    cov:clauseNumber "el-address" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.5   address "@en .
+
+aam:Clause-el-area a cov:Clause ;
+    cov:clauseNumber "el-area" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.6   area   (represents a hyperlink) "@en .
+
+aam:Clause-el-area-no-href a cov:Clause ;
+    cov:clauseNumber "el-area-no-href" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.7   area   (no  href  attribute) "@en .
+
+aam:Clause-el-article a cov:Clause ;
+    cov:clauseNumber "el-article" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.8   article "@en .
+
+aam:Clause-el-aside-ancestorbodymain a cov:Clause ;
+    cov:clauseNumber "el-aside-ancestorbodymain" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.9   aside  (scoped to the  body  or  main  element)"@en .
+
+aam:Clause-el-aside a cov:Clause ;
+    cov:clauseNumber "el-aside" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.10   aside  (scoped to a sectioning content element)"@en .
+
+aam:Clause-el-audio a cov:Clause ;
+    cov:clauseNumber "el-audio" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.11   audio "@en .
+
+aam:Clause-el-autonomous-custom-element a cov:Clause ;
+    cov:clauseNumber "el-autonomous-custom-element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.12  autonomous custom element"@en .
+
+aam:Clause-el-b a cov:Clause ;
+    cov:clauseNumber "el-b" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.13   b "@en .
+
+aam:Clause-el-base a cov:Clause ;
+    cov:clauseNumber "el-base" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.14   base "@en .
+
+aam:Clause-el-bdi a cov:Clause ;
+    cov:clauseNumber "el-bdi" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.15   bdi "@en .
+
+aam:Clause-el-bdo a cov:Clause ;
+    cov:clauseNumber "el-bdo" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.16   bdo "@en .
+
+aam:Clause-el-blockquote a cov:Clause ;
+    cov:clauseNumber "el-blockquote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.17   blockquote "@en .
+
+aam:Clause-el-body a cov:Clause ;
+    cov:clauseNumber "el-body" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.18   body "@en .
+
+aam:Clause-el-br a cov:Clause ;
+    cov:clauseNumber "el-br" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.19   br "@en .
+
+aam:Clause-el-button a cov:Clause ;
+    cov:clauseNumber "el-button" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.20   button "@en .
+
+aam:Clause-el-canvas a cov:Clause ;
+    cov:clauseNumber "el-canvas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.21   canvas "@en .
+
+aam:Clause-el-caption a cov:Clause ;
+    cov:clauseNumber "el-caption" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.22   caption "@en .
+
+aam:Clause-el-cite a cov:Clause ;
+    cov:clauseNumber "el-cite" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.23   cite "@en .
+
+aam:Clause-el-code a cov:Clause ;
+    cov:clauseNumber "el-code" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.24   code "@en .
+
+aam:Clause-el-col a cov:Clause ;
+    cov:clauseNumber "el-col" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.25   col "@en .
+
+aam:Clause-el-colgroup a cov:Clause ;
+    cov:clauseNumber "el-colgroup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.26   colgroup "@en .
+
+aam:Clause-el-data a cov:Clause ;
+    cov:clauseNumber "el-data" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.27   data "@en .
+
+aam:Clause-el-datalist a cov:Clause ;
+    cov:clauseNumber "el-datalist" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.28   datalist  (represents pre-defined options for  input  element)"@en .
+
+aam:Clause-el-dd a cov:Clause ;
+    cov:clauseNumber "el-dd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.29   dd "@en .
+
+aam:Clause-el-del a cov:Clause ;
+    cov:clauseNumber "el-del" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.30   del "@en .
+
+aam:Clause-el-details a cov:Clause ;
+    cov:clauseNumber "el-details" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.31   details "@en .
+
+aam:Clause-el-dfn a cov:Clause ;
+    cov:clauseNumber "el-dfn" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.32   dfn "@en .
+
+aam:Clause-el-dialog a cov:Clause ;
+    cov:clauseNumber "el-dialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.33   dialog "@en .
+
+aam:Clause-el-dir a cov:Clause ;
+    cov:clauseNumber "el-dir" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.34   dir  (obsolete)"@en .
+
+aam:Clause-el-div a cov:Clause ;
+    cov:clauseNumber "el-div" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.35   div "@en .
+
+aam:Clause-el-dl a cov:Clause ;
+    cov:clauseNumber "el-dl" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.36   dl "@en .
+
+aam:Clause-el-dt a cov:Clause ;
+    cov:clauseNumber "el-dt" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.37   dt "@en .
+
+aam:Clause-el-em a cov:Clause ;
+    cov:clauseNumber "el-em" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.38   em "@en .
+
+aam:Clause-el-embed a cov:Clause ;
+    cov:clauseNumber "el-embed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.39   embed "@en .
+
+aam:Clause-el-fieldset a cov:Clause ;
+    cov:clauseNumber "el-fieldset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.40   fieldset "@en .
+
+aam:Clause-el-figcaption a cov:Clause ;
+    cov:clauseNumber "el-figcaption" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.41   figcaption "@en .
+
+aam:Clause-el-figure a cov:Clause ;
+    cov:clauseNumber "el-figure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.42   figure "@en .
+
+aam:Clause-el-footer-ancestorbody a cov:Clause ;
+    cov:clauseNumber "el-footer-ancestorbody" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.43   footer  (scoped to the  body  element)"@en .
+
+aam:Clause-el-footer a cov:Clause ;
+    cov:clauseNumber "el-footer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.44   footer  (scoped to the  main  element, or a sectioning content element)"@en .
+
+aam:Clause-el-form a cov:Clause ;
+    cov:clauseNumber "el-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.45   form "@en .
+
+aam:Clause-el-form-associated-custom-element a cov:Clause ;
+    cov:clauseNumber "el-form-associated-custom-element" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.46  form-associated custom element"@en .
+
+aam:Clause-el-h1-h6 a cov:Clause ;
+    cov:clauseNumber "el-h1-h6" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.47   h1 ,  h2 ,  h3 ,  h4 ,  h5 , and  h6 "@en .
+
+aam:Clause-el-head a cov:Clause ;
+    cov:clauseNumber "el-head" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.48   head "@en .
+
+aam:Clause-el-header-ancestorbody a cov:Clause ;
+    cov:clauseNumber "el-header-ancestorbody" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.49   header  (scoped to the  body  element)"@en .
+
+aam:Clause-el-header a cov:Clause ;
+    cov:clauseNumber "el-header" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.50   header  (scoped to the  main  element, or a sectioning content element)"@en .
+
+aam:Clause-el-hgroup a cov:Clause ;
+    cov:clauseNumber "el-hgroup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.51   hgroup "@en .
+
+aam:Clause-el-hr a cov:Clause ;
+    cov:clauseNumber "el-hr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.52   hr "@en .
+
+aam:Clause-el-html a cov:Clause ;
+    cov:clauseNumber "el-html" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.53   html "@en .
+
+aam:Clause-el-i a cov:Clause ;
+    cov:clauseNumber "el-i" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.54   i "@en .
+
+aam:Clause-el-iframe a cov:Clause ;
+    cov:clauseNumber "el-iframe" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.55   iframe "@en .
+
+aam:Clause-el-img a cov:Clause ;
+    cov:clauseNumber "el-img" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.56   img "@en .
+
+aam:Clause-el-img-empty-alt a cov:Clause ;
+    cov:clauseNumber "el-img-empty-alt" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.57              img             ( alt  attribute value, when trimmed of  whitespace , is the empty string, i.e.,  alt=\"\" ,  alt=\" \" , or  alt  with no value in the markup)          "@en .
+
+aam:Clause-el-input-button a cov:Clause ;
+    cov:clauseNumber "el-input-button" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.58   input   ( type  attribute in the Button state) "@en .
+
+aam:Clause-el-input-checkbox a cov:Clause ;
+    cov:clauseNumber "el-input-checkbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.59   input   ( type  attribute in the Checkbox state) "@en .
+
+aam:Clause-el-input-color a cov:Clause ;
+    cov:clauseNumber "el-input-color" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.60   input   ( type  attribute in the Color state) "@en .
+
+aam:Clause-el-input-date a cov:Clause ;
+    cov:clauseNumber "el-input-date" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.61   input   ( type  attribute in the Date state) "@en .
+
+aam:Clause-el-input-datetime-local a cov:Clause ;
+    cov:clauseNumber "el-input-datetime-local" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.62   input   ( type  attribute in the Local Date and Time state) "@en .
+
+aam:Clause-el-input-email a cov:Clause ;
+    cov:clauseNumber "el-input-email" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.63   input   ( type  attribute in the E-mail state with no suggestions source element) "@en .
+
+aam:Clause-el-input-file a cov:Clause ;
+    cov:clauseNumber "el-input-file" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.64   input   ( type  attribute in the File Upload state) "@en .
+
+aam:Clause-el-input-hidden a cov:Clause ;
+    cov:clauseNumber "el-input-hidden" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.65   input   ( type  attribute in the Hidden state) "@en .
+
+aam:Clause-el-input-image a cov:Clause ;
+    cov:clauseNumber "el-input-image" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.66   input   ( type  attribute in the Image Button state) "@en .
+
+aam:Clause-el-input-month a cov:Clause ;
+    cov:clauseNumber "el-input-month" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.67   input   ( type  attribute in the Month state) "@en .
+
+aam:Clause-el-input-number a cov:Clause ;
+    cov:clauseNumber "el-input-number" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.68   input   ( type  attribute in the Number state) "@en .
+
+aam:Clause-el-input-password a cov:Clause ;
+    cov:clauseNumber "el-input-password" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.69   input   ( type  attribute in the Password state) "@en .
+
+aam:Clause-el-input-radio a cov:Clause ;
+    cov:clauseNumber "el-input-radio" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.70   input   ( type  attribute in the Radio Button state) "@en .
+
+aam:Clause-el-input-range a cov:Clause ;
+    cov:clauseNumber "el-input-range" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.71   input   ( type  attribute in the Range state) "@en .
+
+aam:Clause-el-input-reset a cov:Clause ;
+    cov:clauseNumber "el-input-reset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.72   input   ( type  attribute in the Reset Button state) "@en .
+
+aam:Clause-el-input-search a cov:Clause ;
+    cov:clauseNumber "el-input-search" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.73   input   ( type  attribute in the Search state with no suggestions source element) "@en .
+
+aam:Clause-el-input-submit a cov:Clause ;
+    cov:clauseNumber "el-input-submit" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.74   input   ( type  attribute in the Submit Button state) "@en .
+
+aam:Clause-el-input-tel a cov:Clause ;
+    cov:clauseNumber "el-input-tel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.75   input   ( type  attribute in the Telephone state with no suggestions source element) "@en .
+
+aam:Clause-el-input-text a cov:Clause ;
+    cov:clauseNumber "el-input-text" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.76   input   ( type  attribute in the Text state with no suggestions source element) "@en .
+
+aam:Clause-el-input-textetc-autocomplete a cov:Clause ;
+    cov:clauseNumber "el-input-textetc-autocomplete" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.77   input   ( type  attribute in the Text, Search, Telephone, URL, or E-mail states with a suggestions source element) "@en .
+
+aam:Clause-el-input-time a cov:Clause ;
+    cov:clauseNumber "el-input-time" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.78   input   ( type  attribute in the Time state) "@en .
+
+aam:Clause-el-input-url a cov:Clause ;
+    cov:clauseNumber "el-input-url" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.79   input   ( type  attribute in the URL state with no suggestions source element) "@en .
+
+aam:Clause-el-input-week a cov:Clause ;
+    cov:clauseNumber "el-input-week" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.80   input   ( type  attribute in the Week state) "@en .
+
+aam:Clause-el-ins a cov:Clause ;
+    cov:clauseNumber "el-ins" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.81   ins "@en .
+
+aam:Clause-el-kbd a cov:Clause ;
+    cov:clauseNumber "el-kbd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.82   kbd "@en .
+
+aam:Clause-el-label a cov:Clause ;
+    cov:clauseNumber "el-label" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.83   label "@en .
+
+aam:Clause-el-legend a cov:Clause ;
+    cov:clauseNumber "el-legend" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.84   legend "@en .
+
+aam:Clause-el-li a cov:Clause ;
+    cov:clauseNumber "el-li" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.85   li "@en .
+
+aam:Clause-el-link a cov:Clause ;
+    cov:clauseNumber "el-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.86   link "@en .
+
+aam:Clause-el-main a cov:Clause ;
+    cov:clauseNumber "el-main" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.87   main "@en .
+
+aam:Clause-el-map a cov:Clause ;
+    cov:clauseNumber "el-map" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.88   map "@en .
+
+aam:Clause-el-mark a cov:Clause ;
+    cov:clauseNumber "el-mark" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.89   mark "@en .
+
+aam:Clause-el-math a cov:Clause ;
+    cov:clauseNumber "el-math" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.90   math "@en .
+
+aam:Clause-el-menu a cov:Clause ;
+    cov:clauseNumber "el-menu" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.91   menu "@en .
+
+aam:Clause-el-meta a cov:Clause ;
+    cov:clauseNumber "el-meta" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.92   meta "@en .
+
+aam:Clause-el-meter a cov:Clause ;
+    cov:clauseNumber "el-meter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.93   meter "@en .
+
+aam:Clause-el-nav a cov:Clause ;
+    cov:clauseNumber "el-nav" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.94   nav "@en .
+
+aam:Clause-el-noscript a cov:Clause ;
+    cov:clauseNumber "el-noscript" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.95   noscript "@en .
+
+aam:Clause-el-object a cov:Clause ;
+    cov:clauseNumber "el-object" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.96   object "@en .
+
+aam:Clause-el-ol a cov:Clause ;
+    cov:clauseNumber "el-ol" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.97   ol "@en .
+
+aam:Clause-el-optgroup a cov:Clause ;
+    cov:clauseNumber "el-optgroup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.98   optgroup "@en .
+
+aam:Clause-el-option a cov:Clause ;
+    cov:clauseNumber "el-option" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.99   option   (in a list of options or represents a suggestion in a  datalist ) "@en .
+
+aam:Clause-el-output a cov:Clause ;
+    cov:clauseNumber "el-output" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.100   output "@en .
+
+aam:Clause-el-p a cov:Clause ;
+    cov:clauseNumber "el-p" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.101   p "@en .
+
+aam:Clause-el-param a cov:Clause ;
+    cov:clauseNumber "el-param" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.102   param "@en .
+
+aam:Clause-el-picture a cov:Clause ;
+    cov:clauseNumber "el-picture" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.103   picture "@en .
+
+aam:Clause-el-pre a cov:Clause ;
+    cov:clauseNumber "el-pre" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.104   pre "@en .
+
+aam:Clause-el-progress a cov:Clause ;
+    cov:clauseNumber "el-progress" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.105   progress "@en .
+
+aam:Clause-el-q a cov:Clause ;
+    cov:clauseNumber "el-q" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.106   q "@en .
+
+aam:Clause-el-rp a cov:Clause ;
+    cov:clauseNumber "el-rp" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.107   rp "@en .
+
+aam:Clause-el-rt a cov:Clause ;
+    cov:clauseNumber "el-rt" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.108   rt "@en .
+
+aam:Clause-el-ruby a cov:Clause ;
+    cov:clauseNumber "el-ruby" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.109   ruby "@en .
+
+aam:Clause-el-s a cov:Clause ;
+    cov:clauseNumber "el-s" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.110   s "@en .
+
+aam:Clause-el-samp a cov:Clause ;
+    cov:clauseNumber "el-samp" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.111   samp "@en .
+
+aam:Clause-el-script a cov:Clause ;
+    cov:clauseNumber "el-script" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.112   script "@en .
+
+aam:Clause-el-search a cov:Clause ;
+    cov:clauseNumber "el-search" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.113   search "@en .
+
+aam:Clause-el-section a cov:Clause ;
+    cov:clauseNumber "el-section" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.114   section "@en .
+
+aam:Clause-el-select-listbox a cov:Clause ;
+    cov:clauseNumber "el-select-listbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.115              select   (rendered as a  list box )          "@en .
+
+aam:Clause-el-select-combobox a cov:Clause ;
+    cov:clauseNumber "el-select-combobox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.116              select   (rendered as a  drop-down box )          "@en .
+
+aam:Clause-el-slot a cov:Clause ;
+    cov:clauseNumber "el-slot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.117   slot "@en .
+
+aam:Clause-el-small a cov:Clause ;
+    cov:clauseNumber "el-small" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.118   small "@en .
+
+aam:Clause-el-source a cov:Clause ;
+    cov:clauseNumber "el-source" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.119   source "@en .
+
+aam:Clause-el-span a cov:Clause ;
+    cov:clauseNumber "el-span" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.120   span "@en .
+
+aam:Clause-el-strong a cov:Clause ;
+    cov:clauseNumber "el-strong" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.121   strong "@en .
+
+aam:Clause-el-style a cov:Clause ;
+    cov:clauseNumber "el-style" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.122   style "@en .
+
+aam:Clause-el-sub a cov:Clause ;
+    cov:clauseNumber "el-sub" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.123   sub "@en .
+
+aam:Clause-el-summary a cov:Clause ;
+    cov:clauseNumber "el-summary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.124   summary "@en .
+
+aam:Clause-el-sup a cov:Clause ;
+    cov:clauseNumber "el-sup" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.125   sup "@en .
+
+aam:Clause-el-svg a cov:Clause ;
+    cov:clauseNumber "el-svg" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.126   svg "@en .
+
+aam:Clause-el-table a cov:Clause ;
+    cov:clauseNumber "el-table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.127   table "@en .
+
+aam:Clause-el-tbody a cov:Clause ;
+    cov:clauseNumber "el-tbody" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.128   tbody "@en .
+
+aam:Clause-el-td a cov:Clause ;
+    cov:clauseNumber "el-td" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.129   td  (ancestor  table  element has  table  role)"@en .
+
+aam:Clause-el-td-gridcell a cov:Clause ;
+    cov:clauseNumber "el-td-gridcell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.130   td  (ancestor  table  element has  grid  or  treegrid  role)"@en .
+
+aam:Clause-el-template a cov:Clause ;
+    cov:clauseNumber "el-template" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.131   template "@en .
+
+aam:Clause-el-textarea a cov:Clause ;
+    cov:clauseNumber "el-textarea" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.132   textarea "@en .
+
+aam:Clause-el-tfoot a cov:Clause ;
+    cov:clauseNumber "el-tfoot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.133   tfoot "@en .
+
+aam:Clause-el-th a cov:Clause ;
+    cov:clauseNumber "el-th" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.134   th   (is not a column header, row header, column group header or row group header, and ancestor  table  element has  table  role) "@en .
+
+aam:Clause-el-th-gridcell a cov:Clause ;
+    cov:clauseNumber "el-th-gridcell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.135              th   (is not a column header, row header, column group header or row group header, and ancestor  table  element has  grid  or  treegrid  role)          "@en .
+
+aam:Clause-el-th-columnheader a cov:Clause ;
+    cov:clauseNumber "el-th-columnheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.136   th   (is a column header or column group header) "@en .
+
+aam:Clause-el-th-rowheader a cov:Clause ;
+    cov:clauseNumber "el-th-rowheader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.137   th   (is a row header or row group header) "@en .
+
+aam:Clause-el-thead a cov:Clause ;
+    cov:clauseNumber "el-thead" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.138   thead "@en .
+
+aam:Clause-el-time a cov:Clause ;
+    cov:clauseNumber "el-time" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.139   time "@en .
+
+aam:Clause-el-title a cov:Clause ;
+    cov:clauseNumber "el-title" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.140   title "@en .
+
+aam:Clause-el-tr a cov:Clause ;
+    cov:clauseNumber "el-tr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.141   tr "@en .
+
+aam:Clause-el-track a cov:Clause ;
+    cov:clauseNumber "el-track" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.142   track "@en .
+
+aam:Clause-el-u a cov:Clause ;
+    cov:clauseNumber "el-u" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.143   u "@en .
+
+aam:Clause-el-ul a cov:Clause ;
+    cov:clauseNumber "el-ul" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.144   ul "@en .
+
+aam:Clause-el-var a cov:Clause ;
+    cov:clauseNumber "el-var" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.145   var "@en .
+
+aam:Clause-el-video a cov:Clause ;
+    cov:clauseNumber "el-video" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.146   video "@en .
+
+aam:Clause-el-wbr a cov:Clause ;
+    cov:clauseNumber "el-wbr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.5.147   wbr "@en .
+
+aam:Clause-x3-6-html-attribute-state-and-property-mappings a cov:Clause ;
+    cov:clauseNumber "x3-6-html-attribute-state-and-property-mappings" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6   HTML  Attribute State and Property Mappings"@en .
+
+aam:Clause-att-abbr a cov:Clause ;
+    cov:clauseNumber "att-abbr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.1   abbr "@en .
+
+aam:Clause-att-accept a cov:Clause ;
+    cov:clauseNumber "att-accept" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.2   accept "@en .
+
+aam:Clause-att-accept-charset a cov:Clause ;
+    cov:clauseNumber "att-accept-charset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.3   accept-charset "@en .
+
+aam:Clause-att-accesskey a cov:Clause ;
+    cov:clauseNumber "att-accesskey" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.4   accesskey "@en .
+
+aam:Clause-att-action a cov:Clause ;
+    cov:clauseNumber "att-action" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.5   action "@en .
+
+aam:Clause-att-allow a cov:Clause ;
+    cov:clauseNumber "att-allow" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.6   allow "@en .
+
+aam:Clause-att-allowfullscreen a cov:Clause ;
+    cov:clauseNumber "att-allowfullscreen" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.7   allowfullscreen "@en .
+
+aam:Clause-att-alt a cov:Clause ;
+    cov:clauseNumber "att-alt" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.8   alt "@en .
+
+aam:Clause-att-as a cov:Clause ;
+    cov:clauseNumber "att-as" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.9   as "@en .
+
+aam:Clause-att-async a cov:Clause ;
+    cov:clauseNumber "att-async" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.10   async "@en .
+
+aam:Clause-att-autocapitalize a cov:Clause ;
+    cov:clauseNumber "att-autocapitalize" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.11   autocapitalize "@en .
+
+aam:Clause-att-autocomplete-form a cov:Clause ;
+    cov:clauseNumber "att-autocomplete-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.12   autocomplete "@en .
+
+aam:Clause-att-autocomplete a cov:Clause ;
+    cov:clauseNumber "att-autocomplete" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.13   autocomplete "@en .
+
+aam:Clause-att-autofocus a cov:Clause ;
+    cov:clauseNumber "att-autofocus" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.14   autofocus "@en .
+
+aam:Clause-att-autoplay a cov:Clause ;
+    cov:clauseNumber "att-autoplay" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.15   autoplay "@en .
+
+aam:Clause-att-blocking a cov:Clause ;
+    cov:clauseNumber "att-blocking" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.16   blocking "@en .
+
+aam:Clause-att-charset-meta a cov:Clause ;
+    cov:clauseNumber "att-charset-meta" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.17   charset "@en .
+
+aam:Clause-att-checked a cov:Clause ;
+    cov:clauseNumber "att-checked" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.18   checked  (if present)"@en .
+
+aam:Clause-att-checked-absent a cov:Clause ;
+    cov:clauseNumber "att-checked-absent" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.19   checked  (if absent)"@en .
+
+aam:Clause-att-cite a cov:Clause ;
+    cov:clauseNumber "att-cite" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.20   cite "@en .
+
+aam:Clause-att-class a cov:Clause ;
+    cov:clauseNumber "att-class" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.21   class "@en .
+
+aam:Clause-att-color a cov:Clause ;
+    cov:clauseNumber "att-color" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.22   color "@en .
+
+aam:Clause-att-cols a cov:Clause ;
+    cov:clauseNumber "att-cols" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.23   cols "@en .
+
+aam:Clause-att-colspan a cov:Clause ;
+    cov:clauseNumber "att-colspan" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.24   colspan "@en .
+
+aam:Clause-att-command-popovers a cov:Clause ;
+    cov:clauseNumber "att-command-popovers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.25   command   (in the Toggle, Show, and Hide popover states) "@en .
+
+aam:Clause-att-command-dialogs a cov:Clause ;
+    cov:clauseNumber "att-command-dialogs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.26   command   (in the Close and Show Modal states) "@en .
+
+aam:Clause-att-commandfor a cov:Clause ;
+    cov:clauseNumber "att-commandfor" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.27   commandfor "@en .
+
+aam:Clause-att-content a cov:Clause ;
+    cov:clauseNumber "att-content" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.28   content "@en .
+
+aam:Clause-att-contenteditable a cov:Clause ;
+    cov:clauseNumber "att-contenteditable" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.29   contenteditable "@en .
+
+aam:Clause-att-controls a cov:Clause ;
+    cov:clauseNumber "att-controls" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.30   controls "@en .
+
+aam:Clause-att-coords a cov:Clause ;
+    cov:clauseNumber "att-coords" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.31   coords "@en .
+
+aam:Clause-att-crossorigin a cov:Clause ;
+    cov:clauseNumber "att-crossorigin" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.32   crossorigin "@en .
+
+aam:Clause-att-data a cov:Clause ;
+    cov:clauseNumber "att-data" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.33   data "@en .
+
+aam:Clause-att-datetime-delins a cov:Clause ;
+    cov:clauseNumber "att-datetime-delins" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.34   datetime "@en .
+
+aam:Clause-att-datetime-time a cov:Clause ;
+    cov:clauseNumber "att-datetime-time" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.35   datetime "@en .
+
+aam:Clause-att-decoding a cov:Clause ;
+    cov:clauseNumber "att-decoding" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.36   decoding "@en .
+
+aam:Clause-att-default a cov:Clause ;
+    cov:clauseNumber "att-default" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.37   default "@en .
+
+aam:Clause-att-defer a cov:Clause ;
+    cov:clauseNumber "att-defer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.38   defer "@en .
+
+aam:Clause-att-dir a cov:Clause ;
+    cov:clauseNumber "att-dir" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.39   dir "@en .
+
+aam:Clause-att-dir-bdo a cov:Clause ;
+    cov:clauseNumber "att-dir-bdo" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.40   dir "@en .
+
+aam:Clause-att-dirname a cov:Clause ;
+    cov:clauseNumber "att-dirname" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.41   dirname "@en .
+
+aam:Clause-att-disabled a cov:Clause ;
+    cov:clauseNumber "att-disabled" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.42   disabled "@en .
+
+aam:Clause-att-disabled-fieldset a cov:Clause ;
+    cov:clauseNumber "att-disabled-fieldset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.43   disabled "@en .
+
+aam:Clause-att-disabled-link a cov:Clause ;
+    cov:clauseNumber "att-disabled-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.44   disabled "@en .
+
+aam:Clause-att-download a cov:Clause ;
+    cov:clauseNumber "att-download" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.45   download "@en .
+
+aam:Clause-att-draggable a cov:Clause ;
+    cov:clauseNumber "att-draggable" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.46   draggable "@en .
+
+aam:Clause-att-enctype a cov:Clause ;
+    cov:clauseNumber "att-enctype" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.47   enctype "@en .
+
+aam:Clause-att-enterkeyhint a cov:Clause ;
+    cov:clauseNumber "att-enterkeyhint" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.48   enterkeyhint "@en .
+
+aam:Clause-att-fetchpriority a cov:Clause ;
+    cov:clauseNumber "att-fetchpriority" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.49   fetchpriority "@en .
+
+aam:Clause-att-for-label a cov:Clause ;
+    cov:clauseNumber "att-for-label" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.50   for "@en .
+
+aam:Clause-att-for-output a cov:Clause ;
+    cov:clauseNumber "att-for-output" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.51   for "@en .
+
+aam:Clause-att-form a cov:Clause ;
+    cov:clauseNumber "att-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.52   form "@en .
+
+aam:Clause-att-formaction a cov:Clause ;
+    cov:clauseNumber "att-formaction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.53   formaction "@en .
+
+aam:Clause-att-formenctype a cov:Clause ;
+    cov:clauseNumber "att-formenctype" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.54   formenctype "@en .
+
+aam:Clause-att-formmethod a cov:Clause ;
+    cov:clauseNumber "att-formmethod" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.55   formmethod "@en .
+
+aam:Clause-att-formnovalidate a cov:Clause ;
+    cov:clauseNumber "att-formnovalidate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.56   formnovalidate "@en .
+
+aam:Clause-att-formtarget a cov:Clause ;
+    cov:clauseNumber "att-formtarget" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.57   formtarget "@en .
+
+aam:Clause-att-headers a cov:Clause ;
+    cov:clauseNumber "att-headers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.58   headers "@en .
+
+aam:Clause-att-height a cov:Clause ;
+    cov:clauseNumber "att-height" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.59   height "@en .
+
+aam:Clause-att-hidden a cov:Clause ;
+    cov:clauseNumber "att-hidden" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.60   hidden "@en .
+
+aam:Clause-att-high a cov:Clause ;
+    cov:clauseNumber "att-high" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.61   high "@en .
+
+aam:Clause-att-href a cov:Clause ;
+    cov:clauseNumber "att-href" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.62   href "@en .
+
+aam:Clause-att-href-link a cov:Clause ;
+    cov:clauseNumber "att-href-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.63   href "@en .
+
+aam:Clause-att-hreflang a cov:Clause ;
+    cov:clauseNumber "att-hreflang" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.64   hreflang "@en .
+
+aam:Clause-att-http-equiv a cov:Clause ;
+    cov:clauseNumber "att-http-equiv" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.65   http-equiv "@en .
+
+aam:Clause-att-id a cov:Clause ;
+    cov:clauseNumber "att-id" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.66   id "@en .
+
+aam:Clause-att-inert a cov:Clause ;
+    cov:clauseNumber "att-inert" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.67   inert "@en .
+
+aam:Clause-att-indeterminate a cov:Clause ;
+    cov:clauseNumber "att-indeterminate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.68   indeterminate [IDL] "@en .
+
+aam:Clause-att-ismap a cov:Clause ;
+    cov:clauseNumber "att-ismap" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.69   ismap "@en .
+
+aam:Clause-att-itemid a cov:Clause ;
+    cov:clauseNumber "att-itemid" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.70   itemid "@en .
+
+aam:Clause-att-itemprop a cov:Clause ;
+    cov:clauseNumber "att-itemprop" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.71   itemprop "@en .
+
+aam:Clause-att-itemref a cov:Clause ;
+    cov:clauseNumber "att-itemref" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.72   itemref "@en .
+
+aam:Clause-att-itemscope a cov:Clause ;
+    cov:clauseNumber "att-itemscope" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.73   itemscope "@en .
+
+aam:Clause-att-itemtype a cov:Clause ;
+    cov:clauseNumber "att-itemtype" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.74   itemtype "@en .
+
+aam:Clause-att-kind a cov:Clause ;
+    cov:clauseNumber "att-kind" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.75   kind "@en .
+
+aam:Clause-att-label a cov:Clause ;
+    cov:clauseNumber "att-label" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.76   label "@en .
+
+aam:Clause-att-lang a cov:Clause ;
+    cov:clauseNumber "att-lang" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.77   lang "@en .
+
+aam:Clause-att-list a cov:Clause ;
+    cov:clauseNumber "att-list" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.78   list "@en .
+
+aam:Clause-att-loop a cov:Clause ;
+    cov:clauseNumber "att-loop" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.79   loop "@en .
+
+aam:Clause-att-low a cov:Clause ;
+    cov:clauseNumber "att-low" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.80   low "@en .
+
+aam:Clause-att-max-input a cov:Clause ;
+    cov:clauseNumber "att-max-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.81   max "@en .
+
+aam:Clause-att-max a cov:Clause ;
+    cov:clauseNumber "att-max" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.82   max "@en .
+
+aam:Clause-att-maxlength a cov:Clause ;
+    cov:clauseNumber "att-maxlength" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.83   maxlength "@en .
+
+aam:Clause-att-media a cov:Clause ;
+    cov:clauseNumber "att-media" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.84   media "@en .
+
+aam:Clause-att-method a cov:Clause ;
+    cov:clauseNumber "att-method" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.85   method "@en .
+
+aam:Clause-att-min-input a cov:Clause ;
+    cov:clauseNumber "att-min-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.86   min "@en .
+
+aam:Clause-att-min a cov:Clause ;
+    cov:clauseNumber "att-min" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.87   min "@en .
+
+aam:Clause-att-minlength a cov:Clause ;
+    cov:clauseNumber "att-minlength" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.88   minlength "@en .
+
+aam:Clause-att-multiple-input a cov:Clause ;
+    cov:clauseNumber "att-multiple-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.89   multiple "@en .
+
+aam:Clause-att-multiple-select a cov:Clause ;
+    cov:clauseNumber "att-multiple-select" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.90   multiple "@en .
+
+aam:Clause-att-muted a cov:Clause ;
+    cov:clauseNumber "att-muted" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.91   muted "@en .
+
+aam:Clause-att-name a cov:Clause ;
+    cov:clauseNumber "att-name" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.92   name "@en .
+
+aam:Clause-att-name-form a cov:Clause ;
+    cov:clauseNumber "att-name-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.93   name "@en .
+
+aam:Clause-att-name-iframe a cov:Clause ;
+    cov:clauseNumber "att-name-iframe" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.94   name "@en .
+
+aam:Clause-att-name-map a cov:Clause ;
+    cov:clauseNumber "att-name-map" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.95   name "@en .
+
+aam:Clause-att-name-meta a cov:Clause ;
+    cov:clauseNumber "att-name-meta" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.96   name "@en .
+
+aam:Clause-att-name-slot a cov:Clause ;
+    cov:clauseNumber "att-name-slot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.97   name "@en .
+
+aam:Clause-att-nomodule a cov:Clause ;
+    cov:clauseNumber "att-nomodule" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.98   nomodule "@en .
+
+aam:Clause-att-nonce a cov:Clause ;
+    cov:clauseNumber "att-nonce" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.99   nonce "@en .
+
+aam:Clause-att-novalidate a cov:Clause ;
+    cov:clauseNumber "att-novalidate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.100   novalidate "@en .
+
+aam:Clause-att-open-details a cov:Clause ;
+    cov:clauseNumber "att-open-details" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.101   open "@en .
+
+aam:Clause-att-open-dialog a cov:Clause ;
+    cov:clauseNumber "att-open-dialog" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.102   open "@en .
+
+aam:Clause-att-optimum a cov:Clause ;
+    cov:clauseNumber "att-optimum" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.103   optimum "@en .
+
+aam:Clause-att-pattern a cov:Clause ;
+    cov:clauseNumber "att-pattern" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.104   pattern "@en .
+
+aam:Clause-att-ping a cov:Clause ;
+    cov:clauseNumber "att-ping" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.105   ping "@en .
+
+aam:Clause-att-placeholder a cov:Clause ;
+    cov:clauseNumber "att-placeholder" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.106   placeholder "@en .
+
+aam:Clause-att-playsinline a cov:Clause ;
+    cov:clauseNumber "att-playsinline" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.107   playsinline "@en .
+
+aam:Clause-att-popover a cov:Clause ;
+    cov:clauseNumber "att-popover" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.108   popover "@en .
+
+aam:Clause-att-popovertarget a cov:Clause ;
+    cov:clauseNumber "att-popovertarget" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.109   popovertarget "@en .
+
+aam:Clause-att-popovertargetaction a cov:Clause ;
+    cov:clauseNumber "att-popovertargetaction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.110   popovertargetaction "@en .
+
+aam:Clause-att-poster a cov:Clause ;
+    cov:clauseNumber "att-poster" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.111   poster "@en .
+
+aam:Clause-att-preload a cov:Clause ;
+    cov:clauseNumber "att-preload" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.112   preload "@en .
+
+aam:Clause-att-readonly a cov:Clause ;
+    cov:clauseNumber "att-readonly" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.113   readonly "@en .
+
+aam:Clause-att-referrerpolicy a cov:Clause ;
+    cov:clauseNumber "att-referrerpolicy" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.114   referrerpolicy "@en .
+
+aam:Clause-att-rel a cov:Clause ;
+    cov:clauseNumber "att-rel" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.115   rel "@en .
+
+aam:Clause-att-required a cov:Clause ;
+    cov:clauseNumber "att-required" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.116   required "@en .
+
+aam:Clause-att-reversed a cov:Clause ;
+    cov:clauseNumber "att-reversed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.117   reversed "@en .
+
+aam:Clause-att-rows a cov:Clause ;
+    cov:clauseNumber "att-rows" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.118   rows "@en .
+
+aam:Clause-att-rowspan a cov:Clause ;
+    cov:clauseNumber "att-rowspan" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.119   rowspan "@en .
+
+aam:Clause-att-sandbox a cov:Clause ;
+    cov:clauseNumber "att-sandbox" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.120   sandbox "@en .
+
+aam:Clause-att-scope a cov:Clause ;
+    cov:clauseNumber "att-scope" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.121   scope "@en .
+
+aam:Clause-att-selected a cov:Clause ;
+    cov:clauseNumber "att-selected" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.122   selected "@en .
+
+aam:Clause-att-shape a cov:Clause ;
+    cov:clauseNumber "att-shape" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.123   shape "@en .
+
+aam:Clause-att-size a cov:Clause ;
+    cov:clauseNumber "att-size" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.124   size "@en .
+
+aam:Clause-att-sizes a cov:Clause ;
+    cov:clauseNumber "att-sizes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.125   sizes "@en .
+
+aam:Clause-att-sizes-img-source a cov:Clause ;
+    cov:clauseNumber "att-sizes-img-source" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.126   sizes "@en .
+
+aam:Clause-att-slot a cov:Clause ;
+    cov:clauseNumber "att-slot" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.127   slot "@en .
+
+aam:Clause-att-span a cov:Clause ;
+    cov:clauseNumber "att-span" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.128   span "@en .
+
+aam:Clause-att-spellcheck a cov:Clause ;
+    cov:clauseNumber "att-spellcheck" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.129   spellcheck "@en .
+
+aam:Clause-att-src-media a cov:Clause ;
+    cov:clauseNumber "att-src-media" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.130   src "@en .
+
+aam:Clause-att-srcdoc a cov:Clause ;
+    cov:clauseNumber "att-srcdoc" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.131   srcdoc "@en .
+
+aam:Clause-att-srclang a cov:Clause ;
+    cov:clauseNumber "att-srclang" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.132   srclang "@en .
+
+aam:Clause-att-srcset a cov:Clause ;
+    cov:clauseNumber "att-srcset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.133   srcset "@en .
+
+aam:Clause-att-start a cov:Clause ;
+    cov:clauseNumber "att-start" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.134   start "@en .
+
+aam:Clause-att-step a cov:Clause ;
+    cov:clauseNumber "att-step" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.135   step "@en .
+
+aam:Clause-att-style a cov:Clause ;
+    cov:clauseNumber "att-style" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.136   style "@en .
+
+aam:Clause-att-tabindex a cov:Clause ;
+    cov:clauseNumber "att-tabindex" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.137   tabindex "@en .
+
+aam:Clause-att-target a cov:Clause ;
+    cov:clauseNumber "att-target" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.138   target "@en .
+
+aam:Clause-att-target-base a cov:Clause ;
+    cov:clauseNumber "att-target-base" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.139   target "@en .
+
+aam:Clause-att-target-form a cov:Clause ;
+    cov:clauseNumber "att-target-form" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.140   target "@en .
+
+aam:Clause-att-title a cov:Clause ;
+    cov:clauseNumber "att-title" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.141   title "@en .
+
+aam:Clause-att-title-abbr a cov:Clause ;
+    cov:clauseNumber "att-title-abbr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.142   title "@en .
+
+aam:Clause-att-title-link a cov:Clause ;
+    cov:clauseNumber "att-title-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.143   title "@en .
+
+aam:Clause-att-title-style a cov:Clause ;
+    cov:clauseNumber "att-title-style" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.144   title "@en .
+
+aam:Clause-att-translate a cov:Clause ;
+    cov:clauseNumber "att-translate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.145   translate "@en .
+
+aam:Clause-att-type-hyperlink a cov:Clause ;
+    cov:clauseNumber "att-type-hyperlink" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.146   type "@en .
+
+aam:Clause-att-type-button a cov:Clause ;
+    cov:clauseNumber "att-type-button" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.147   type "@en .
+
+aam:Clause-att-type-embed a cov:Clause ;
+    cov:clauseNumber "att-type-embed" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.148   type "@en .
+
+aam:Clause-att-type-input a cov:Clause ;
+    cov:clauseNumber "att-type-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.149   type "@en .
+
+aam:Clause-att-type-ol a cov:Clause ;
+    cov:clauseNumber "att-type-ol" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.150   type "@en .
+
+aam:Clause-att-usemap a cov:Clause ;
+    cov:clauseNumber "att-usemap" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.151   usemap "@en .
+
+aam:Clause-att-value-button a cov:Clause ;
+    cov:clauseNumber "att-value-button" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.152   value "@en .
+
+aam:Clause-att-value-data a cov:Clause ;
+    cov:clauseNumber "att-value-data" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.153   value "@en .
+
+aam:Clause-att-value-input a cov:Clause ;
+    cov:clauseNumber "att-value-input" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.154   value "@en .
+
+aam:Clause-att-value-input-buttons a cov:Clause ;
+    cov:clauseNumber "att-value-input-buttons" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.155   value "@en .
+
+aam:Clause-att-value-input-checkbox-hidden-radio a cov:Clause ;
+    cov:clauseNumber "att-value-input-checkbox-hidden-radio" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.156   value "@en .
+
+aam:Clause-att-value-input-color a cov:Clause ;
+    cov:clauseNumber "att-value-input-color" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.157   value "@en .
+
+aam:Clause-att-value-input-image a cov:Clause ;
+    cov:clauseNumber "att-value-input-image" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.158   value "@en .
+
+aam:Clause-att-value-li a cov:Clause ;
+    cov:clauseNumber "att-value-li" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.159   value "@en .
+
+aam:Clause-att-value-meter a cov:Clause ;
+    cov:clauseNumber "att-value-meter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.160   value "@en .
+
+aam:Clause-att-width a cov:Clause ;
+    cov:clauseNumber "att-width" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.161   width "@en .
+
+aam:Clause-att-wrap a cov:Clause ;
+    cov:clauseNumber "att-wrap" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.6.162   wrap "@en .
+
+aam:Clause-x4-accessible-name-and-description-computation a cov:Clause ;
+    cov:clauseNumber "x4-accessible-name-and-description-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.  Accessible Name and Description Computation"@en .
+
+aam:Clause-x4-1-accessible-name-computations-by-html-element a cov:Clause ;
+    cov:clauseNumber "x4-1-accessible-name-computations-by-html-element" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1  Accessible Name Computations By  HTML  Element"@en .
+
+aam:Clause-x4-1-1-input-type-text-input-type-password-input-type-number-input-type-search-input-type-tel-input-type-email-input-type-url-and-textarea-elements-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-1-input-type-text-input-type-password-input-type-number-input-type-search-input-type-tel-input-type-email-input-type-url-and-textarea-elements-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.1                input type=\"text\" ,  input type=\"password\" ,  input type=\"number\" ,  input type=\"search\" ,  input type=\"tel\" ,  input type=\"email\" ,  input type=\"url\"  and  textarea  Elements Accessible             Name Computation           "@en .
+
+aam:Clause-x4-1-2-input-type-button-input-type-submit-and-input-type-reset-elements-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-2-input-type-button-input-type-submit-and-input-type-reset-elements-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.2   input type=\"button\" ,  input type=\"submit\"  and  input type=\"reset\"  Elements Accessible Name Computation"@en .
+
+aam:Clause-x4-1-3-input-type-image-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-3-input-type-image-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.3   input type=\"image\"  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-4-button-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-4-button-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.4   button  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-5-fieldset-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-5-fieldset-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.5   fieldset  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-6-output-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-6-output-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.6   output  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-7-other-form-elements-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-7-other-form-elements-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.7  Other Form Elements Accessible Name Computation"@en .
+
+aam:Clause-x4-1-8-summary-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-8-summary-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.8   summary  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-9-figure-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-9-figure-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.9   figure  Element Accessible Name Computation"@en .
+
+aam:Clause-el-img-name a cov:Clause ;
+    cov:clauseNumber "el-img-name" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.10   img  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-11-table-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-11-table-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.11   table  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-12-tr-td-th-elements-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-12-tr-td-th-elements-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.12   tr ,  td ,  th  Elements Accessible Name Computation"@en .
+
+aam:Clause-x4-1-13-a-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-13-a-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.13   a  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-14-area-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-14-area-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.14   area  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-15-iframe-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-15-iframe-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.15   iframe  Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-16-section-and-grouping-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-16-section-and-grouping-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.16  Section and Grouping Element Accessible Name Computation"@en .
+
+aam:Clause-x4-1-17-text-level-element-accessible-name-computation a cov:Clause ;
+    cov:clauseNumber "x4-1-17-text-level-element-accessible-name-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.1.17  Text-level Element Accessible Name Computation"@en .
+
+aam:Clause-x4-2-accessible-description-computation a cov:Clause ;
+    cov:clauseNumber "x4-2-accessible-description-computation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 4.2  Accessible Description Computation"@en .
+
+aam:Clause-html-aam-1-0-x5-privacy-considerations a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x5-privacy-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.  Privacy considerations"@en .
+
+aam:Clause-html-aam-1-0-x6-security-considerations a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#x6-security-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  Security considerations"@en .
+
+aam:Clause-html-aam-1-0-a-appendices a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#a-appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  Appendices"@en .
+
+aam:Clause-a-1-change-log a cov:Clause ;
+    cov:clauseNumber "a-1-change-log" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Change Log"@en .
+
+aam:Clause-a-1-1-substantive-changes-since-moving-to-the-accessible-rich-internet-applications-working-group-03-nov-2019 a cov:Clause ;
+    cov:clauseNumber "a-1-1-substantive-changes-since-moving-to-the-accessible-rich-internet-applications-working-group-03-nov-2019" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1.1  Substantive changes since moving to the  Accessible Rich Internet Applications Working Group  (03-Nov-2019)"@en .
+
+aam:Clause-substantive-changes-since-moving-to-the-web-application-working-group-formerly-web-platform-wg-01-oct-2016-0 a cov:Clause ;
+    cov:clauseNumber "substantive-changes-since-moving-to-the-web-application-working-group-formerly-web-platform-wg-01-oct-2016-0" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Substantive changes since moving to the Web Application Working Group (formerly Web Platform WG) (01-Oct-2016)"@en .
+
+aam:Clause-html-aam-1-0-a-2-acknowledgments a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#a-2-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Acknowledgments"@en .
+
+aam:Clause-a-2-1-aria-wg-participants-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "a-2-1-aria-wg-participants-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2.1  ARIA WG participants at the time of publication"@en .
+
+aam:Clause-a-2-2-enabling-funders a cov:Clause ;
+    cov:clauseNumber "a-2-2-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2.2  Enabling funders"@en .
+
+aam:Clause-html-aam-1-0-b-references a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#b-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.  References"@en .
+
+aam:Clause-html-aam-1-0-b-1-normative-references a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#b-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.1  Normative references"@en .
+
+aam:Clause-html-aam-1-0-b-2-informative-references a cov:Clause ;
+    cov:clauseNumber "html-aam-1.0#b-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.2  Informative references"@en .
+
+aam:Clause-html-aria-title a cov:Clause ;
+    cov:clauseNumber "html-aria#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label "ARIA in HTML"@en .
+
+aam:Clause-html-aria-abstract a cov:Clause ;
+    cov:clauseNumber "html-aria#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-html-aria-sotd a cov:Clause ;
+    cov:clauseNumber "html-aria#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-html-aria-table-of-contents a cov:Clause ;
+    cov:clauseNumber "html-aria#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-rules-wd a cov:Clause ;
+    cov:clauseNumber "rules-wd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 1.           Author requirements for use of ARIA in HTML       "@en .
+
+aam:Clause-x2-aria-semantics-that-extend-and-diverge-from-html a cov:Clause ;
+    cov:clauseNumber "x2-aria-semantics-that-extend-and-diverge-from-html" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 2.  ARIA semantics that extend and diverge from HTML"@en .
+
+aam:Clause-x3-author-guidance-to-avoid-incorrect-use-of-aria a cov:Clause ;
+    cov:clauseNumber "x3-author-guidance-to-avoid-incorrect-use-of-aria" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.           Author guidance to avoid incorrect use of ARIA       "@en .
+
+aam:Clause-x3-1-avoid-overriding-interactive-elements-with-non-interactive-roles a cov:Clause ;
+    cov:clauseNumber "x3-1-avoid-overriding-interactive-elements-with-non-interactive-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.1             Avoid overriding interactive elements with non-interactive roles         "@en .
+
+aam:Clause-x3-2-avoid-specifying-redundant-roles a cov:Clause ;
+    cov:clauseNumber "x3-2-avoid-specifying-redundant-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.2             Avoid specifying redundant roles         "@en .
+
+aam:Clause-side-effects a cov:Clause ;
+    cov:clauseNumber "side-effects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.3             Be cautious of side effects         "@en .
+
+aam:Clause-x3-4-adhere-to-the-rules-of-aria a cov:Clause ;
+    cov:clauseNumber "x3-4-adhere-to-the-rules-of-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.4  Adhere to the rules of ARIA"@en .
+
+aam:Clause-x3-5-adhere-to-the-rules-of-html a cov:Clause ;
+    cov:clauseNumber "x3-5-adhere-to-the-rules-of-html" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 3.5  Adhere to the rules of HTML"@en .
+
+aam:Clause-docconformance a cov:Clause ;
+    cov:clauseNumber "docconformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.           Document conformance requirements for use of ARIA attributes in HTML       "@en .
+
+aam:Clause-docconformance-naming a cov:Clause ;
+    cov:clauseNumber "docconformance-naming" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.1             Requirements for use of ARIA attributes to name  elements         "@en .
+
+aam:Clause-docconformance-attr a cov:Clause ;
+    cov:clauseNumber "docconformance-attr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.2             Requirements for use of ARIA attributes in place of equivalent HTML attributes         "@en .
+
+aam:Clause-docconformance-deprecated a cov:Clause ;
+    cov:clauseNumber "docconformance-deprecated" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.3             Requirements for deprecated ARIA role, state and property attributes         "@en .
+
+aam:Clause-x4-3-1-deprecated-aria-roles a cov:Clause ;
+    cov:clauseNumber "x4-3-1-deprecated-aria-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.3.1  Deprecated ARIA roles"@en .
+
+aam:Clause-x4-3-2-deprecated-dpub-aria-roles a cov:Clause ;
+    cov:clauseNumber "x4-3-2-deprecated-dpub-aria-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.3.2  Deprecated DPub ARIA roles"@en .
+
+aam:Clause-x4-3-3-deprecated-aria-attributes a cov:Clause ;
+    cov:clauseNumber "x4-3-3-deprecated-aria-attributes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.3.3  Deprecated ARIA attributes"@en .
+
+aam:Clause-case-sensitivity a cov:Clause ;
+    cov:clauseNumber "case-sensitivity" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 4.4           Case requirements for ARIA role, state and property attributes       "@en .
+
+aam:Clause-x5-allowed-descendants-of-aria-roles a cov:Clause ;
+    cov:clauseNumber "x5-allowed-descendants-of-aria-roles" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 5.           Allowed descendants of ARIA roles       "@en .
+
+aam:Clause-x6-conformance a cov:Clause ;
+    cov:clauseNumber "x6-conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 6.  Conformance"@en .
+
+aam:Clause-x6-1-conformance-checking-requirements a cov:Clause ;
+    cov:clauseNumber "x6-1-conformance-checking-requirements" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 6.1  Conformance checking requirements"@en .
+
+aam:Clause-x7-privacy-and-security-considerations a cov:Clause ;
+    cov:clauseNumber "x7-privacy-and-security-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " 7.           Privacy and security considerations       "@en .
+
+aam:Clause-html-aria-a-references a cov:Clause ;
+    cov:clauseNumber "html-aria#a-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.  References"@en .
+
+aam:Clause-html-aria-a-1-normative-references a cov:Clause ;
+    cov:clauseNumber "html-aria#a-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.1  Normative references"@en .
+
+aam:Clause-html-aria-a-2-informative-references a cov:Clause ;
+    cov:clauseNumber "html-aria#a-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P5" ;
+    rdfs:label " A.2  Informative references"@en .
+
+aam:Clause-svg-aam-1-0-title a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#title" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label "SVG Accessibility API Mappings"@en .
+
+aam:Clause-svg-aam-1-0-abstract a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Abstract"@en .
+
+aam:Clause-svg-aam-1-0-sotd a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#sotd" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2" ;
+    rdfs:label "Status of This Document"@en .
+
+aam:Clause-svg-aam-1-0-table-of-contents a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#table-of-contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label "Table of Contents"@en .
+
+aam:Clause-svg-aam-1-0-x1-introduction a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#x1-introduction" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.  Introduction"@en .
+
+aam:Clause-x1-1-history-and-purpose a cov:Clause ;
+    cov:clauseNumber "x1-1-history-and-purpose" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.1  History and Purpose"@en .
+
+aam:Clause-x1-2-relationship-to-other-specifications a cov:Clause ;
+    cov:clauseNumber "x1-2-relationship-to-other-specifications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.2  Relationship to Other Specifications"@en .
+
+aam:Clause-x1-3-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "x1-3-accessibility-apis" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.3  Accessibility  APIs "@en .
+
+aam:Clause-x1-4-the-accessibility-tree-and-the-dom-tree a cov:Clause ;
+    cov:clauseNumber "x1-4-the-accessibility-tree-and-the-dom-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 1.4  The Accessibility Tree and the  DOM  Tree"@en .
+
+aam:Clause-svg-aam-1-0-x2-conformance a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#x2-conformance" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P2" ;
+    rdfs:label " 2.  Conformance"@en .
+
+aam:Clause-x2-1-normative-user-agent-implementation-requirements-for-svg a cov:Clause ;
+    cov:clauseNumber "x2-1-normative-user-agent-implementation-requirements-for-svg" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 2.1  Normative User Agent Implementation Requirements for  SVG "@en .
+
+aam:Clause-x3-supporting-keyboard-navigation a cov:Clause ;
+    cov:clauseNumber "x3-supporting-keyboard-navigation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 3.  Supporting Keyboard Navigation"@en .
+
+aam:Clause-svg-aam-1-0-x4-mapping-wai-aria-to-accessibility-apis a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#x4-mapping-wai-aria-to-accessibility-apis" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.  Mapping  WAI-ARIA  to Accessibility  APIs "@en .
+
+aam:Clause-svg-aam-1-0-x4-1-general-rules-for-exposing-wai-aria-semantics a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.1  General rules for exposing  WAI-ARIA  semantics"@en .
+
+aam:Clause-x4-1-1-excluding-elements-from-the-accessibility-tree a cov:Clause ;
+    cov:clauseNumber "x4-1-1-excluding-elements-from-the-accessibility-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.1.1  Excluding Elements from the Accessibility Tree"@en .
+
+aam:Clause-x4-1-2-including-elements-in-the-accessibility-tree a cov:Clause ;
+    cov:clauseNumber "x4-1-2-including-elements-in-the-accessibility-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.1.2  Including Elements in the Accessibility Tree"@en .
+
+aam:Clause-x4-2-conflicts-between-native-markup-semantics-and-wai-aria a cov:Clause ;
+    cov:clauseNumber "x4-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.2  Conflicts between native markup semantics and  WAI-ARIA "@en .
+
+aam:Clause-x4-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a cov:Clause ;
+    cov:clauseNumber "x4-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 4.3  Exposing attributes that do not directly map to accessibility  API  properties"@en .
+
+aam:Clause-x5-role-mapping a cov:Clause ;
+    cov:clauseNumber "x5-role-mapping" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.  Role mapping"@en .
+
+aam:Clause-x5-1-general-rules a cov:Clause ;
+    cov:clauseNumber "x5-1-general-rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.1  General Rules"@en .
+
+aam:Clause-x5-2-svg-element-mapping-tables a cov:Clause ;
+    cov:clauseNumber "x5-2-svg-element-mapping-tables" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2   SVG  Element Mapping Tables"@en .
+
+aam:Clause-role-map-a a cov:Clause ;
+    cov:clauseNumber "role-map-a" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.1   a "@en .
+
+aam:Clause-role-map-animate a cov:Clause ;
+    cov:clauseNumber "role-map-animate" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.2   animate "@en .
+
+aam:Clause-role-map-animatemotion a cov:Clause ;
+    cov:clauseNumber "role-map-animatemotion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.3   animateMotion "@en .
+
+aam:Clause-role-map-animatetransform a cov:Clause ;
+    cov:clauseNumber "role-map-animatetransform" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.4   animateTransform "@en .
+
+aam:Clause-role-map-circle a cov:Clause ;
+    cov:clauseNumber "role-map-circle" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.5   circle "@en .
+
+aam:Clause-role-clippath a cov:Clause ;
+    cov:clauseNumber "role-clippath" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.6   clipPath "@en .
+
+aam:Clause-role-map-defs a cov:Clause ;
+    cov:clauseNumber "role-map-defs" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.7   defs "@en .
+
+aam:Clause-role-map-desc a cov:Clause ;
+    cov:clauseNumber "role-map-desc" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.8   desc "@en .
+
+aam:Clause-role-map-ellipse a cov:Clause ;
+    cov:clauseNumber "role-map-ellipse" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.9   ellipse "@en .
+
+aam:Clause-role-map-feblend a cov:Clause ;
+    cov:clauseNumber "role-map-feblend" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.10   feBlend "@en .
+
+aam:Clause-role-map-feColorMatrix a cov:Clause ;
+    cov:clauseNumber "role-map-feColorMatrix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.11   feColorMatrix "@en .
+
+aam:Clause-role-map-feComponentTransfer a cov:Clause ;
+    cov:clauseNumber "role-map-feComponentTransfer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.12   feComponentTransfer "@en .
+
+aam:Clause-role-map-feComposite a cov:Clause ;
+    cov:clauseNumber "role-map-feComposite" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.13   feComposite "@en .
+
+aam:Clause-role-map-feConvolveMatrix a cov:Clause ;
+    cov:clauseNumber "role-map-feConvolveMatrix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.14   feConvolveMatrix "@en .
+
+aam:Clause-role-map-fediffuselighting a cov:Clause ;
+    cov:clauseNumber "role-map-fediffuselighting" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.15   feDiffuseLighting "@en .
+
+aam:Clause-role-map-fedisplacementmap a cov:Clause ;
+    cov:clauseNumber "role-map-fedisplacementmap" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.16   feDisplacementMap "@en .
+
+aam:Clause-role-map-fedistantlight a cov:Clause ;
+    cov:clauseNumber "role-map-fedistantlight" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.17   feDistantLight "@en .
+
+aam:Clause-role-map-fedropshadow a cov:Clause ;
+    cov:clauseNumber "role-map-fedropshadow" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.18   feDropShadow "@en .
+
+aam:Clause-role-map-feflood a cov:Clause ;
+    cov:clauseNumber "role-map-feflood" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.19   feFlood "@en .
+
+aam:Clause-role-map-fefunca a cov:Clause ;
+    cov:clauseNumber "role-map-fefunca" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.20   feFuncA "@en .
+
+aam:Clause-role-map-fefuncb a cov:Clause ;
+    cov:clauseNumber "role-map-fefuncb" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.21   feFuncB "@en .
+
+aam:Clause-role-map-fefuncg a cov:Clause ;
+    cov:clauseNumber "role-map-fefuncg" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.22   feFuncG "@en .
+
+aam:Clause-role-map-fefuncr a cov:Clause ;
+    cov:clauseNumber "role-map-fefuncr" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.23   feFuncR "@en .
+
+aam:Clause-role-map-fegaussianblur a cov:Clause ;
+    cov:clauseNumber "role-map-fegaussianblur" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.24   feGaussianBlur "@en .
+
+aam:Clause-role-map-feimage a cov:Clause ;
+    cov:clauseNumber "role-map-feimage" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.25   feImage "@en .
+
+aam:Clause-role-map-femerge a cov:Clause ;
+    cov:clauseNumber "role-map-femerge" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.26   feMerge "@en .
+
+aam:Clause-role-map-femergeNode a cov:Clause ;
+    cov:clauseNumber "role-map-femergeNode" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.27   feMergeNode "@en .
+
+aam:Clause-role-map-femorphology a cov:Clause ;
+    cov:clauseNumber "role-map-femorphology" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.28   feMorphology "@en .
+
+aam:Clause-role-map-feoffset a cov:Clause ;
+    cov:clauseNumber "role-map-feoffset" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.29   feOffset "@en .
+
+aam:Clause-role-map-fepointlight a cov:Clause ;
+    cov:clauseNumber "role-map-fepointlight" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.30   fePointLight "@en .
+
+aam:Clause-role-map-fespecularlighting a cov:Clause ;
+    cov:clauseNumber "role-map-fespecularlighting" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.31   feSpecularLighting "@en .
+
+aam:Clause-role-map-fespotlight a cov:Clause ;
+    cov:clauseNumber "role-map-fespotlight" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.32   feSpotLight "@en .
+
+aam:Clause-role-map-fetile a cov:Clause ;
+    cov:clauseNumber "role-map-fetile" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.33   feTile "@en .
+
+aam:Clause-role-map-feturbulence a cov:Clause ;
+    cov:clauseNumber "role-map-feturbulence" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.34   feTurbulence "@en .
+
+aam:Clause-role-map-filter a cov:Clause ;
+    cov:clauseNumber "role-map-filter" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.35   filter "@en .
+
+aam:Clause-role-map-foreignobject a cov:Clause ;
+    cov:clauseNumber "role-map-foreignobject" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.36   foreignObject "@en .
+
+aam:Clause-role-map-g a cov:Clause ;
+    cov:clauseNumber "role-map-g" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.37   g "@en .
+
+aam:Clause-svg-aam-1-0-role-map-image a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#role-map-image" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.38   image "@en .
+
+aam:Clause-role-map-line a cov:Clause ;
+    cov:clauseNumber "role-map-line" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.39   line "@en .
+
+aam:Clause-role-map-lineargradient a cov:Clause ;
+    cov:clauseNumber "role-map-lineargradient" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.40   linearGradient "@en .
+
+aam:Clause-role-map-marker a cov:Clause ;
+    cov:clauseNumber "role-map-marker" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.41   marker "@en .
+
+aam:Clause-role-map-mask a cov:Clause ;
+    cov:clauseNumber "role-map-mask" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.42   mask "@en .
+
+aam:Clause-role-map-metadata a cov:Clause ;
+    cov:clauseNumber "role-map-metadata" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.43   metadata "@en .
+
+aam:Clause-role-map-mpath a cov:Clause ;
+    cov:clauseNumber "role-map-mpath" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.44   mpath "@en .
+
+aam:Clause-role-map-path a cov:Clause ;
+    cov:clauseNumber "role-map-path" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.45   path "@en .
+
+aam:Clause-role-map-pattern a cov:Clause ;
+    cov:clauseNumber "role-map-pattern" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.46   pattern "@en .
+
+aam:Clause-role-map-polygon a cov:Clause ;
+    cov:clauseNumber "role-map-polygon" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.47   polygon "@en .
+
+aam:Clause-role-map-polyline a cov:Clause ;
+    cov:clauseNumber "role-map-polyline" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.48   polyline "@en .
+
+aam:Clause-role-map-radialgradient a cov:Clause ;
+    cov:clauseNumber "role-map-radialgradient" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.49   radialGradient "@en .
+
+aam:Clause-role-map-rect a cov:Clause ;
+    cov:clauseNumber "role-map-rect" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.50   rect "@en .
+
+aam:Clause-role-map-script a cov:Clause ;
+    cov:clauseNumber "role-map-script" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.51   script "@en .
+
+aam:Clause-role-map-set a cov:Clause ;
+    cov:clauseNumber "role-map-set" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.52   set "@en .
+
+aam:Clause-role-map-stop a cov:Clause ;
+    cov:clauseNumber "role-map-stop" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.53   stop "@en .
+
+aam:Clause-role-map-style a cov:Clause ;
+    cov:clauseNumber "role-map-style" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.54   style "@en .
+
+aam:Clause-role-map-svg a cov:Clause ;
+    cov:clauseNumber "role-map-svg" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.55   svg "@en .
+
+aam:Clause-svg-aam-1-0-role-map-switch a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#role-map-switch" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.56   switch "@en .
+
+aam:Clause-role-map-symbol a cov:Clause ;
+    cov:clauseNumber "role-map-symbol" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.57   symbol "@en .
+
+aam:Clause-role-map-text a cov:Clause ;
+    cov:clauseNumber "role-map-text" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.58   text "@en .
+
+aam:Clause-role-map-textpath a cov:Clause ;
+    cov:clauseNumber "role-map-textpath" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.59   textPath "@en .
+
+aam:Clause-role-map-title a cov:Clause ;
+    cov:clauseNumber "role-map-title" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.60   title "@en .
+
+aam:Clause-role-map-tspan a cov:Clause ;
+    cov:clauseNumber "role-map-tspan" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.61   tspan "@en .
+
+aam:Clause-role-map-use a cov:Clause ;
+    cov:clauseNumber "role-map-use" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.62   use "@en .
+
+aam:Clause-role-map-view a cov:Clause ;
+    cov:clauseNumber "role-map-view" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 5.2.63   view "@en .
+
+aam:Clause-x6-state-and-property-mapping a cov:Clause ;
+    cov:clauseNumber "x6-state-and-property-mapping" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 6.  State and Property Mapping"@en .
+
+aam:Clause-x7-special-processing-requiring-additional-computation a cov:Clause ;
+    cov:clauseNumber "x7-special-processing-requiring-additional-computation" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 7.  Special Processing Requiring Additional Computation"@en .
+
+aam:Clause-x7-1-name-and-description a cov:Clause ;
+    cov:clauseNumber "x7-1-name-and-description" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 7.1  Name and Description"@en .
+
+aam:Clause-x7-2-widget-values a cov:Clause ;
+    cov:clauseNumber "x7-2-widget-values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.2  Widget Values"@en .
+
+aam:Clause-x7-3-relations a cov:Clause ;
+    cov:clauseNumber "x7-3-relations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.3  Relations"@en .
+
+aam:Clause-x7-4-group-position a cov:Clause ;
+    cov:clauseNumber "x7-4-group-position" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.4  Group Position"@en .
+
+aam:Clause-x7-5-use-element-shadow-trees a cov:Clause ;
+    cov:clauseNumber "x7-5-use-element-shadow-trees" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.5  Use-Element Shadow Trees"@en .
+
+aam:Clause-x7-6-svg-views a cov:Clause ;
+    cov:clauseNumber "x7-6-svg-views" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.6   SVG  Views"@en .
+
+aam:Clause-x7-7-declarative-animation a cov:Clause ;
+    cov:clauseNumber "x7-7-declarative-animation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 7.7  Declarative Animation"@en .
+
+aam:Clause-x8-actions a cov:Clause ;
+    cov:clauseNumber "x8-actions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 8.  Actions"@en .
+
+aam:Clause-x9-events a cov:Clause ;
+    cov:clauseNumber "x9-events" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P4" ;
+    rdfs:label " 9.  Events"@en .
+
+aam:Clause-x10-special-document-handling-procedures a cov:Clause ;
+    cov:clauseNumber "x10-special-document-handling-procedures" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 10.  Special Document Handling Procedures"@en .
+
+aam:Clause-x11-security-and-privacy-considerations a cov:Clause ;
+    cov:clauseNumber "x11-security-and-privacy-considerations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " 11.  Security and Privacy Considerations"@en .
+
+aam:Clause-svg-aam-1-0-a-appendices a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#a-appendices" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.  Appendices"@en .
+
+aam:Clause-a-1-acknowledgments a cov:Clause ;
+    cov:clauseNumber "a-1-acknowledgments" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1  Acknowledgments"@en .
+
+aam:Clause-a-1-1-aria-wg-participants-at-the-time-of-publication a cov:Clause ;
+    cov:clauseNumber "a-1-1-aria-wg-participants-at-the-time-of-publication" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1.1  ARIA WG Participants at the time of publication"@en .
+
+aam:Clause-a-1-2-past-participants-in-the-svg-accessibility-task-force a cov:Clause ;
+    cov:clauseNumber "a-1-2-past-participants-in-the-svg-accessibility-task-force" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1.2  Past participants in the  SVG  Accessibility Task Force"@en .
+
+aam:Clause-a-1-3-enabling-funders a cov:Clause ;
+    cov:clauseNumber "a-1-3-enabling-funders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.1.3  Enabling funders"@en .
+
+aam:Clause-a-2-issue-summary a cov:Clause ;
+    cov:clauseNumber "a-2-issue-summary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " A.2  Issue summary"@en .
+
+aam:Clause-svg-aam-1-0-b-references a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#b-references" ;
+    cov:isLeaf false ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.  References"@en .
+
+aam:Clause-svg-aam-1-0-b-1-normative-references a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#b-1-normative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.1  Normative references"@en .
+
+aam:Clause-svg-aam-1-0-b-2-informative-references a cov:Clause ;
+    cov:clauseNumber "svg-aam-1.0#b-2-informative-references" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P3" ;
+    rdfs:label " B.2  Informative references"@en .
+

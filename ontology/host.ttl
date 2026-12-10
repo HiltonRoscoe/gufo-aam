@@ -1,0 +1,33 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows used here, before these axioms.
+# WAI-ARIA is T4. A digital-publishing role token subclasses aam:RoleToken.
+# It is not a subclass of an ARIA role class, because that class is not imported.
+# HTML is T2. An HTML-ARIA constraint is not a subclass of an HTML element.
+
+<https://hiltonroscoe.com/ns/gufo/aam#host> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings host languages"@en ;
+    rdfs:comment "Phase P5. Digital-publishing role tokens and ARIA-in-HTML constraints."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+
+aam:DpubRole a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:RoleToken ;
+    rdfs:label "digital publishing role"@en ;
+    skos:definition "A role token defined for digital publishing. The token is not an ARIA role class."@en ;
+    rdfs:comment "No owner axiom of aam:RoleToken is false of this class. Every digital-publishing role is a role token this mapping family names."@en .
+
+aam:HtmlAriaConstraint a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "HTML ARIA constraint"@en ;
+    skos:definition "A rule about which role, state, and property tokens an HTML host may carry."@en ;
+    rdfs:comment "Abstract individual. Not an HTML element and not a role token."@en .
