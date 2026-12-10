@@ -1,0 +1,170 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows used here, before these axioms.
+# Platform APIs are T4. aam:PlatformApi is a class of this ontology.
+# No MSAA, UIA, ATK, AX, or IAccessible2 class is declared.
+# HTML is T2. aam:ElementMapping is not a subclass of an HTML element.
+# No owner axiom of html:Element is reused, because that class is not imported.
+# DOM is T2. aam:AccessibilityTreeNode is not a DOM node.
+# This owner axiom is false of a DOM node: a DOM node is a node of the document
+# tree. An accessibility tree node is built for exposure and need not be that
+# document node. The classes stay different. No markup:alignsWith, because this
+# module does not pair them as the same idea under different constraints.
+# WAI-ARIA is T4. aam:RoleToken is not an ARIA class.
+
+<https://hiltonroscoe.com/ns/gufo/aam#mappings> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings mappings"@en ;
+    rdfs:comment "Phase P3. Tree nodes, platform objects, and mapping rules."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+
+aam:AccessibilityTreeNode a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "accessibility tree node"@en ;
+    skos:definition "A functional complex a user agent builds so one host feature can be exposed to accessibility APIs."@en ;
+    rdfs:comment "Object. Not a platform API object, and not a document node of the host language."@en .
+
+aam:PlatformAccessibilityObject a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    owl:disjointWith aam:AccessibilityTreeNode ;
+    rdfs:label "platform accessibility object"@en ;
+    skos:definition "A functional complex that is one object in a platform accessibility API."@en ;
+    rdfs:comment "Object. Disjoint with the user-agent tree node. The API documents are citations."@en .
+
+aam:ApiMapping a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Relator ;
+    rdfs:label "API mapping"@en ;
+    skos:definition "A relator that ties one accessibility tree node to one platform accessibility object."@en ;
+    rdfs:comment "Relator between two functional complexes. The relator is not either object."@en .
+
+aam:mapsNode a owl:ObjectProperty ;
+    rdfs:label "maps node"@en ;
+    skos:definition "The accessibility tree node a mapping relator ties."@en ;
+    rdfs:domain aam:ApiMapping ;
+    rdfs:range aam:AccessibilityTreeNode .
+
+aam:mapsPlatform a owl:ObjectProperty ;
+    rdfs:label "maps platform"@en ;
+    skos:definition "The platform accessibility object a mapping relator ties."@en ;
+    rdfs:domain aam:ApiMapping ;
+    rdfs:range aam:PlatformAccessibilityObject .
+
+aam:PlatformApi a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    rdfs:label "platform API"@en ;
+    skos:definition "A named platform accessibility API that mapping tables use as a target. The class is not closed: a host may expose another API."@en ;
+    rdfs:comment "Abstract individual. Not a class from the MSAA, UIA, ATK, AX, or IAccessible2 documents."@en .
+
+aam:RoleToken a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf gufo:AbstractIndividual ;
+    owl:disjointWith aam:PlatformApi ;
+    rdfs:label "role token"@en ;
+    skos:definition "A role name a mapping uses. The token is not the host element and not a platform object."@en ;
+    rdfs:comment "Abstract individual. WAI-ARIA is a citation, so this is not a class of that ontology."@en .
+
+aam:MappingRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "mapping rule"@en ;
+    skos:definition "A rule that states how a host feature is exposed through a platform accessibility API."@en ;
+    rdfs:comment "Abstract individual, via markup:Constraint. Not the exposure run."@en .
+
+aam:RoleMapping a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    rdfs:label "role mapping"@en ;
+    skos:definition "A mapping rule that assigns platform API roles to one role token."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class. Every role mapping is a mapping rule."@en .
+
+aam:StatePropertyMapping a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    rdfs:label "state and property mapping"@en ;
+    skos:definition "A mapping rule that assigns platform API states or properties for one host state or property."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class."@en .
+
+aam:ElementMapping a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    owl:disjointWith aam:RoleMapping ;
+    rdfs:label "element mapping"@en ;
+    skos:definition "A mapping rule for one host-language element. The rule is not the element."@en ;
+    rdfs:comment "This owner axiom is false of an element: a mapping rule is an abstract constraint, and a host element is an object. The classes are disjoint from role-table rows because a row maps a role token, and an element rule maps a host element."@en .
+
+aam:AttributeMapping a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:StatePropertyMapping ;
+    rdfs:label "attribute mapping"@en ;
+    skos:definition "A state and property mapping for one host-language attribute. The rule is not the attribute."@en ;
+    rdfs:comment "No owner axiom of aam:StatePropertyMapping is false of this class. Every attribute mapping in these tables exposes a state or a property."@en .
+
+aam:ConflictRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    rdfs:label "conflict rule"@en ;
+    skos:definition "A mapping rule that states which semantics win when host-language semantics and an explicit role disagree."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class."@en .
+
+aam:SvgMappingRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    rdfs:label "SVG mapping rule"@en ;
+    skos:definition "A mapping rule whose host language is SVG."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class."@en .
+
+aam:GraphicsMappingRule a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf aam:MappingRule ;
+    owl:disjointWith aam:SvgMappingRule ;
+    rdfs:label "graphics mapping rule"@en ;
+    skos:definition "A mapping rule from Graphics Accessibility API Mappings. It is not an SVG element rule."@en ;
+    rdfs:comment "No owner axiom of aam:MappingRule is false of this class. Disjoint with SVG rules: the graphics publication maps graphics roles, and the SVG publication maps SVG elements."@en .
+
+aam:hostFeatureName a owl:DatatypeProperty ;
+    rdfs:label "host feature name"@en ;
+    skos:definition "The host-language name a mapping rule is about."@en ;
+    rdfs:domain aam:MappingRule ;
+    rdfs:range xsd:string .
+
+aam:AccessibleName a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Quality ;
+    rdfs:label "accessible name"@en ;
+    skos:definition "A quality of an accessibility tree node whose value is the node's accessible name."@en ;
+    rdfs:comment "Quality. The value is a string on this quality, not a string on the node."@en .
+
+aam:nameValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:label "name value"@en ;
+    skos:definition "The string value of an accessible name."@en ;
+    rdfs:domain aam:AccessibleName ;
+    rdfs:range xsd:string .
+
+aam:nameInheresIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:inheresIn ;
+    rdfs:label "name inheres in"@en ;
+    skos:definition "The accessibility tree node an accessible name inheres in."@en ;
+    rdfs:domain aam:AccessibleName ;
+    rdfs:range aam:AccessibilityTreeNode .
+
+aam:AccessibleDescription a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:Quality ;
+    owl:disjointWith aam:AccessibleName ;
+    rdfs:label "accessible description"@en ;
+    skos:definition "A quality of an accessibility tree node whose value is the node's accessible description."@en ;
+    rdfs:comment "Quality. Disjoint with accessible name: a description is not a name."@en .
+
+aam:descriptionValue a owl:DatatypeProperty ;
+    rdfs:subPropertyOf gufo:hasQualityValue ;
+    rdfs:label "description value"@en ;
+    skos:definition "The string value of an accessible description."@en ;
+    rdfs:domain aam:AccessibleDescription ;
+    rdfs:range xsd:string .
+
+aam:descriptionInheresIn a owl:ObjectProperty ;
+    rdfs:subPropertyOf gufo:inheresIn ;
+    rdfs:label "description inheres in"@en ;
+    skos:definition "The accessibility tree node an accessible description inheres in."@en ;
+    rdfs:domain aam:AccessibleDescription ;
+    rdfs:range aam:AccessibilityTreeNode .

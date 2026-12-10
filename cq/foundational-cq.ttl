@@ -1,0 +1,99 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# The gate executes this file. A negative is cq:form inconsistency or disjoint.
+# A negative entailment, including an expected count of 0, fails the gate.
+<https://hiltonroscoe.com/ns/gufo/aam#foundational-cq> a owl:Ontology ;
+    dc:title "gUFO-Accessibility API Mappings competency questions"@en ;
+    rdfs:comment "Positive checks for the imports and the sample individuals. Negative checks are disjoint assertions and inconsistency probes."@en .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-imports-gufo> a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/aam#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-imports-markup> a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/aam#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-core-publication> a cq:Question ;
+    cq:id "core-publication" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aam: <https://hiltonroscoe.com/ns/gufo/aam#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { aam:coreAam12 a markup:NormativePublication }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-name-is-event> a cq:Question ;
+    cq:id "name-computation-is-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aam: <https://hiltonroscoe.com/ns/gufo/aam#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { aam:sampleNameRun a gufo:Event }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-mapping-relator> a cq:Question ;
+    cq:id "sample-mapping-relator" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX aam: <https://hiltonroscoe.com/ns/gufo/aam#>
+        ASK { aam:sampleMapping aam:mapsNode aam:sampleNode ; aam:mapsPlatform aam:samplePlatformObject }
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-name-description-disjoint> a cq:Question ;
+    cq:id "name-description-disjoint" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left aam:NameComputation ;
+    cq:right aam:DescriptionComputation .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-element-role-disjoint> a cq:Question ;
+    cq:id "element-mapping-not-role-mapping" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left aam:ElementMapping ;
+    cq:right aam:RoleMapping .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-node-platform-probe> a cq:Question ;
+    cq:id "tree-node-not-platform-object" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        @prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+        <https://hiltonroscoe.com/ns/gufo/aam#probe-node> a owl:Ontology .
+        aam:forbiddenNode a aam:AccessibilityTreeNode , aam:PlatformAccessibilityObject .
+        """ .
+
+<https://hiltonroscoe.com/ns/gufo/aam#cq-editions-probe> a cq:Question ;
+    cq:id "core-editions-differ" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        @prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+        <https://hiltonroscoe.com/ns/gufo/aam#probe-editions> a owl:Ontology .
+        aam:coreAam12 owl:sameAs aam:coreAam11 .
+        """ .

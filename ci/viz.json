@@ -1,0 +1,10 @@
+{
+  "title": "Accessibility API Mappings",
+  "modules": {
+    "foundational": "foundational.ttl",
+    "language": "language.ttl",
+    "mappings": "mappings.ttl",
+    "computation": "computation.ttl",
+    "host": "host.ttl"
+  }
+}

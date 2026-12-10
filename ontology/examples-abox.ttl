@@ -1,0 +1,45 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#examples-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings examples"@en ;
+    rdfs:comment "One positive mapping, one name, and one description run. The forbidden overlaps are competency probes, not individuals of this graph."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+
+aam:msaa a aam:PlatformApi ; rdfs:label "MSAA"@en .
+aam:uia a aam:PlatformApi ; rdfs:label "UI Automation"@en .
+aam:atk a aam:PlatformApi ; rdfs:label "ATK"@en .
+aam:axapi a aam:PlatformApi ; rdfs:label "AX API"@en .
+aam:iaccessible2 a aam:PlatformApi ; rdfs:label "IAccessible2"@en .
+
+aam:sampleNode a aam:AccessibilityTreeNode ;
+    rdfs:label "sample tree node"@en .
+
+aam:samplePlatformObject a aam:PlatformAccessibilityObject ;
+    rdfs:label "sample platform object"@en .
+
+aam:sampleMapping a aam:ApiMapping ;
+    rdfs:label "sample API mapping"@en ;
+    aam:mapsNode aam:sampleNode ;
+    aam:mapsPlatform aam:samplePlatformObject .
+
+aam:sampleName a aam:AccessibleName ;
+    rdfs:label "sample accessible name"@en ;
+    aam:nameValue "Submit" ;
+    aam:nameInheresIn aam:sampleNode .
+
+aam:sampleDescription a aam:AccessibleDescription ;
+    rdfs:label "sample accessible description"@en ;
+    aam:descriptionValue "Saves the form" ;
+    aam:descriptionInheresIn aam:sampleNode .
+
+aam:sampleNameRun a aam:NameComputation ;
+    rdfs:label "sample name computation"@en .
+
+aam:sampleDescriptionRun a aam:DescriptionComputation ;
+    rdfs:label "sample description computation"@en .

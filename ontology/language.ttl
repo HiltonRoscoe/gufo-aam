@@ -1,0 +1,46 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Reference rows used here, copied from the spine before these axioms.
+# T4 for WAI-ARIA, the platform APIs, RFC 2119, and RFC 8174: citation only.
+# T2 for HTML, DOM, and CSS: citation only. This module does not import those
+# ontologies and does not declare their classes. No owner axiom is reused.
+# Member publications of this family are individuals, not a new publication kind.
+
+<https://hiltonroscoe.com/ns/gufo/aam#language> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings language"@en ;
+    rdfs:comment "Phase P2. The mapping rule-set, the user agent, and conformance. Imports the spine only."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+skos:definition a owl:AnnotationProperty .
+
+aam:AccessibilityMappingLanguage a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:FormalLanguage ;
+    rdfs:label "accessibility mapping language"@en ;
+    skos:definition "The rule-set that states how a host feature is exposed through platform accessibility APIs, including name and description computation."@en ;
+    rdfs:comment "Abstract individual. One individual per member publication. Not a document."@en .
+
+aam:UserAgent a owl:Class , gufo:Kind ;
+    rdfs:subClassOf gufo:FunctionalComplex ;
+    rdfs:label "user agent"@en ;
+    skos:definition "A program that exposes a host document through platform accessibility APIs."@en ;
+    rdfs:comment "Object, as a functional complex. The program is not the mapping run."@en .
+
+aam:ConformingUserAgent a owl:Class , gufo:Role ;
+    rdfs:subClassOf aam:UserAgent ;
+    rdfs:label "conforming user agent"@en ;
+    skos:definition "A user agent in the role of satisfying the conformance rules of one mapping publication."@en ;
+    rdfs:comment "Role. The parent kind is aam:UserAgent. Playing the role does not create a second program."@en .
+
+aam:ConformanceRequirement a owl:Class , gufo:AbstractIndividualType ;
+    rdfs:subClassOf markup:Constraint ;
+    rdfs:label "conformance requirement"@en ;
+    skos:definition "A rule a user agent must meet to conform to a mapping publication."@en ;
+    rdfs:comment "Abstract individual, via markup:Constraint. Not a run of the user agent."@en .

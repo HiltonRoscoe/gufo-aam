@@ -1,0 +1,83 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#> a owl:Ontology ;
+    owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "gUFO-Accessibility API Mappings spine"@en ;
+    rdfs:comment """
+        Spine for the accessibility-mapping family. gUFO and markup are imported.
+        No other ontology is imported. No domain class is declared in this file.
+        Domain modules import this IRI. This file does not import them.
+        Publication, formal language, constraint, violation, amends, and alignsWith
+        stay in https://hiltonroscoe.com/ns/gufo/markup#.
+        aam:specQuote is declared for local fidelity checks and must stay unused.
+        Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber.
+        Definitions elsewhere in this repository are original wording.
+
+        Tracked edition: Core Accessibility API Mappings 1.2, W3C Candidate
+        Recommendation Draft, 5 November 2026,
+        https://www.w3.org/TR/2026/CRD-core-aam-1.2-20261105/.
+        A Candidate Recommendation Draft is a markup:NormativePublication.
+        It is not a markup:Recommendation. No second publication kind is added.
+
+        Reference rows, decided before any domain axiom. The first matching test wins.
+
+        WAI-ARIA 1.2, Recommendation 6 June 2023. No ontology declares classes for
+        that edition (the gufo-wai-aria repository has no axioms). T4. Citation.
+        This spine does not import https://hiltonroscoe.com/ns/gufo/aria#.
+        No ARIA role class is declared in this namespace. A role token the mapping
+        names is aam:RoleToken.
+
+        WAI-ARIA 1.1, Recommendation 14 December 2017, and WAI-ARIA 1.0,
+        Recommendation 20 March 2014. No ontology of those editions. T4. Citation.
+        Not an import. Not a subclass.
+
+        HTML Standard, the living standard cited by HTML Accessibility API
+        Mappings 1.0, Working Draft 26 October 2026.
+        https://hiltonroscoe.com/ns/gufo/html# models HTML5, W3C Recommendation,
+        28 October 2014. The strings do not name the same edition. T2. Citation
+        in ontology/references.ttl. This spine does not import the HTML ontology.
+        This ontology does not declare an element class, so there is no
+        markup:alignsWith to html:Element.
+
+        DOM Standard, the living standard cited by Accname 1.2 and by HTML-AAM.
+        https://hiltonroscoe.com/ns/gufo/dom# models the DOM Standard Review Draft
+        of 15 June 2020. T2. Citation. Not an import. An accessibility tree node
+        is not a DOM node. This ontology does not declare a DOM node class and
+        does not state markup:alignsWith to one.
+
+        CSS 2.1, cited by Accname 1.2 as the CSS 2.1 Specification.
+        https://hiltonroscoe.com/ns/gufo/css# models CSS 2.1, Recommendation
+        7 June 2011, edited in place 12 April 2016 and 7 December 2021.
+        The citation does not name those edit dates. T2. Not an import.
+        No CSS class is declared here.
+
+        RFC 2119, RFC 8174, the WHATWG Infra Standard, IAccessible2, MSAA, UI
+        Automation, ATK, AT-SPI, and the Apple accessibility API. No ontology
+        of those documents. T4. Citation. A platform API the mapping tables name
+        is aam:PlatformApi, a class of this ontology, not a class of those documents.
+
+        Grove, XDM, the function library, and serialization are not incorporated.
+        They are not imported.
+
+        Core AAM 1.1 (Recommendation, 14 December 2017), Accname 1.1
+        (Recommendation, 18 December 2018), Accname 1.2 (Working Draft,
+        4 November 2026), HTML-AAM 1.0 (Working Draft, 26 October 2026),
+        SVG-AAM 1.0 (Working Draft, 21 October 2026), Graphics AAM 1.0
+        (Recommendation, 2 October 2018), DPUB-ARIA 1.1 (Recommendation,
+        12 June 2025), and ARIA in HTML (Recommendation, 11 August 2026)
+        are members of this ontology. They are host publications in the
+        language module, not imports of another specification ontology.
+        The 1.1 editions are different individuals from the later editions.
+    """@en .
+
+aam:specQuote a owl:AnnotationProperty ;
+    rdfs:label "specification quotation"@en ;
+    rdfs:comment "Local fidelity annotation. Committed files contain zero triples of this property."@en .
+
+# Shared coverage vocabulary. Declared here so this module is OWL 2 DL.
+# This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+cov:clauseNumber a owl:AnnotationProperty .

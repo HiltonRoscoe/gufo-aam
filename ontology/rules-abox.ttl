@@ -1,0 +1,3229 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#rules-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings clause individuals"@en ;
+    rdfs:comment "One individual per encoded leaf. The individual is the rule or token that leaf states. Labels name the clause. They are not specification sentences."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+
+aam:Rule-w3c-recommendation-18-december-2018 a aam:MappingRule ;
+    cov:clauseNumber "w3c-recommendation-18-december-2018" ;
+    rdfs:label "clause w3c-recommendation-18-december-2018"@en .
+
+aam:Rule-accname-1-1-x1-introduction a aam:MappingRule ;
+    cov:clauseNumber "accname-1.1#x1-introduction" ;
+    rdfs:label "clause accname-1.1#x1-introduction"@en .
+
+aam:Rule-accname-1-1-x2-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "accname-1.1#x2-conformance" ;
+    rdfs:label "clause accname-1.1#x2-conformance"@en .
+
+aam:Rule-accname-1-1-x2-1-rfc-2119-keywords a aam:MappingRule ;
+    cov:clauseNumber "accname-1.1#x2-1-rfc-2119-keywords" ;
+    rdfs:label "clause accname-1.1#x2-1-rfc-2119-keywords"@en .
+
+aam:Rule-accname-1-1-x2-2-normative-and-informative-sections a aam:MappingRule ;
+    cov:clauseNumber "accname-1.1#x2-2-normative-and-informative-sections" ;
+    rdfs:label "clause accname-1.1#x2-2-normative-and-informative-sections"@en .
+
+aam:Rule-accname-1-1-x3-important-terms a aam:MappingRule ;
+    cov:clauseNumber "accname-1.1#x3-important-terms" ;
+    rdfs:label "clause accname-1.1#x3-important-terms"@en .
+
+aam:Rule-accname-1-1-x4-1-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.1#x4-1-name-computation" ;
+    rdfs:label "clause accname-1.1#x4-1-name-computation"@en .
+
+aam:Rule-accname-1-1-x4-2-description-computation a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.1#x4-2-description-computation" ;
+    rdfs:label "clause accname-1.1#x4-2-description-computation"@en .
+
+aam:Rule-accname-1-1-x4-3-1-terminology a aam:MappingRule ;
+    cov:clauseNumber "accname-1.1#x4-3-1-terminology" ;
+    rdfs:label "clause accname-1.1#x4-3-1-terminology"@en .
+
+aam:Rule-accname-1-1-x5-accessible-name-and-description-mapping a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.1#x5-accessible-name-and-description-mapping" ;
+    rdfs:label "clause accname-1.1#x5-accessible-name-and-description-mapping"@en .
+
+aam:Rule-accname-1-2-x1-introduction a aam:MappingRule ;
+    cov:clauseNumber "accname-1.2#x1-introduction" ;
+    rdfs:label "clause accname-1.2#x1-introduction"@en .
+
+aam:Rule-x2-important-terms a aam:MappingRule ;
+    cov:clauseNumber "x2-important-terms" ;
+    rdfs:label "clause x2-important-terms"@en .
+
+aam:Rule-x3-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "x3-conformance" ;
+    rdfs:label "clause x3-conformance"@en .
+
+aam:Rule-accname-1-2-x4-name-and-description a aam:MappingRule ;
+    cov:clauseNumber "accname-1.2#x4-name-and-description" ;
+    rdfs:label "clause accname-1.2#x4-name-and-description"@en .
+
+aam:Rule-accname-1-2-x4-1-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.2#x4-1-name-computation" ;
+    rdfs:label "clause accname-1.2#x4-1-name-computation"@en .
+
+aam:Rule-accname-1-2-x4-2-description-computation a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.2#x4-2-description-computation" ;
+    rdfs:label "clause accname-1.2#x4-2-description-computation"@en .
+
+aam:Rule-accname-1-2-x4-3-1-terminology a aam:MappingRule ;
+    cov:clauseNumber "accname-1.2#x4-3-1-terminology" ;
+    rdfs:label "clause accname-1.2#x4-3-1-terminology"@en .
+
+aam:Rule-x4-3-2-computation-steps a aam:ComputationRule ;
+    cov:clauseNumber "x4-3-2-computation-steps" ;
+    rdfs:label "clause x4-3-2-computation-steps"@en .
+
+aam:Rule-accname-1-2-x5-accessible-name-and-description-mapping a aam:ComputationRule ;
+    cov:clauseNumber "accname-1.2#x5-accessible-name-and-description-mapping" ;
+    rdfs:label "clause accname-1.2#x5-accessible-name-and-description-mapping"@en .
+
+aam:Rule-w3c-recommendation-14-december-2017 a aam:MappingRule ;
+    cov:clauseNumber "w3c-recommendation-14-december-2017" ;
+    rdfs:label "clause w3c-recommendation-14-december-2017"@en .
+
+aam:Rule-abstract-0 a aam:MappingRule ;
+    cov:clauseNumber "abstract-0" ;
+    rdfs:label "clause abstract-0"@en .
+
+aam:Rule-status-of-this-document a aam:MappingRule ;
+    cov:clauseNumber "status-of-this-document" ;
+    rdfs:label "clause status-of-this-document"@en .
+
+aam:Rule-core-aam-1-1-x1-1-accessibility-apis a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.1#x1-1-accessibility-apis" ;
+    rdfs:label "clause core-aam-1.1#x1-1-accessibility-apis"@en .
+
+aam:Rule-x1-2-the-accessibility-tree-and-the-dom-tree a aam:MappingRule ;
+    cov:clauseNumber "x1-2-the-accessibility-tree-and-the-dom-tree" ;
+    rdfs:label "clause x1-2-the-accessibility-tree-and-the-dom-tree"@en .
+
+aam:Rule-x1-3-1-atk-at-spi a aam:MappingRule ;
+    cov:clauseNumber "x1-3-1-atk-at-spi" ;
+    rdfs:label "clause x1-3-1-atk-at-spi"@en .
+
+aam:Rule-x1-3-2-uia-ui-automation a aam:MappingRule ;
+    cov:clauseNumber "x1-3-2-uia-ui-automation" ;
+    rdfs:label "clause x1-3-2-uia-ui-automation"@en .
+
+aam:Rule-x1-3-3-accessible-names-and-descriptions a aam:ComputationRule ;
+    cov:clauseNumber "x1-3-3-accessible-names-and-descriptions" ;
+    rdfs:label "clause x1-3-3-accessible-names-and-descriptions"@en .
+
+aam:Rule-core-aam-1-1-x2-1-rfc-2119-keywords a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.1#x2-1-rfc-2119-keywords" ;
+    rdfs:label "clause core-aam-1.1#x2-1-rfc-2119-keywords"@en .
+
+aam:Rule-core-aam-1-1-x2-2-normative-and-informative-sections a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.1#x2-2-normative-and-informative-sections" ;
+    rdfs:label "clause core-aam-1.1#x2-2-normative-and-informative-sections"@en .
+
+aam:Rule-x2-3-features-deprecated-in-wai-aria a aam:MappingRule ;
+    cov:clauseNumber "x2-3-features-deprecated-in-wai-aria" ;
+    rdfs:label "clause x2-3-features-deprecated-in-wai-aria"@en .
+
+aam:Rule-core-aam-1-1-x3-important-terms a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.1#x3-important-terms" ;
+    rdfs:label "clause core-aam-1.1#x3-important-terms"@en .
+
+aam:Rule-x4-supporting-keyboard-navigation a aam:MappingRule ;
+    cov:clauseNumber "x4-supporting-keyboard-navigation" ;
+    rdfs:label "clause x4-supporting-keyboard-navigation"@en .
+
+aam:Rule-x4-1-focus-states-and-events-table a aam:EventRule ;
+    cov:clauseNumber "x4-1-focus-states-and-events-table" ;
+    rdfs:label "clause x4-1-focus-states-and-events-table"@en .
+
+aam:Rule-x4-2-controlling-focus-with-tabindex a aam:MappingRule ;
+    cov:clauseNumber "x4-2-controlling-focus-with-tabindex" ;
+    rdfs:label "clause x4-2-controlling-focus-with-tabindex"@en .
+
+aam:Rule-x4-3-controlling-focus-with-aria-activedescendant a aam:MappingRule ;
+    cov:clauseNumber "x4-3-controlling-focus-with-aria-activedescendant" ;
+    rdfs:label "clause x4-3-controlling-focus-with-aria-activedescendant"@en .
+
+aam:Rule-x4-4-handling-focus-changes-from-the-assistive-technology a aam:MappingRule ;
+    cov:clauseNumber "x4-4-handling-focus-changes-from-the-assistive-technology" ;
+    rdfs:label "clause x4-4-handling-focus-changes-from-the-assistive-technology"@en .
+
+aam:Rule-x5-1-1-excluding-elements-from-the-accessibility-tree a aam:MappingRule ;
+    cov:clauseNumber "x5-1-1-excluding-elements-from-the-accessibility-tree" ;
+    rdfs:label "clause x5-1-1-excluding-elements-from-the-accessibility-tree"@en .
+
+aam:Rule-x5-1-2-including-elements-in-the-accessibility-tree a aam:MappingRule ;
+    cov:clauseNumber "x5-1-2-including-elements-in-the-accessibility-tree" ;
+    rdfs:label "clause x5-1-2-including-elements-in-the-accessibility-tree"@en .
+
+aam:Rule-x5-1-3-notification-of-state-changes a aam:MappingRule ;
+    cov:clauseNumber "x5-1-3-notification-of-state-changes" ;
+    rdfs:label "clause x5-1-3-notification-of-state-changes"@en .
+
+aam:Rule-x5-2-conflicts-between-native-markup-semantics-and-wai-aria a aam:ConflictRule ;
+    cov:clauseNumber "x5-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    rdfs:label "clause x5-2-conflicts-between-native-markup-semantics-and-wai-aria"@en .
+
+aam:Rule-x5-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a aam:StatePropertyMapping ;
+    cov:clauseNumber "x5-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    rdfs:label "clause x5-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties"@en .
+
+aam:Rule-x5-4-1-general-rules a aam:MappingRule ;
+    cov:clauseNumber "x5-4-1-general-rules" ;
+    rdfs:label "clause x5-4-1-general-rules"@en .
+
+aam:Rule-x5-4-2-role-mapping-table a aam:RoleMapping ;
+    cov:clauseNumber "x5-4-2-role-mapping-table" ;
+    rdfs:label "clause x5-4-2-role-mapping-table"@en .
+
+aam:Rule-x5-5-1-general-rules a aam:MappingRule ;
+    cov:clauseNumber "x5-5-1-general-rules" ;
+    rdfs:label "clause x5-5-1-general-rules"@en .
+
+aam:Rule-x5-5-2-1-not-mapped a aam:MappingRule ;
+    cov:clauseNumber "x5-5-2-1-not-mapped" ;
+    rdfs:label "clause x5-5-2-1-not-mapped"@en .
+
+aam:Rule-x5-6-1-name-and-description a aam:MappingRule ;
+    cov:clauseNumber "x5-6-1-name-and-description" ;
+    rdfs:label "clause x5-6-1-name-and-description"@en .
+
+aam:Rule-x5-6-2-widget-values a aam:MappingRule ;
+    cov:clauseNumber "x5-6-2-widget-values" ;
+    rdfs:label "clause x5-6-2-widget-values"@en .
+
+aam:Rule-x5-6-3-1-id-reference-error-processing a aam:MappingRule ;
+    cov:clauseNumber "x5-6-3-1-id-reference-error-processing" ;
+    rdfs:label "clause x5-6-3-1-id-reference-error-processing"@en .
+
+aam:Rule-x5-6-3-2-reverse-relations a aam:MappingRule ;
+    cov:clauseNumber "x5-6-3-2-reverse-relations" ;
+    rdfs:label "clause x5-6-3-2-reverse-relations"@en .
+
+aam:Rule-x5-6-3-3-implied-reverse-relations a aam:MappingRule ;
+    cov:clauseNumber "x5-6-3-3-implied-reverse-relations" ;
+    rdfs:label "clause x5-6-3-3-implied-reverse-relations"@en .
+
+aam:Rule-x5-6-4-group-position a aam:MappingRule ;
+    cov:clauseNumber "x5-6-4-group-position" ;
+    rdfs:label "clause x5-6-4-group-position"@en .
+
+aam:Rule-x5-7-actions a aam:MappingRule ;
+    cov:clauseNumber "x5-7-actions" ;
+    rdfs:label "clause x5-7-actions"@en .
+
+aam:Rule-x5-8-1-state-and-property-change-events a aam:EventRule ;
+    cov:clauseNumber "x5-8-1-state-and-property-change-events" ;
+    rdfs:label "clause x5-8-1-state-and-property-change-events"@en .
+
+aam:Rule-x5-8-2-changes-to-document-content-or-node-visibility a aam:MappingRule ;
+    cov:clauseNumber "x5-8-2-changes-to-document-content-or-node-visibility" ;
+    rdfs:label "clause x5-8-2-changes-to-document-content-or-node-visibility"@en .
+
+aam:Rule-x5-8-3-selection a aam:MappingRule ;
+    cov:clauseNumber "x5-8-3-selection" ;
+    rdfs:label "clause x5-8-3-selection"@en .
+
+aam:Rule-x5-8-4-special-events-for-menus a aam:EventRule ;
+    cov:clauseNumber "x5-8-4-special-events-for-menus" ;
+    rdfs:label "clause x5-8-4-special-events-for-menus"@en .
+
+aam:Rule-x6-1-css-selectors a aam:MappingRule ;
+    cov:clauseNumber "x6-1-css-selectors" ;
+    rdfs:label "clause x6-1-css-selectors"@en .
+
+aam:Rule-x6-2-author-errors a aam:MappingRule ;
+    cov:clauseNumber "x6-2-author-errors" ;
+    rdfs:label "clause x6-2-author-errors"@en .
+
+aam:Rule-core-aam-1-2-x1-1-accessibility-apis a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.2#x1-1-accessibility-apis" ;
+    rdfs:label "clause core-aam-1.2#x1-1-accessibility-apis"@en .
+
+aam:Rule-x1-2-1-atk-at-spi a aam:MappingRule ;
+    cov:clauseNumber "x1-2-1-atk-at-spi" ;
+    rdfs:label "clause x1-2-1-atk-at-spi"@en .
+
+aam:Rule-x1-2-2-uia-ui-automation a aam:MappingRule ;
+    cov:clauseNumber "x1-2-2-uia-ui-automation" ;
+    rdfs:label "clause x1-2-2-uia-ui-automation"@en .
+
+aam:Rule-x1-2-3-android-accessibility-api a aam:MappingRule ;
+    cov:clauseNumber "x1-2-3-android-accessibility-api" ;
+    rdfs:label "clause x1-2-3-android-accessibility-api"@en .
+
+aam:Rule-x1-2-4-accessible-names-and-descriptions a aam:ComputationRule ;
+    cov:clauseNumber "x1-2-4-accessible-names-and-descriptions" ;
+    rdfs:label "clause x1-2-4-accessible-names-and-descriptions"@en .
+
+aam:Rule-core-aam-1-2-x2-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "core-aam-1.2#x2-conformance" ;
+    rdfs:label "clause core-aam-1.2#x2-conformance"@en .
+
+aam:Rule-x2-1-features-deprecated-in-wai-aria a aam:MappingRule ;
+    cov:clauseNumber "x2-1-features-deprecated-in-wai-aria" ;
+    rdfs:label "clause x2-1-features-deprecated-in-wai-aria"@en .
+
+aam:Rule-core-aam-1-2-x3-1-general-rules-for-exposing-wai-aria-semantics a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.2#x3-1-general-rules-for-exposing-wai-aria-semantics" ;
+    rdfs:label "clause core-aam-1.2#x3-1-general-rules-for-exposing-wai-aria-semantics"@en .
+
+aam:Rule-core-aam-1-2-x3-2-conflicts-between-native-markup-semantics-and-wai-aria a aam:ConflictRule ;
+    cov:clauseNumber "core-aam-1.2#x3-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    rdfs:label "clause core-aam-1.2#x3-2-conflicts-between-native-markup-semantics-and-wai-aria"@en .
+
+aam:Rule-x3-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a aam:StatePropertyMapping ;
+    cov:clauseNumber "x3-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    rdfs:label "clause x3-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties"@en .
+
+aam:Rule-x3-4-1-general-rules a aam:MappingRule ;
+    cov:clauseNumber "x3-4-1-general-rules" ;
+    rdfs:label "clause x3-4-1-general-rules"@en .
+
+aam:Rule-x3-4-2-computed-role a aam:MappingRule ;
+    cov:clauseNumber "x3-4-2-computed-role" ;
+    rdfs:label "clause x3-4-2-computed-role"@en .
+
+aam:Rule-role-map-alert a aam:RoleMapping ;
+    cov:clauseNumber "role-map-alert" ;
+    rdfs:label "clause role-map-alert"@en .
+
+aam:Rule-role-map-alertdialog a aam:RoleMapping ;
+    cov:clauseNumber "role-map-alertdialog" ;
+    rdfs:label "clause role-map-alertdialog"@en .
+
+aam:Rule-role-map-application a aam:RoleMapping ;
+    cov:clauseNumber "role-map-application" ;
+    rdfs:label "clause role-map-application"@en .
+
+aam:Rule-role-map-article a aam:RoleMapping ;
+    cov:clauseNumber "role-map-article" ;
+    rdfs:label "clause role-map-article"@en .
+
+aam:Rule-role-map-banner a aam:RoleMapping ;
+    cov:clauseNumber "role-map-banner" ;
+    rdfs:label "clause role-map-banner"@en .
+
+aam:Rule-role-map-blockquote a aam:RoleMapping ;
+    cov:clauseNumber "role-map-blockquote" ;
+    rdfs:label "clause role-map-blockquote"@en .
+
+aam:Rule-role-map-button a aam:RoleMapping ;
+    cov:clauseNumber "role-map-button" ;
+    rdfs:label "clause role-map-button"@en .
+
+aam:Rule-role-map-button-haspopup a aam:RoleMapping ;
+    cov:clauseNumber "role-map-button-haspopup" ;
+    rdfs:label "clause role-map-button-haspopup"@en .
+
+aam:Rule-role-map-button-pressed a aam:RoleMapping ;
+    cov:clauseNumber "role-map-button-pressed" ;
+    rdfs:label "clause role-map-button-pressed"@en .
+
+aam:Rule-role-map-caption a aam:RoleMapping ;
+    cov:clauseNumber "role-map-caption" ;
+    rdfs:label "clause role-map-caption"@en .
+
+aam:Rule-role-map-cell a aam:RoleMapping ;
+    cov:clauseNumber "role-map-cell" ;
+    rdfs:label "clause role-map-cell"@en .
+
+aam:Rule-role-map-checkbox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-checkbox" ;
+    rdfs:label "clause role-map-checkbox"@en .
+
+aam:Rule-role-map-code a aam:RoleMapping ;
+    cov:clauseNumber "role-map-code" ;
+    rdfs:label "clause role-map-code"@en .
+
+aam:Rule-role-map-columnheader a aam:RoleMapping ;
+    cov:clauseNumber "role-map-columnheader" ;
+    rdfs:label "clause role-map-columnheader"@en .
+
+aam:Rule-role-map-combobox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-combobox" ;
+    rdfs:label "clause role-map-combobox"@en .
+
+aam:Rule-role-map-comment a aam:RoleMapping ;
+    cov:clauseNumber "role-map-comment" ;
+    rdfs:label "clause role-map-comment"@en .
+
+aam:Rule-role-map-complementary a aam:RoleMapping ;
+    cov:clauseNumber "role-map-complementary" ;
+    rdfs:label "clause role-map-complementary"@en .
+
+aam:Rule-role-map-contentinfo a aam:RoleMapping ;
+    cov:clauseNumber "role-map-contentinfo" ;
+    rdfs:label "clause role-map-contentinfo"@en .
+
+aam:Rule-role-map-definition a aam:RoleMapping ;
+    cov:clauseNumber "role-map-definition" ;
+    rdfs:label "clause role-map-definition"@en .
+
+aam:Rule-role-map-deletion a aam:RoleMapping ;
+    cov:clauseNumber "role-map-deletion" ;
+    rdfs:label "clause role-map-deletion"@en .
+
+aam:Rule-role-map-dialog a aam:RoleMapping ;
+    cov:clauseNumber "role-map-dialog" ;
+    rdfs:label "clause role-map-dialog"@en .
+
+aam:Rule-role-map-directory a aam:RoleMapping ;
+    cov:clauseNumber "role-map-directory" ;
+    rdfs:label "clause role-map-directory"@en .
+
+aam:Rule-role-map-document a aam:RoleMapping ;
+    cov:clauseNumber "role-map-document" ;
+    rdfs:label "clause role-map-document"@en .
+
+aam:Rule-role-map-emphasis a aam:RoleMapping ;
+    cov:clauseNumber "role-map-emphasis" ;
+    rdfs:label "clause role-map-emphasis"@en .
+
+aam:Rule-role-map-feed a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feed" ;
+    rdfs:label "clause role-map-feed"@en .
+
+aam:Rule-role-map-figure a aam:RoleMapping ;
+    cov:clauseNumber "role-map-figure" ;
+    rdfs:label "clause role-map-figure"@en .
+
+aam:Rule-role-map-form a aam:ComputationRule ;
+    cov:clauseNumber "role-map-form" ;
+    rdfs:label "clause role-map-form"@en .
+
+aam:Rule-role-map-form-nameless a aam:ComputationRule ;
+    cov:clauseNumber "role-map-form-nameless" ;
+    rdfs:label "clause role-map-form-nameless"@en .
+
+aam:Rule-role-map-generic a aam:RoleMapping ;
+    cov:clauseNumber "role-map-generic" ;
+    rdfs:label "clause role-map-generic"@en .
+
+aam:Rule-role-map-grid a aam:RoleMapping ;
+    cov:clauseNumber "role-map-grid" ;
+    rdfs:label "clause role-map-grid"@en .
+
+aam:Rule-role-map-gridcell a aam:RoleMapping ;
+    cov:clauseNumber "role-map-gridcell" ;
+    rdfs:label "clause role-map-gridcell"@en .
+
+aam:Rule-role-map-group a aam:RoleMapping ;
+    cov:clauseNumber "role-map-group" ;
+    rdfs:label "clause role-map-group"@en .
+
+aam:Rule-role-map-heading a aam:RoleMapping ;
+    cov:clauseNumber "role-map-heading" ;
+    rdfs:label "clause role-map-heading"@en .
+
+aam:Rule-core-aam-1-2-role-map-image a aam:RoleMapping ;
+    cov:clauseNumber "core-aam-1.2#role-map-image" ;
+    rdfs:label "clause core-aam-1.2#role-map-image"@en .
+
+aam:Rule-role-map-img a aam:RoleMapping ;
+    cov:clauseNumber "role-map-img" ;
+    rdfs:label "clause role-map-img"@en .
+
+aam:Rule-role-map-insertion a aam:RoleMapping ;
+    cov:clauseNumber "role-map-insertion" ;
+    rdfs:label "clause role-map-insertion"@en .
+
+aam:Rule-role-map-link a aam:RoleMapping ;
+    cov:clauseNumber "role-map-link" ;
+    rdfs:label "clause role-map-link"@en .
+
+aam:Rule-role-map-list a aam:RoleMapping ;
+    cov:clauseNumber "role-map-list" ;
+    rdfs:label "clause role-map-list"@en .
+
+aam:Rule-role-map-listbox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-listbox" ;
+    rdfs:label "clause role-map-listbox"@en .
+
+aam:Rule-role-map-listbox-in-combobox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-listbox-in-combobox" ;
+    rdfs:label "clause role-map-listbox-in-combobox"@en .
+
+aam:Rule-role-map-listitem a aam:RoleMapping ;
+    cov:clauseNumber "role-map-listitem" ;
+    rdfs:label "clause role-map-listitem"@en .
+
+aam:Rule-role-map-log a aam:RoleMapping ;
+    cov:clauseNumber "role-map-log" ;
+    rdfs:label "clause role-map-log"@en .
+
+aam:Rule-role-map-main a aam:RoleMapping ;
+    cov:clauseNumber "role-map-main" ;
+    rdfs:label "clause role-map-main"@en .
+
+aam:Rule-role-map-mark a aam:RoleMapping ;
+    cov:clauseNumber "role-map-mark" ;
+    rdfs:label "clause role-map-mark"@en .
+
+aam:Rule-role-map-marquee a aam:RoleMapping ;
+    cov:clauseNumber "role-map-marquee" ;
+    rdfs:label "clause role-map-marquee"@en .
+
+aam:Rule-role-map-math a aam:RoleMapping ;
+    cov:clauseNumber "role-map-math" ;
+    rdfs:label "clause role-map-math"@en .
+
+aam:Rule-role-map-menu a aam:RoleMapping ;
+    cov:clauseNumber "role-map-menu" ;
+    rdfs:label "clause role-map-menu"@en .
+
+aam:Rule-role-map-menubar a aam:RoleMapping ;
+    cov:clauseNumber "role-map-menubar" ;
+    rdfs:label "clause role-map-menubar"@en .
+
+aam:Rule-role-map-menuitem a aam:RoleMapping ;
+    cov:clauseNumber "role-map-menuitem" ;
+    rdfs:label "clause role-map-menuitem"@en .
+
+aam:Rule-role-map-menuitemcheckbox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-menuitemcheckbox" ;
+    rdfs:label "clause role-map-menuitemcheckbox"@en .
+
+aam:Rule-role-map-menuitemradio a aam:RoleMapping ;
+    cov:clauseNumber "role-map-menuitemradio" ;
+    rdfs:label "clause role-map-menuitemradio"@en .
+
+aam:Rule-role-map-meter a aam:RoleMapping ;
+    cov:clauseNumber "role-map-meter" ;
+    rdfs:label "clause role-map-meter"@en .
+
+aam:Rule-role-map-navigation a aam:RoleMapping ;
+    cov:clauseNumber "role-map-navigation" ;
+    rdfs:label "clause role-map-navigation"@en .
+
+aam:Rule-role-map-none a aam:RoleMapping ;
+    cov:clauseNumber "role-map-none" ;
+    rdfs:label "clause role-map-none"@en .
+
+aam:Rule-role-map-note a aam:RoleMapping ;
+    cov:clauseNumber "role-map-note" ;
+    rdfs:label "clause role-map-note"@en .
+
+aam:Rule-role-map-option a aam:RoleMapping ;
+    cov:clauseNumber "role-map-option" ;
+    rdfs:label "clause role-map-option"@en .
+
+aam:Rule-role-map-option-in-combobox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-option-in-combobox" ;
+    rdfs:label "clause role-map-option-in-combobox"@en .
+
+aam:Rule-role-map-paragraph a aam:RoleMapping ;
+    cov:clauseNumber "role-map-paragraph" ;
+    rdfs:label "clause role-map-paragraph"@en .
+
+aam:Rule-role-map-presentation a aam:RoleMapping ;
+    cov:clauseNumber "role-map-presentation" ;
+    rdfs:label "clause role-map-presentation"@en .
+
+aam:Rule-role-map-progressbar a aam:RoleMapping ;
+    cov:clauseNumber "role-map-progressbar" ;
+    rdfs:label "clause role-map-progressbar"@en .
+
+aam:Rule-role-map-radio a aam:RoleMapping ;
+    cov:clauseNumber "role-map-radio" ;
+    rdfs:label "clause role-map-radio"@en .
+
+aam:Rule-role-map-radiogroup a aam:RoleMapping ;
+    cov:clauseNumber "role-map-radiogroup" ;
+    rdfs:label "clause role-map-radiogroup"@en .
+
+aam:Rule-role-map-region a aam:ComputationRule ;
+    cov:clauseNumber "role-map-region" ;
+    rdfs:label "clause role-map-region"@en .
+
+aam:Rule-role-map-region-nameless a aam:ComputationRule ;
+    cov:clauseNumber "role-map-region-nameless" ;
+    rdfs:label "clause role-map-region-nameless"@en .
+
+aam:Rule-role-map-row a aam:RoleMapping ;
+    cov:clauseNumber "role-map-row" ;
+    rdfs:label "clause role-map-row"@en .
+
+aam:Rule-role-map-row-in-treegrid a aam:RoleMapping ;
+    cov:clauseNumber "role-map-row-in-treegrid" ;
+    rdfs:label "clause role-map-row-in-treegrid"@en .
+
+aam:Rule-role-map-rowgroup a aam:RoleMapping ;
+    cov:clauseNumber "role-map-rowgroup" ;
+    rdfs:label "clause role-map-rowgroup"@en .
+
+aam:Rule-role-map-rowheader a aam:RoleMapping ;
+    cov:clauseNumber "role-map-rowheader" ;
+    rdfs:label "clause role-map-rowheader"@en .
+
+aam:Rule-role-map-scrollbar a aam:RoleMapping ;
+    cov:clauseNumber "role-map-scrollbar" ;
+    rdfs:label "clause role-map-scrollbar"@en .
+
+aam:Rule-role-map-search a aam:RoleMapping ;
+    cov:clauseNumber "role-map-search" ;
+    rdfs:label "clause role-map-search"@en .
+
+aam:Rule-role-map-searchbox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-searchbox" ;
+    rdfs:label "clause role-map-searchbox"@en .
+
+aam:Rule-role-map-sectionfooter a aam:RoleMapping ;
+    cov:clauseNumber "role-map-sectionfooter" ;
+    rdfs:label "clause role-map-sectionfooter"@en .
+
+aam:Rule-role-map-sectionheader a aam:RoleMapping ;
+    cov:clauseNumber "role-map-sectionheader" ;
+    rdfs:label "clause role-map-sectionheader"@en .
+
+aam:Rule-role-map-separator a aam:RoleMapping ;
+    cov:clauseNumber "role-map-separator" ;
+    rdfs:label "clause role-map-separator"@en .
+
+aam:Rule-role-map-separator-focusable a aam:RoleMapping ;
+    cov:clauseNumber "role-map-separator-focusable" ;
+    rdfs:label "clause role-map-separator-focusable"@en .
+
+aam:Rule-role-map-slider a aam:RoleMapping ;
+    cov:clauseNumber "role-map-slider" ;
+    rdfs:label "clause role-map-slider"@en .
+
+aam:Rule-role-map-spinbutton a aam:RoleMapping ;
+    cov:clauseNumber "role-map-spinbutton" ;
+    rdfs:label "clause role-map-spinbutton"@en .
+
+aam:Rule-role-map-status a aam:RoleMapping ;
+    cov:clauseNumber "role-map-status" ;
+    rdfs:label "clause role-map-status"@en .
+
+aam:Rule-role-map-strong a aam:RoleMapping ;
+    cov:clauseNumber "role-map-strong" ;
+    rdfs:label "clause role-map-strong"@en .
+
+aam:Rule-role-map-subscript a aam:RoleMapping ;
+    cov:clauseNumber "role-map-subscript" ;
+    rdfs:label "clause role-map-subscript"@en .
+
+aam:Rule-role-map-suggestion a aam:RoleMapping ;
+    cov:clauseNumber "role-map-suggestion" ;
+    rdfs:label "clause role-map-suggestion"@en .
+
+aam:Rule-role-map-superscript a aam:RoleMapping ;
+    cov:clauseNumber "role-map-superscript" ;
+    rdfs:label "clause role-map-superscript"@en .
+
+aam:Rule-core-aam-1-2-role-map-switch a aam:RoleMapping ;
+    cov:clauseNumber "core-aam-1.2#role-map-switch" ;
+    rdfs:label "clause core-aam-1.2#role-map-switch"@en .
+
+aam:Rule-role-map-tab a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tab" ;
+    rdfs:label "clause role-map-tab"@en .
+
+aam:Rule-role-map-table a aam:RoleMapping ;
+    cov:clauseNumber "role-map-table" ;
+    rdfs:label "clause role-map-table"@en .
+
+aam:Rule-role-map-tablist a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tablist" ;
+    rdfs:label "clause role-map-tablist"@en .
+
+aam:Rule-role-map-tabpanel a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tabpanel" ;
+    rdfs:label "clause role-map-tabpanel"@en .
+
+aam:Rule-role-map-term a aam:RoleMapping ;
+    cov:clauseNumber "role-map-term" ;
+    rdfs:label "clause role-map-term"@en .
+
+aam:Rule-role-map-textbox a aam:RoleMapping ;
+    cov:clauseNumber "role-map-textbox" ;
+    rdfs:label "clause role-map-textbox"@en .
+
+aam:Rule-role-map-textbox-multiline a aam:RoleMapping ;
+    cov:clauseNumber "role-map-textbox-multiline" ;
+    rdfs:label "clause role-map-textbox-multiline"@en .
+
+aam:Rule-role-map-time a aam:RoleMapping ;
+    cov:clauseNumber "role-map-time" ;
+    rdfs:label "clause role-map-time"@en .
+
+aam:Rule-role-map-timer a aam:RoleMapping ;
+    cov:clauseNumber "role-map-timer" ;
+    rdfs:label "clause role-map-timer"@en .
+
+aam:Rule-role-map-toolbar a aam:RoleMapping ;
+    cov:clauseNumber "role-map-toolbar" ;
+    rdfs:label "clause role-map-toolbar"@en .
+
+aam:Rule-role-map-tooltip a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tooltip" ;
+    rdfs:label "clause role-map-tooltip"@en .
+
+aam:Rule-role-map-tree a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tree" ;
+    rdfs:label "clause role-map-tree"@en .
+
+aam:Rule-role-map-treegrid a aam:RoleMapping ;
+    cov:clauseNumber "role-map-treegrid" ;
+    rdfs:label "clause role-map-treegrid"@en .
+
+aam:Rule-role-map-treeitem a aam:RoleMapping ;
+    cov:clauseNumber "role-map-treeitem" ;
+    rdfs:label "clause role-map-treeitem"@en .
+
+aam:Rule-x3-5-1-general-rules a aam:MappingRule ;
+    cov:clauseNumber "x3-5-1-general-rules" ;
+    rdfs:label "clause x3-5-1-general-rules"@en .
+
+aam:Rule-x3-5-2-1-computed-accessibility-properties-derived-from-aria-states-and-attributes a aam:StatePropertyMapping ;
+    cov:clauseNumber "x3-5-2-1-computed-accessibility-properties-derived-from-aria-states-and-attributes" ;
+    rdfs:label "clause x3-5-2-1-computed-accessibility-properties-derived-from-aria-states-and-attributes"@en .
+
+aam:Rule-x3-5-2-2-additional-computed-accessibility-properties a aam:MappingRule ;
+    cov:clauseNumber "x3-5-2-2-additional-computed-accessibility-properties" ;
+    rdfs:label "clause x3-5-2-2-additional-computed-accessibility-properties"@en .
+
+aam:Rule-x3-5-3-1-not-mapped a aam:MappingRule ;
+    cov:clauseNumber "x3-5-3-1-not-mapped" ;
+    rdfs:label "clause x3-5-3-1-not-mapped"@en .
+
+aam:Rule-ariaActiveDescendant a aam:MappingRule ;
+    cov:clauseNumber "ariaActiveDescendant" ;
+    rdfs:label "clause ariaActiveDescendant"@en .
+
+aam:Rule-ariaAtomicTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaAtomicTrue" ;
+    rdfs:label "clause ariaAtomicTrue"@en .
+
+aam:Rule-ariaAtomicFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaAtomicFalse" ;
+    rdfs:label "clause ariaAtomicFalse"@en .
+
+aam:Rule-ariaAutocompleteInlineListBoth a aam:MappingRule ;
+    cov:clauseNumber "ariaAutocompleteInlineListBoth" ;
+    rdfs:label "clause ariaAutocompleteInlineListBoth"@en .
+
+aam:Rule-ariaAutocompleteNone a aam:MappingRule ;
+    cov:clauseNumber "ariaAutocompleteNone" ;
+    rdfs:label "clause ariaAutocompleteNone"@en .
+
+aam:Rule-ariaBraillelabel a aam:MappingRule ;
+    cov:clauseNumber "ariaBraillelabel" ;
+    rdfs:label "clause ariaBraillelabel"@en .
+
+aam:Rule-ariaBrailleroledescription a aam:MappingRule ;
+    cov:clauseNumber "ariaBrailleroledescription" ;
+    rdfs:label "clause ariaBrailleroledescription"@en .
+
+aam:Rule-ariaBrailleroledescriptionUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaBrailleroledescriptionUndefined" ;
+    rdfs:label "clause ariaBrailleroledescriptionUndefined"@en .
+
+aam:Rule-ariaBusyTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaBusyTrue" ;
+    rdfs:label "clause ariaBusyTrue"@en .
+
+aam:Rule-ariaBusyFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaBusyFalse" ;
+    rdfs:label "clause ariaBusyFalse"@en .
+
+aam:Rule-ariaCheckedTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaCheckedTrue" ;
+    rdfs:label "clause ariaCheckedTrue"@en .
+
+aam:Rule-ariaCheckedFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaCheckedFalse" ;
+    rdfs:label "clause ariaCheckedFalse"@en .
+
+aam:Rule-ariaCheckedMixed a aam:MappingRule ;
+    cov:clauseNumber "ariaCheckedMixed" ;
+    rdfs:label "clause ariaCheckedMixed"@en .
+
+aam:Rule-ariaCheckedUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaCheckedUndefined" ;
+    rdfs:label "clause ariaCheckedUndefined"@en .
+
+aam:Rule-ariaColCount a aam:MappingRule ;
+    cov:clauseNumber "ariaColCount" ;
+    rdfs:label "clause ariaColCount"@en .
+
+aam:Rule-ariaColIndex a aam:MappingRule ;
+    cov:clauseNumber "ariaColIndex" ;
+    rdfs:label "clause ariaColIndex"@en .
+
+aam:Rule-ariaColIndexText a aam:MappingRule ;
+    cov:clauseNumber "ariaColIndexText" ;
+    rdfs:label "clause ariaColIndexText"@en .
+
+aam:Rule-ariaColSpan a aam:MappingRule ;
+    cov:clauseNumber "ariaColSpan" ;
+    rdfs:label "clause ariaColSpan"@en .
+
+aam:Rule-ariaControls a aam:MappingRule ;
+    cov:clauseNumber "ariaControls" ;
+    rdfs:label "clause ariaControls"@en .
+
+aam:Rule-ariaCurrent a aam:MappingRule ;
+    cov:clauseNumber "ariaCurrent" ;
+    rdfs:label "clause ariaCurrent"@en .
+
+aam:Rule-ariaCurrentUnrecognizedValue a aam:MappingRule ;
+    cov:clauseNumber "ariaCurrentUnrecognizedValue" ;
+    rdfs:label "clause ariaCurrentUnrecognizedValue"@en .
+
+aam:Rule-ariaCurrentUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaCurrentUndefined" ;
+    rdfs:label "clause ariaCurrentUndefined"@en .
+
+aam:Rule-ariaDescribedBy a aam:MappingRule ;
+    cov:clauseNumber "ariaDescribedBy" ;
+    rdfs:label "clause ariaDescribedBy"@en .
+
+aam:Rule-ariaDescription a aam:MappingRule ;
+    cov:clauseNumber "ariaDescription" ;
+    rdfs:label "clause ariaDescription"@en .
+
+aam:Rule-ariaDetails a aam:MappingRule ;
+    cov:clauseNumber "ariaDetails" ;
+    rdfs:label "clause ariaDetails"@en .
+
+aam:Rule-ariaDisabledTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaDisabledTrue" ;
+    rdfs:label "clause ariaDisabledTrue"@en .
+
+aam:Rule-ariaDisabledFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaDisabledFalse" ;
+    rdfs:label "clause ariaDisabledFalse"@en .
+
+aam:Rule-ariaDropeffectMoveLinkExecutePopup a aam:MappingRule ;
+    cov:clauseNumber "ariaDropeffectMoveLinkExecutePopup" ;
+    rdfs:label "clause ariaDropeffectMoveLinkExecutePopup"@en .
+
+aam:Rule-ariaDropeffectNone a aam:MappingRule ;
+    cov:clauseNumber "ariaDropeffectNone" ;
+    rdfs:label "clause ariaDropeffectNone"@en .
+
+aam:Rule-ariaErrorMessage a aam:MappingRule ;
+    cov:clauseNumber "ariaErrorMessage" ;
+    rdfs:label "clause ariaErrorMessage"@en .
+
+aam:Rule-ariaExpandedTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaExpandedTrue" ;
+    rdfs:label "clause ariaExpandedTrue"@en .
+
+aam:Rule-ariaExpandedFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaExpandedFalse" ;
+    rdfs:label "clause ariaExpandedFalse"@en .
+
+aam:Rule-ariaExpandedUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaExpandedUndefined" ;
+    rdfs:label "clause ariaExpandedUndefined"@en .
+
+aam:Rule-ariaFlowto a aam:MappingRule ;
+    cov:clauseNumber "ariaFlowto" ;
+    rdfs:label "clause ariaFlowto"@en .
+
+aam:Rule-ariaGrabbedTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaGrabbedTrue" ;
+    rdfs:label "clause ariaGrabbedTrue"@en .
+
+aam:Rule-ariaGrabbedFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaGrabbedFalse" ;
+    rdfs:label "clause ariaGrabbedFalse"@en .
+
+aam:Rule-ariaGrabbedUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaGrabbedUndefined" ;
+    rdfs:label "clause ariaGrabbedUndefined"@en .
+
+aam:Rule-ariaHaspopupTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupTrue" ;
+    rdfs:label "clause ariaHaspopupTrue"@en .
+
+aam:Rule-ariaHaspopupFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupFalse" ;
+    rdfs:label "clause ariaHaspopupFalse"@en .
+
+aam:Rule-ariaHaspopupDialog a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupDialog" ;
+    rdfs:label "clause ariaHaspopupDialog"@en .
+
+aam:Rule-ariaHaspopupGrid a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupGrid" ;
+    rdfs:label "clause ariaHaspopupGrid"@en .
+
+aam:Rule-ariaHaspopupListbox a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupListbox" ;
+    rdfs:label "clause ariaHaspopupListbox"@en .
+
+aam:Rule-ariaHaspopupMenu a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupMenu" ;
+    rdfs:label "clause ariaHaspopupMenu"@en .
+
+aam:Rule-ariaHaspopupTree a aam:MappingRule ;
+    cov:clauseNumber "ariaHaspopupTree" ;
+    rdfs:label "clause ariaHaspopupTree"@en .
+
+aam:Rule-ariaHiddenTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaHiddenTrue" ;
+    rdfs:label "clause ariaHiddenTrue"@en .
+
+aam:Rule-ariaHiddenTrueElementExposed a aam:EventRule ;
+    cov:clauseNumber "ariaHiddenTrueElementExposed" ;
+    rdfs:label "clause ariaHiddenTrueElementExposed"@en .
+
+aam:Rule-ariaHiddenFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaHiddenFalse" ;
+    rdfs:label "clause ariaHiddenFalse"@en .
+
+aam:Rule-ariaInvalidTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaInvalidTrue" ;
+    rdfs:label "clause ariaInvalidTrue"@en .
+
+aam:Rule-ariaInvalidFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaInvalidFalse" ;
+    rdfs:label "clause ariaInvalidFalse"@en .
+
+aam:Rule-ariaInvalidSpellingGrammar a aam:MappingRule ;
+    cov:clauseNumber "ariaInvalidSpellingGrammar" ;
+    rdfs:label "clause ariaInvalidSpellingGrammar"@en .
+
+aam:Rule-ariaInvalidUnrecognizedValue a aam:MappingRule ;
+    cov:clauseNumber "ariaInvalidUnrecognizedValue" ;
+    rdfs:label "clause ariaInvalidUnrecognizedValue"@en .
+
+aam:Rule-ariaKeyshortcuts a aam:MappingRule ;
+    cov:clauseNumber "ariaKeyshortcuts" ;
+    rdfs:label "clause ariaKeyshortcuts"@en .
+
+aam:Rule-ariaLabel a aam:MappingRule ;
+    cov:clauseNumber "ariaLabel" ;
+    rdfs:label "clause ariaLabel"@en .
+
+aam:Rule-ariaLabelledBy a aam:MappingRule ;
+    cov:clauseNumber "ariaLabelledBy" ;
+    rdfs:label "clause ariaLabelledBy"@en .
+
+aam:Rule-ariaLevel a aam:MappingRule ;
+    cov:clauseNumber "ariaLevel" ;
+    rdfs:label "clause ariaLevel"@en .
+
+aam:Rule-ariaLevelHeading a aam:MappingRule ;
+    cov:clauseNumber "ariaLevelHeading" ;
+    rdfs:label "clause ariaLevelHeading"@en .
+
+aam:Rule-ariaLiveAssertive a aam:MappingRule ;
+    cov:clauseNumber "ariaLiveAssertive" ;
+    rdfs:label "clause ariaLiveAssertive"@en .
+
+aam:Rule-ariaLivePolite a aam:MappingRule ;
+    cov:clauseNumber "ariaLivePolite" ;
+    rdfs:label "clause ariaLivePolite"@en .
+
+aam:Rule-ariaLiveOff a aam:MappingRule ;
+    cov:clauseNumber "ariaLiveOff" ;
+    rdfs:label "clause ariaLiveOff"@en .
+
+aam:Rule-ariaModalTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaModalTrue" ;
+    rdfs:label "clause ariaModalTrue"@en .
+
+aam:Rule-ariaModalFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaModalFalse" ;
+    rdfs:label "clause ariaModalFalse"@en .
+
+aam:Rule-ariaMultilineTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaMultilineTrue" ;
+    rdfs:label "clause ariaMultilineTrue"@en .
+
+aam:Rule-ariaMultilineFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaMultilineFalse" ;
+    rdfs:label "clause ariaMultilineFalse"@en .
+
+aam:Rule-ariaMultiselectableTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaMultiselectableTrue" ;
+    rdfs:label "clause ariaMultiselectableTrue"@en .
+
+aam:Rule-ariaMultiselectableFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaMultiselectableFalse" ;
+    rdfs:label "clause ariaMultiselectableFalse"@en .
+
+aam:Rule-ariaOrientationHorizontal a aam:MappingRule ;
+    cov:clauseNumber "ariaOrientationHorizontal" ;
+    rdfs:label "clause ariaOrientationHorizontal"@en .
+
+aam:Rule-ariaOrientationVertical a aam:MappingRule ;
+    cov:clauseNumber "ariaOrientationVertical" ;
+    rdfs:label "clause ariaOrientationVertical"@en .
+
+aam:Rule-ariaOrientationUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaOrientationUndefined" ;
+    rdfs:label "clause ariaOrientationUndefined"@en .
+
+aam:Rule-ariaOwns a aam:MappingRule ;
+    cov:clauseNumber "ariaOwns" ;
+    rdfs:label "clause ariaOwns"@en .
+
+aam:Rule-ariaPlaceholder a aam:MappingRule ;
+    cov:clauseNumber "ariaPlaceholder" ;
+    rdfs:label "clause ariaPlaceholder"@en .
+
+aam:Rule-ariaPosinset a aam:MappingRule ;
+    cov:clauseNumber "ariaPosinset" ;
+    rdfs:label "clause ariaPosinset"@en .
+
+aam:Rule-ariaPressedTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaPressedTrue" ;
+    rdfs:label "clause ariaPressedTrue"@en .
+
+aam:Rule-ariaPressedMixed a aam:MappingRule ;
+    cov:clauseNumber "ariaPressedMixed" ;
+    rdfs:label "clause ariaPressedMixed"@en .
+
+aam:Rule-ariaPressedFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaPressedFalse" ;
+    rdfs:label "clause ariaPressedFalse"@en .
+
+aam:Rule-ariaPressedUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaPressedUndefined" ;
+    rdfs:label "clause ariaPressedUndefined"@en .
+
+aam:Rule-ariaReadonlyTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaReadonlyTrue" ;
+    rdfs:label "clause ariaReadonlyTrue"@en .
+
+aam:Rule-ariaReadonlyFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaReadonlyFalse" ;
+    rdfs:label "clause ariaReadonlyFalse"@en .
+
+aam:Rule-ariaReadonlyUnspecifiedOnGridcell a aam:MappingRule ;
+    cov:clauseNumber "ariaReadonlyUnspecifiedOnGridcell" ;
+    rdfs:label "clause ariaReadonlyUnspecifiedOnGridcell"@en .
+
+aam:Rule-ariaRelevant a aam:MappingRule ;
+    cov:clauseNumber "ariaRelevant" ;
+    rdfs:label "clause ariaRelevant"@en .
+
+aam:Rule-ariaRequiredTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaRequiredTrue" ;
+    rdfs:label "clause ariaRequiredTrue"@en .
+
+aam:Rule-ariaRequiredFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaRequiredFalse" ;
+    rdfs:label "clause ariaRequiredFalse"@en .
+
+aam:Rule-ariaRoleDescription a aam:MappingRule ;
+    cov:clauseNumber "ariaRoleDescription" ;
+    rdfs:label "clause ariaRoleDescription"@en .
+
+aam:Rule-ariaRoleDescriptionEmptyString a aam:MappingRule ;
+    cov:clauseNumber "ariaRoleDescriptionEmptyString" ;
+    rdfs:label "clause ariaRoleDescriptionEmptyString"@en .
+
+aam:Rule-ariaRowCount a aam:MappingRule ;
+    cov:clauseNumber "ariaRowCount" ;
+    rdfs:label "clause ariaRowCount"@en .
+
+aam:Rule-ariaRowIndex a aam:MappingRule ;
+    cov:clauseNumber "ariaRowIndex" ;
+    rdfs:label "clause ariaRowIndex"@en .
+
+aam:Rule-ariaRowIndexText a aam:MappingRule ;
+    cov:clauseNumber "ariaRowIndexText" ;
+    rdfs:label "clause ariaRowIndexText"@en .
+
+aam:Rule-ariaRowSpan a aam:MappingRule ;
+    cov:clauseNumber "ariaRowSpan" ;
+    rdfs:label "clause ariaRowSpan"@en .
+
+aam:Rule-ariaSelectedTrue a aam:MappingRule ;
+    cov:clauseNumber "ariaSelectedTrue" ;
+    rdfs:label "clause ariaSelectedTrue"@en .
+
+aam:Rule-ariaSelectedFalse a aam:MappingRule ;
+    cov:clauseNumber "ariaSelectedFalse" ;
+    rdfs:label "clause ariaSelectedFalse"@en .
+
+aam:Rule-ariaSelectedUndefined a aam:MappingRule ;
+    cov:clauseNumber "ariaSelectedUndefined" ;
+    rdfs:label "clause ariaSelectedUndefined"@en .
+
+aam:Rule-ariaSetsize a aam:MappingRule ;
+    cov:clauseNumber "ariaSetsize" ;
+    rdfs:label "clause ariaSetsize"@en .
+
+aam:Rule-ariaSortAscending a aam:MappingRule ;
+    cov:clauseNumber "ariaSortAscending" ;
+    rdfs:label "clause ariaSortAscending"@en .
+
+aam:Rule-ariaSortDescending a aam:MappingRule ;
+    cov:clauseNumber "ariaSortDescending" ;
+    rdfs:label "clause ariaSortDescending"@en .
+
+aam:Rule-ariaSortOther a aam:MappingRule ;
+    cov:clauseNumber "ariaSortOther" ;
+    rdfs:label "clause ariaSortOther"@en .
+
+aam:Rule-ariaSortNone a aam:MappingRule ;
+    cov:clauseNumber "ariaSortNone" ;
+    rdfs:label "clause ariaSortNone"@en .
+
+aam:Rule-ariaValueMax a aam:MappingRule ;
+    cov:clauseNumber "ariaValueMax" ;
+    rdfs:label "clause ariaValueMax"@en .
+
+aam:Rule-ariaValueMin a aam:MappingRule ;
+    cov:clauseNumber "ariaValueMin" ;
+    rdfs:label "clause ariaValueMin"@en .
+
+aam:Rule-ariaValueNow a aam:MappingRule ;
+    cov:clauseNumber "ariaValueNow" ;
+    rdfs:label "clause ariaValueNow"@en .
+
+aam:Rule-ariaValueText a aam:MappingRule ;
+    cov:clauseNumber "ariaValueText" ;
+    rdfs:label "clause ariaValueText"@en .
+
+aam:Rule-x3-6-1-name-and-description a aam:MappingRule ;
+    cov:clauseNumber "x3-6-1-name-and-description" ;
+    rdfs:label "clause x3-6-1-name-and-description"@en .
+
+aam:Rule-x3-6-2-1-reverse-relations a aam:MappingRule ;
+    cov:clauseNumber "x3-6-2-1-reverse-relations" ;
+    rdfs:label "clause x3-6-2-1-reverse-relations"@en .
+
+aam:Rule-x3-6-2-2-implied-reverse-relations a aam:MappingRule ;
+    cov:clauseNumber "x3-6-2-2-implied-reverse-relations" ;
+    rdfs:label "clause x3-6-2-2-implied-reverse-relations"@en .
+
+aam:Rule-x3-6-3-group-position a aam:MappingRule ;
+    cov:clauseNumber "x3-6-3-group-position" ;
+    rdfs:label "clause x3-6-3-group-position"@en .
+
+aam:Rule-x3-7-actions a aam:MappingRule ;
+    cov:clauseNumber "x3-7-actions" ;
+    rdfs:label "clause x3-7-actions"@en .
+
+aam:Rule-x3-8-1-state-and-property-change-events a aam:EventRule ;
+    cov:clauseNumber "x3-8-1-state-and-property-change-events" ;
+    rdfs:label "clause x3-8-1-state-and-property-change-events"@en .
+
+aam:Rule-event-aria-activedescendant a aam:EventRule ;
+    cov:clauseNumber "event-aria-activedescendant" ;
+    rdfs:label "clause event-aria-activedescendant"@en .
+
+aam:Rule-event-aria-busy a aam:EventRule ;
+    cov:clauseNumber "event-aria-busy" ;
+    rdfs:label "clause event-aria-busy"@en .
+
+aam:Rule-event-aria-checked a aam:EventRule ;
+    cov:clauseNumber "event-aria-checked" ;
+    rdfs:label "clause event-aria-checked"@en .
+
+aam:Rule-event-aria-current a aam:EventRule ;
+    cov:clauseNumber "event-aria-current" ;
+    rdfs:label "clause event-aria-current"@en .
+
+aam:Rule-event-aria-disabled a aam:EventRule ;
+    cov:clauseNumber "event-aria-disabled" ;
+    rdfs:label "clause event-aria-disabled"@en .
+
+aam:Rule-event-aria-describedby a aam:EventRule ;
+    cov:clauseNumber "event-aria-describedby" ;
+    rdfs:label "clause event-aria-describedby"@en .
+
+aam:Rule-event-aria-dropeffect a aam:EventRule ;
+    cov:clauseNumber "event-aria-dropeffect" ;
+    rdfs:label "clause event-aria-dropeffect"@en .
+
+aam:Rule-event-aria-expanded a aam:EventRule ;
+    cov:clauseNumber "event-aria-expanded" ;
+    rdfs:label "clause event-aria-expanded"@en .
+
+aam:Rule-event-aria-grabbed a aam:EventRule ;
+    cov:clauseNumber "event-aria-grabbed" ;
+    rdfs:label "clause event-aria-grabbed"@en .
+
+aam:Rule-event-aria-hidden a aam:EventRule ;
+    cov:clauseNumber "event-aria-hidden" ;
+    rdfs:label "clause event-aria-hidden"@en .
+
+aam:Rule-event-aria-invalid a aam:EventRule ;
+    cov:clauseNumber "event-aria-invalid" ;
+    rdfs:label "clause event-aria-invalid"@en .
+
+aam:Rule-event-aria-label a aam:EventRule ;
+    cov:clauseNumber "event-aria-label" ;
+    rdfs:label "clause event-aria-label"@en .
+
+aam:Rule-event-aria-pressed a aam:EventRule ;
+    cov:clauseNumber "event-aria-pressed" ;
+    rdfs:label "clause event-aria-pressed"@en .
+
+aam:Rule-event-aria-readonly a aam:EventRule ;
+    cov:clauseNumber "event-aria-readonly" ;
+    rdfs:label "clause event-aria-readonly"@en .
+
+aam:Rule-event-aria-required a aam:EventRule ;
+    cov:clauseNumber "event-aria-required" ;
+    rdfs:label "clause event-aria-required"@en .
+
+aam:Rule-event-aria-selected a aam:EventRule ;
+    cov:clauseNumber "event-aria-selected" ;
+    rdfs:label "clause event-aria-selected"@en .
+
+aam:Rule-event-aria-valuenow a aam:EventRule ;
+    cov:clauseNumber "event-aria-valuenow" ;
+    rdfs:label "clause event-aria-valuenow"@en .
+
+aam:Rule-event-aria-valuetext a aam:EventRule ;
+    cov:clauseNumber "event-aria-valuetext" ;
+    rdfs:label "clause event-aria-valuetext"@en .
+
+aam:Rule-x3-8-2-changes-to-document-content-or-node-visibility a aam:MappingRule ;
+    cov:clauseNumber "x3-8-2-changes-to-document-content-or-node-visibility" ;
+    rdfs:label "clause x3-8-2-changes-to-document-content-or-node-visibility"@en .
+
+aam:Rule-x3-8-3-focus-changes a aam:MappingRule ;
+    cov:clauseNumber "x3-8-3-focus-changes" ;
+    rdfs:label "clause x3-8-3-focus-changes"@en .
+
+aam:Rule-x3-8-4-selection a aam:MappingRule ;
+    cov:clauseNumber "x3-8-4-selection" ;
+    rdfs:label "clause x3-8-4-selection"@en .
+
+aam:Rule-x3-8-5-special-events-for-menus a aam:EventRule ;
+    cov:clauseNumber "x3-8-5-special-events-for-menus" ;
+    rdfs:label "clause x3-8-5-special-events-for-menus"@en .
+
+aam:Rule-arianotifymixin-map-arianotify a aam:MappingRule ;
+    cov:clauseNumber "arianotifymixin-map-arianotify" ;
+    rdfs:label "clause arianotifymixin-map-arianotify"@en .
+
+aam:Rule-core-aam-1-2-x5-privacy-considerations a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.2#x5-privacy-considerations" ;
+    rdfs:label "clause core-aam-1.2#x5-privacy-considerations"@en .
+
+aam:Rule-core-aam-1-2-x6-security-considerations a aam:MappingRule ;
+    cov:clauseNumber "core-aam-1.2#x6-security-considerations" ;
+    rdfs:label "clause core-aam-1.2#x6-security-considerations"@en .
+
+aam:Rule-x1-1-target-audience a aam:MappingRule ;
+    cov:clauseNumber "x1-1-target-audience" ;
+    rdfs:label "clause x1-1-target-audience"@en .
+
+aam:Rule-x1-2-user-agent-support a aam:MappingRule ;
+    cov:clauseNumber "x1-2-user-agent-support" ;
+    rdfs:label "clause x1-2-user-agent-support"@en .
+
+aam:Rule-x1-3-co-evolution-of-wai-aria-and-host-languages a aam:MappingRule ;
+    cov:clauseNumber "x1-3-co-evolution-of-wai-aria-and-host-languages" ;
+    rdfs:label "clause x1-3-co-evolution-of-wai-aria-and-host-languages"@en .
+
+aam:Rule-x1-4-1-authoring-tools a aam:MappingRule ;
+    cov:clauseNumber "x1-4-1-authoring-tools" ;
+    rdfs:label "clause x1-4-1-authoring-tools"@en .
+
+aam:Rule-x1-4-2-testing-practices-and-tools a aam:MappingRule ;
+    cov:clauseNumber "x1-4-2-testing-practices-and-tools" ;
+    rdfs:label "clause x1-4-2-testing-practices-and-tools"@en .
+
+aam:Rule-x1-5-assistive-technologies a aam:MappingRule ;
+    cov:clauseNumber "x1-5-assistive-technologies" ;
+    rdfs:label "clause x1-5-assistive-technologies"@en .
+
+aam:Rule-dpub-aria-1-1-x2-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "dpub-aria-1.1#x2-conformance" ;
+    rdfs:label "clause dpub-aria-1.1#x2-conformance"@en .
+
+aam:Rule-x3-1-definition-of-roles a aam:MappingRule ;
+    cov:clauseNumber "x3-1-definition-of-roles" ;
+    rdfs:label "clause x3-1-definition-of-roles"@en .
+
+aam:Rule-doc-abstract a aam:DpubRole ;
+    cov:clauseNumber "doc-abstract" ;
+    rdfs:label "clause doc-abstract"@en .
+
+aam:Rule-doc-afterword a aam:DpubRole ;
+    cov:clauseNumber "doc-afterword" ;
+    rdfs:label "clause doc-afterword"@en .
+
+aam:Rule-doc-appendix a aam:DpubRole ;
+    cov:clauseNumber "doc-appendix" ;
+    rdfs:label "clause doc-appendix"@en .
+
+aam:Rule-doc-backlink a aam:DpubRole ;
+    cov:clauseNumber "doc-backlink" ;
+    rdfs:label "clause doc-backlink"@en .
+
+aam:Rule-doc-biblioentry a aam:DpubRole ;
+    cov:clauseNumber "doc-biblioentry" ;
+    rdfs:label "clause doc-biblioentry"@en .
+
+aam:Rule-doc-bibliography a aam:DpubRole ;
+    cov:clauseNumber "doc-bibliography" ;
+    rdfs:label "clause doc-bibliography"@en .
+
+aam:Rule-doc-biblioref a aam:DpubRole ;
+    cov:clauseNumber "doc-biblioref" ;
+    rdfs:label "clause doc-biblioref"@en .
+
+aam:Rule-doc-chapter a aam:DpubRole ;
+    cov:clauseNumber "doc-chapter" ;
+    rdfs:label "clause doc-chapter"@en .
+
+aam:Rule-doc-colophon a aam:DpubRole ;
+    cov:clauseNumber "doc-colophon" ;
+    rdfs:label "clause doc-colophon"@en .
+
+aam:Rule-doc-conclusion a aam:DpubRole ;
+    cov:clauseNumber "doc-conclusion" ;
+    rdfs:label "clause doc-conclusion"@en .
+
+aam:Rule-doc-cover a aam:DpubRole ;
+    cov:clauseNumber "doc-cover" ;
+    rdfs:label "clause doc-cover"@en .
+
+aam:Rule-doc-credit a aam:DpubRole ;
+    cov:clauseNumber "doc-credit" ;
+    rdfs:label "clause doc-credit"@en .
+
+aam:Rule-doc-credits a aam:DpubRole ;
+    cov:clauseNumber "doc-credits" ;
+    rdfs:label "clause doc-credits"@en .
+
+aam:Rule-doc-dedication a aam:DpubRole ;
+    cov:clauseNumber "doc-dedication" ;
+    rdfs:label "clause doc-dedication"@en .
+
+aam:Rule-doc-endnote a aam:DpubRole ;
+    cov:clauseNumber "doc-endnote" ;
+    rdfs:label "clause doc-endnote"@en .
+
+aam:Rule-doc-endnotes a aam:DpubRole ;
+    cov:clauseNumber "doc-endnotes" ;
+    rdfs:label "clause doc-endnotes"@en .
+
+aam:Rule-doc-epigraph a aam:DpubRole ;
+    cov:clauseNumber "doc-epigraph" ;
+    rdfs:label "clause doc-epigraph"@en .
+
+aam:Rule-doc-epilogue a aam:DpubRole ;
+    cov:clauseNumber "doc-epilogue" ;
+    rdfs:label "clause doc-epilogue"@en .
+
+aam:Rule-doc-errata a aam:DpubRole ;
+    cov:clauseNumber "doc-errata" ;
+    rdfs:label "clause doc-errata"@en .
+
+aam:Rule-doc-example a aam:DpubRole ;
+    cov:clauseNumber "doc-example" ;
+    rdfs:label "clause doc-example"@en .
+
+aam:Rule-doc-footnote a aam:DpubRole ;
+    cov:clauseNumber "doc-footnote" ;
+    rdfs:label "clause doc-footnote"@en .
+
+aam:Rule-doc-foreword a aam:DpubRole ;
+    cov:clauseNumber "doc-foreword" ;
+    rdfs:label "clause doc-foreword"@en .
+
+aam:Rule-doc-glossary a aam:DpubRole ;
+    cov:clauseNumber "doc-glossary" ;
+    rdfs:label "clause doc-glossary"@en .
+
+aam:Rule-doc-glossref a aam:DpubRole ;
+    cov:clauseNumber "doc-glossref" ;
+    rdfs:label "clause doc-glossref"@en .
+
+aam:Rule-doc-index a aam:DpubRole ;
+    cov:clauseNumber "doc-index" ;
+    rdfs:label "clause doc-index"@en .
+
+aam:Rule-doc-introduction a aam:DpubRole ;
+    cov:clauseNumber "doc-introduction" ;
+    rdfs:label "clause doc-introduction"@en .
+
+aam:Rule-doc-noteref a aam:DpubRole ;
+    cov:clauseNumber "doc-noteref" ;
+    rdfs:label "clause doc-noteref"@en .
+
+aam:Rule-doc-notice a aam:DpubRole ;
+    cov:clauseNumber "doc-notice" ;
+    rdfs:label "clause doc-notice"@en .
+
+aam:Rule-doc-pagebreak a aam:DpubRole ;
+    cov:clauseNumber "doc-pagebreak" ;
+    rdfs:label "clause doc-pagebreak"@en .
+
+aam:Rule-doc-pagefooter a aam:DpubRole ;
+    cov:clauseNumber "doc-pagefooter" ;
+    rdfs:label "clause doc-pagefooter"@en .
+
+aam:Rule-doc-pageheader a aam:DpubRole ;
+    cov:clauseNumber "doc-pageheader" ;
+    rdfs:label "clause doc-pageheader"@en .
+
+aam:Rule-doc-pagelist a aam:DpubRole ;
+    cov:clauseNumber "doc-pagelist" ;
+    rdfs:label "clause doc-pagelist"@en .
+
+aam:Rule-doc-part a aam:DpubRole ;
+    cov:clauseNumber "doc-part" ;
+    rdfs:label "clause doc-part"@en .
+
+aam:Rule-doc-preface a aam:DpubRole ;
+    cov:clauseNumber "doc-preface" ;
+    rdfs:label "clause doc-preface"@en .
+
+aam:Rule-doc-prologue a aam:DpubRole ;
+    cov:clauseNumber "doc-prologue" ;
+    rdfs:label "clause doc-prologue"@en .
+
+aam:Rule-doc-pullquote a aam:DpubRole ;
+    cov:clauseNumber "doc-pullquote" ;
+    rdfs:label "clause doc-pullquote"@en .
+
+aam:Rule-doc-qna a aam:DpubRole ;
+    cov:clauseNumber "doc-qna" ;
+    rdfs:label "clause doc-qna"@en .
+
+aam:Rule-doc-subtitle a aam:DpubRole ;
+    cov:clauseNumber "doc-subtitle" ;
+    rdfs:label "clause doc-subtitle"@en .
+
+aam:Rule-doc-tip a aam:DpubRole ;
+    cov:clauseNumber "doc-tip" ;
+    rdfs:label "clause doc-tip"@en .
+
+aam:Rule-doc-toc a aam:DpubRole ;
+    cov:clauseNumber "doc-toc" ;
+    rdfs:label "clause doc-toc"@en .
+
+aam:Rule-x4-security-considerations a aam:MappingRule ;
+    cov:clauseNumber "x4-security-considerations" ;
+    rdfs:label "clause x4-security-considerations"@en .
+
+aam:Rule-dpub-aria-1-1-x5-privacy-considerations a aam:MappingRule ;
+    cov:clauseNumber "dpub-aria-1.1#x5-privacy-considerations" ;
+    rdfs:label "clause dpub-aria-1.1#x5-privacy-considerations"@en .
+
+aam:Rule-w3c-recommendation-02-october-2018 a aam:GraphicsMappingRule ;
+    cov:clauseNumber "w3c-recommendation-02-october-2018" ;
+    rdfs:label "clause w3c-recommendation-02-october-2018"@en .
+
+aam:Rule-graphics-aam-1-0-x1-introduction a aam:GraphicsMappingRule ;
+    cov:clauseNumber "graphics-aam-1.0#x1-introduction" ;
+    rdfs:label "clause graphics-aam-1.0#x1-introduction"@en .
+
+aam:Rule-graphics-aam-1-0-x2-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "graphics-aam-1.0#x2-conformance" ;
+    rdfs:label "clause graphics-aam-1.0#x2-conformance"@en .
+
+aam:Rule-graphics-aam-1-0-x3-important-terms a aam:GraphicsMappingRule ;
+    cov:clauseNumber "graphics-aam-1.0#x3-important-terms" ;
+    rdfs:label "clause graphics-aam-1.0#x3-important-terms"@en .
+
+aam:Rule-graphics-aam-1-0-x4-1-general-rules-for-exposing-wai-aria-semantics a aam:GraphicsMappingRule ;
+    cov:clauseNumber "graphics-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics" ;
+    rdfs:label "clause graphics-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics"@en .
+
+aam:Rule-x5-conflicts-between-native-markup-semantics-and-wai-aria a aam:ConflictRule ;
+    cov:clauseNumber "x5-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    rdfs:label "clause x5-conflicts-between-native-markup-semantics-and-wai-aria"@en .
+
+aam:Rule-x6-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a aam:StatePropertyMapping ;
+    cov:clauseNumber "x6-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    rdfs:label "clause x6-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties"@en .
+
+aam:Rule-x7-1-general-rules a aam:GraphicsMappingRule ;
+    cov:clauseNumber "x7-1-general-rules" ;
+    rdfs:label "clause x7-1-general-rules"@en .
+
+aam:Rule-x7-2-role-mapping-table a aam:RoleMapping ;
+    cov:clauseNumber "x7-2-role-mapping-table" ;
+    rdfs:label "clause x7-2-role-mapping-table"@en .
+
+aam:Rule-html-aam-1-0-x1-1-accessibility-apis a aam:MappingRule ;
+    cov:clauseNumber "html-aam-1.0#x1-1-accessibility-apis" ;
+    rdfs:label "clause html-aam-1.0#x1-1-accessibility-apis"@en .
+
+aam:Rule-html-aam-1-0-x2-conformance a aam:ConformanceRequirement ;
+    cov:clauseNumber "html-aam-1.0#x2-conformance" ;
+    rdfs:label "clause html-aam-1.0#x2-conformance"@en .
+
+aam:Rule-x2-1-deprecated a aam:MappingRule ;
+    cov:clauseNumber "x2-1-deprecated" ;
+    rdfs:label "clause x2-1-deprecated"@en .
+
+aam:Rule-html-aam-1-0-x3-1-general-rules-for-exposing-wai-aria-semantics a aam:MappingRule ;
+    cov:clauseNumber "html-aam-1.0#x3-1-general-rules-for-exposing-wai-aria-semantics" ;
+    rdfs:label "clause html-aam-1.0#x3-1-general-rules-for-exposing-wai-aria-semantics"@en .
+
+aam:Rule-html-aam-1-0-x3-2-conflicts-between-native-markup-semantics-and-wai-aria a aam:ConflictRule ;
+    cov:clauseNumber "html-aam-1.0#x3-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    rdfs:label "clause html-aam-1.0#x3-2-conflicts-between-native-markup-semantics-and-wai-aria"@en .
+
+aam:Rule-x3-3-exposing-html-features-that-do-not-directly-map-to-accessibility-apis a aam:MappingRule ;
+    cov:clauseNumber "x3-3-exposing-html-features-that-do-not-directly-map-to-accessibility-apis" ;
+    rdfs:label "clause x3-3-exposing-html-features-that-do-not-directly-map-to-accessibility-apis"@en .
+
+aam:Rule-minimum-role a aam:MappingRule ;
+    cov:clauseNumber "minimum-role" ;
+    rdfs:label "clause minimum-role"@en .
+
+aam:Rule-x3-5-html-element-role-mappings a aam:RoleMapping ;
+    cov:clauseNumber "x3-5-html-element-role-mappings" ;
+    rdfs:label "clause x3-5-html-element-role-mappings"@en .
+
+aam:Rule-platform-api-mapping-requirements a aam:MappingRule ;
+    cov:clauseNumber "platform-api-mapping-requirements" ;
+    rdfs:label "clause platform-api-mapping-requirements"@en .
+
+aam:Rule-el-a a aam:ElementMapping ;
+    cov:clauseNumber "el-a" ;
+    rdfs:label "clause el-a"@en .
+
+aam:Rule-el-a-no-href a aam:ElementMapping ;
+    cov:clauseNumber "el-a-no-href" ;
+    rdfs:label "clause el-a-no-href"@en .
+
+aam:Rule-el-abbr a aam:ElementMapping ;
+    cov:clauseNumber "el-abbr" ;
+    rdfs:label "clause el-abbr"@en .
+
+aam:Rule-el-address a aam:ElementMapping ;
+    cov:clauseNumber "el-address" ;
+    rdfs:label "clause el-address"@en .
+
+aam:Rule-el-area a aam:ElementMapping ;
+    cov:clauseNumber "el-area" ;
+    rdfs:label "clause el-area"@en .
+
+aam:Rule-el-area-no-href a aam:ElementMapping ;
+    cov:clauseNumber "el-area-no-href" ;
+    rdfs:label "clause el-area-no-href"@en .
+
+aam:Rule-el-article a aam:ElementMapping ;
+    cov:clauseNumber "el-article" ;
+    rdfs:label "clause el-article"@en .
+
+aam:Rule-el-aside-ancestorbodymain a aam:ElementMapping ;
+    cov:clauseNumber "el-aside-ancestorbodymain" ;
+    rdfs:label "clause el-aside-ancestorbodymain"@en .
+
+aam:Rule-el-aside a aam:ElementMapping ;
+    cov:clauseNumber "el-aside" ;
+    rdfs:label "clause el-aside"@en .
+
+aam:Rule-el-audio a aam:ElementMapping ;
+    cov:clauseNumber "el-audio" ;
+    rdfs:label "clause el-audio"@en .
+
+aam:Rule-el-autonomous-custom-element a aam:ElementMapping ;
+    cov:clauseNumber "el-autonomous-custom-element" ;
+    rdfs:label "clause el-autonomous-custom-element"@en .
+
+aam:Rule-el-b a aam:ElementMapping ;
+    cov:clauseNumber "el-b" ;
+    rdfs:label "clause el-b"@en .
+
+aam:Rule-el-base a aam:ElementMapping ;
+    cov:clauseNumber "el-base" ;
+    rdfs:label "clause el-base"@en .
+
+aam:Rule-el-bdi a aam:ElementMapping ;
+    cov:clauseNumber "el-bdi" ;
+    rdfs:label "clause el-bdi"@en .
+
+aam:Rule-el-bdo a aam:ElementMapping ;
+    cov:clauseNumber "el-bdo" ;
+    rdfs:label "clause el-bdo"@en .
+
+aam:Rule-el-blockquote a aam:ElementMapping ;
+    cov:clauseNumber "el-blockquote" ;
+    rdfs:label "clause el-blockquote"@en .
+
+aam:Rule-el-body a aam:ElementMapping ;
+    cov:clauseNumber "el-body" ;
+    rdfs:label "clause el-body"@en .
+
+aam:Rule-el-br a aam:ElementMapping ;
+    cov:clauseNumber "el-br" ;
+    rdfs:label "clause el-br"@en .
+
+aam:Rule-el-button a aam:ElementMapping ;
+    cov:clauseNumber "el-button" ;
+    rdfs:label "clause el-button"@en .
+
+aam:Rule-el-canvas a aam:ElementMapping ;
+    cov:clauseNumber "el-canvas" ;
+    rdfs:label "clause el-canvas"@en .
+
+aam:Rule-el-caption a aam:ElementMapping ;
+    cov:clauseNumber "el-caption" ;
+    rdfs:label "clause el-caption"@en .
+
+aam:Rule-el-cite a aam:ElementMapping ;
+    cov:clauseNumber "el-cite" ;
+    rdfs:label "clause el-cite"@en .
+
+aam:Rule-el-code a aam:ElementMapping ;
+    cov:clauseNumber "el-code" ;
+    rdfs:label "clause el-code"@en .
+
+aam:Rule-el-col a aam:ElementMapping ;
+    cov:clauseNumber "el-col" ;
+    rdfs:label "clause el-col"@en .
+
+aam:Rule-el-colgroup a aam:ElementMapping ;
+    cov:clauseNumber "el-colgroup" ;
+    rdfs:label "clause el-colgroup"@en .
+
+aam:Rule-el-data a aam:ElementMapping ;
+    cov:clauseNumber "el-data" ;
+    rdfs:label "clause el-data"@en .
+
+aam:Rule-el-datalist a aam:ElementMapping ;
+    cov:clauseNumber "el-datalist" ;
+    rdfs:label "clause el-datalist"@en .
+
+aam:Rule-el-dd a aam:ElementMapping ;
+    cov:clauseNumber "el-dd" ;
+    rdfs:label "clause el-dd"@en .
+
+aam:Rule-el-del a aam:ElementMapping ;
+    cov:clauseNumber "el-del" ;
+    rdfs:label "clause el-del"@en .
+
+aam:Rule-el-details a aam:ElementMapping ;
+    cov:clauseNumber "el-details" ;
+    rdfs:label "clause el-details"@en .
+
+aam:Rule-el-dfn a aam:ElementMapping ;
+    cov:clauseNumber "el-dfn" ;
+    rdfs:label "clause el-dfn"@en .
+
+aam:Rule-el-dialog a aam:ElementMapping ;
+    cov:clauseNumber "el-dialog" ;
+    rdfs:label "clause el-dialog"@en .
+
+aam:Rule-el-dir a aam:ElementMapping ;
+    cov:clauseNumber "el-dir" ;
+    rdfs:label "clause el-dir"@en .
+
+aam:Rule-el-div a aam:ElementMapping ;
+    cov:clauseNumber "el-div" ;
+    rdfs:label "clause el-div"@en .
+
+aam:Rule-el-dl a aam:ElementMapping ;
+    cov:clauseNumber "el-dl" ;
+    rdfs:label "clause el-dl"@en .
+
+aam:Rule-el-dt a aam:ElementMapping ;
+    cov:clauseNumber "el-dt" ;
+    rdfs:label "clause el-dt"@en .
+
+aam:Rule-el-em a aam:ElementMapping ;
+    cov:clauseNumber "el-em" ;
+    rdfs:label "clause el-em"@en .
+
+aam:Rule-el-embed a aam:ElementMapping ;
+    cov:clauseNumber "el-embed" ;
+    rdfs:label "clause el-embed"@en .
+
+aam:Rule-el-fieldset a aam:ElementMapping ;
+    cov:clauseNumber "el-fieldset" ;
+    rdfs:label "clause el-fieldset"@en .
+
+aam:Rule-el-figcaption a aam:ElementMapping ;
+    cov:clauseNumber "el-figcaption" ;
+    rdfs:label "clause el-figcaption"@en .
+
+aam:Rule-el-figure a aam:ElementMapping ;
+    cov:clauseNumber "el-figure" ;
+    rdfs:label "clause el-figure"@en .
+
+aam:Rule-el-footer-ancestorbody a aam:ElementMapping ;
+    cov:clauseNumber "el-footer-ancestorbody" ;
+    rdfs:label "clause el-footer-ancestorbody"@en .
+
+aam:Rule-el-footer a aam:ElementMapping ;
+    cov:clauseNumber "el-footer" ;
+    rdfs:label "clause el-footer"@en .
+
+aam:Rule-el-form a aam:ElementMapping ;
+    cov:clauseNumber "el-form" ;
+    rdfs:label "clause el-form"@en .
+
+aam:Rule-el-form-associated-custom-element a aam:ElementMapping ;
+    cov:clauseNumber "el-form-associated-custom-element" ;
+    rdfs:label "clause el-form-associated-custom-element"@en .
+
+aam:Rule-el-h1-h6 a aam:ElementMapping ;
+    cov:clauseNumber "el-h1-h6" ;
+    rdfs:label "clause el-h1-h6"@en .
+
+aam:Rule-el-head a aam:ElementMapping ;
+    cov:clauseNumber "el-head" ;
+    rdfs:label "clause el-head"@en .
+
+aam:Rule-el-header-ancestorbody a aam:ElementMapping ;
+    cov:clauseNumber "el-header-ancestorbody" ;
+    rdfs:label "clause el-header-ancestorbody"@en .
+
+aam:Rule-el-header a aam:ElementMapping ;
+    cov:clauseNumber "el-header" ;
+    rdfs:label "clause el-header"@en .
+
+aam:Rule-el-hgroup a aam:ElementMapping ;
+    cov:clauseNumber "el-hgroup" ;
+    rdfs:label "clause el-hgroup"@en .
+
+aam:Rule-el-hr a aam:ElementMapping ;
+    cov:clauseNumber "el-hr" ;
+    rdfs:label "clause el-hr"@en .
+
+aam:Rule-el-html a aam:ElementMapping ;
+    cov:clauseNumber "el-html" ;
+    rdfs:label "clause el-html"@en .
+
+aam:Rule-el-i a aam:ElementMapping ;
+    cov:clauseNumber "el-i" ;
+    rdfs:label "clause el-i"@en .
+
+aam:Rule-el-iframe a aam:ElementMapping ;
+    cov:clauseNumber "el-iframe" ;
+    rdfs:label "clause el-iframe"@en .
+
+aam:Rule-el-img a aam:ElementMapping ;
+    cov:clauseNumber "el-img" ;
+    rdfs:label "clause el-img"@en .
+
+aam:Rule-el-img-empty-alt a aam:ElementMapping ;
+    cov:clauseNumber "el-img-empty-alt" ;
+    rdfs:label "clause el-img-empty-alt"@en .
+
+aam:Rule-el-input-button a aam:ElementMapping ;
+    cov:clauseNumber "el-input-button" ;
+    rdfs:label "clause el-input-button"@en .
+
+aam:Rule-el-input-checkbox a aam:ElementMapping ;
+    cov:clauseNumber "el-input-checkbox" ;
+    rdfs:label "clause el-input-checkbox"@en .
+
+aam:Rule-el-input-color a aam:ElementMapping ;
+    cov:clauseNumber "el-input-color" ;
+    rdfs:label "clause el-input-color"@en .
+
+aam:Rule-el-input-date a aam:ElementMapping ;
+    cov:clauseNumber "el-input-date" ;
+    rdfs:label "clause el-input-date"@en .
+
+aam:Rule-el-input-datetime-local a aam:ElementMapping ;
+    cov:clauseNumber "el-input-datetime-local" ;
+    rdfs:label "clause el-input-datetime-local"@en .
+
+aam:Rule-el-input-email a aam:ElementMapping ;
+    cov:clauseNumber "el-input-email" ;
+    rdfs:label "clause el-input-email"@en .
+
+aam:Rule-el-input-file a aam:ElementMapping ;
+    cov:clauseNumber "el-input-file" ;
+    rdfs:label "clause el-input-file"@en .
+
+aam:Rule-el-input-hidden a aam:ElementMapping ;
+    cov:clauseNumber "el-input-hidden" ;
+    rdfs:label "clause el-input-hidden"@en .
+
+aam:Rule-el-input-image a aam:ElementMapping ;
+    cov:clauseNumber "el-input-image" ;
+    rdfs:label "clause el-input-image"@en .
+
+aam:Rule-el-input-month a aam:ElementMapping ;
+    cov:clauseNumber "el-input-month" ;
+    rdfs:label "clause el-input-month"@en .
+
+aam:Rule-el-input-number a aam:ElementMapping ;
+    cov:clauseNumber "el-input-number" ;
+    rdfs:label "clause el-input-number"@en .
+
+aam:Rule-el-input-password a aam:ElementMapping ;
+    cov:clauseNumber "el-input-password" ;
+    rdfs:label "clause el-input-password"@en .
+
+aam:Rule-el-input-radio a aam:ElementMapping ;
+    cov:clauseNumber "el-input-radio" ;
+    rdfs:label "clause el-input-radio"@en .
+
+aam:Rule-el-input-range a aam:ElementMapping ;
+    cov:clauseNumber "el-input-range" ;
+    rdfs:label "clause el-input-range"@en .
+
+aam:Rule-el-input-reset a aam:ElementMapping ;
+    cov:clauseNumber "el-input-reset" ;
+    rdfs:label "clause el-input-reset"@en .
+
+aam:Rule-el-input-search a aam:ElementMapping ;
+    cov:clauseNumber "el-input-search" ;
+    rdfs:label "clause el-input-search"@en .
+
+aam:Rule-el-input-submit a aam:ElementMapping ;
+    cov:clauseNumber "el-input-submit" ;
+    rdfs:label "clause el-input-submit"@en .
+
+aam:Rule-el-input-tel a aam:ElementMapping ;
+    cov:clauseNumber "el-input-tel" ;
+    rdfs:label "clause el-input-tel"@en .
+
+aam:Rule-el-input-text a aam:ElementMapping ;
+    cov:clauseNumber "el-input-text" ;
+    rdfs:label "clause el-input-text"@en .
+
+aam:Rule-el-input-textetc-autocomplete a aam:ElementMapping ;
+    cov:clauseNumber "el-input-textetc-autocomplete" ;
+    rdfs:label "clause el-input-textetc-autocomplete"@en .
+
+aam:Rule-el-input-time a aam:ElementMapping ;
+    cov:clauseNumber "el-input-time" ;
+    rdfs:label "clause el-input-time"@en .
+
+aam:Rule-el-input-url a aam:ElementMapping ;
+    cov:clauseNumber "el-input-url" ;
+    rdfs:label "clause el-input-url"@en .
+
+aam:Rule-el-input-week a aam:ElementMapping ;
+    cov:clauseNumber "el-input-week" ;
+    rdfs:label "clause el-input-week"@en .
+
+aam:Rule-el-ins a aam:ElementMapping ;
+    cov:clauseNumber "el-ins" ;
+    rdfs:label "clause el-ins"@en .
+
+aam:Rule-el-kbd a aam:ElementMapping ;
+    cov:clauseNumber "el-kbd" ;
+    rdfs:label "clause el-kbd"@en .
+
+aam:Rule-el-label a aam:ElementMapping ;
+    cov:clauseNumber "el-label" ;
+    rdfs:label "clause el-label"@en .
+
+aam:Rule-el-legend a aam:ElementMapping ;
+    cov:clauseNumber "el-legend" ;
+    rdfs:label "clause el-legend"@en .
+
+aam:Rule-el-li a aam:ElementMapping ;
+    cov:clauseNumber "el-li" ;
+    rdfs:label "clause el-li"@en .
+
+aam:Rule-el-link a aam:ElementMapping ;
+    cov:clauseNumber "el-link" ;
+    rdfs:label "clause el-link"@en .
+
+aam:Rule-el-main a aam:ElementMapping ;
+    cov:clauseNumber "el-main" ;
+    rdfs:label "clause el-main"@en .
+
+aam:Rule-el-map a aam:ElementMapping ;
+    cov:clauseNumber "el-map" ;
+    rdfs:label "clause el-map"@en .
+
+aam:Rule-el-mark a aam:ElementMapping ;
+    cov:clauseNumber "el-mark" ;
+    rdfs:label "clause el-mark"@en .
+
+aam:Rule-el-math a aam:ElementMapping ;
+    cov:clauseNumber "el-math" ;
+    rdfs:label "clause el-math"@en .
+
+aam:Rule-el-menu a aam:ElementMapping ;
+    cov:clauseNumber "el-menu" ;
+    rdfs:label "clause el-menu"@en .
+
+aam:Rule-el-meta a aam:ElementMapping ;
+    cov:clauseNumber "el-meta" ;
+    rdfs:label "clause el-meta"@en .
+
+aam:Rule-el-meter a aam:ElementMapping ;
+    cov:clauseNumber "el-meter" ;
+    rdfs:label "clause el-meter"@en .
+
+aam:Rule-el-nav a aam:ElementMapping ;
+    cov:clauseNumber "el-nav" ;
+    rdfs:label "clause el-nav"@en .
+
+aam:Rule-el-noscript a aam:ElementMapping ;
+    cov:clauseNumber "el-noscript" ;
+    rdfs:label "clause el-noscript"@en .
+
+aam:Rule-el-object a aam:ElementMapping ;
+    cov:clauseNumber "el-object" ;
+    rdfs:label "clause el-object"@en .
+
+aam:Rule-el-ol a aam:ElementMapping ;
+    cov:clauseNumber "el-ol" ;
+    rdfs:label "clause el-ol"@en .
+
+aam:Rule-el-optgroup a aam:ElementMapping ;
+    cov:clauseNumber "el-optgroup" ;
+    rdfs:label "clause el-optgroup"@en .
+
+aam:Rule-el-option a aam:ElementMapping ;
+    cov:clauseNumber "el-option" ;
+    rdfs:label "clause el-option"@en .
+
+aam:Rule-el-output a aam:ElementMapping ;
+    cov:clauseNumber "el-output" ;
+    rdfs:label "clause el-output"@en .
+
+aam:Rule-el-p a aam:ElementMapping ;
+    cov:clauseNumber "el-p" ;
+    rdfs:label "clause el-p"@en .
+
+aam:Rule-el-param a aam:ElementMapping ;
+    cov:clauseNumber "el-param" ;
+    rdfs:label "clause el-param"@en .
+
+aam:Rule-el-picture a aam:ElementMapping ;
+    cov:clauseNumber "el-picture" ;
+    rdfs:label "clause el-picture"@en .
+
+aam:Rule-el-pre a aam:ElementMapping ;
+    cov:clauseNumber "el-pre" ;
+    rdfs:label "clause el-pre"@en .
+
+aam:Rule-el-progress a aam:ElementMapping ;
+    cov:clauseNumber "el-progress" ;
+    rdfs:label "clause el-progress"@en .
+
+aam:Rule-el-q a aam:ElementMapping ;
+    cov:clauseNumber "el-q" ;
+    rdfs:label "clause el-q"@en .
+
+aam:Rule-el-rp a aam:ElementMapping ;
+    cov:clauseNumber "el-rp" ;
+    rdfs:label "clause el-rp"@en .
+
+aam:Rule-el-rt a aam:ElementMapping ;
+    cov:clauseNumber "el-rt" ;
+    rdfs:label "clause el-rt"@en .
+
+aam:Rule-el-ruby a aam:ElementMapping ;
+    cov:clauseNumber "el-ruby" ;
+    rdfs:label "clause el-ruby"@en .
+
+aam:Rule-el-s a aam:ElementMapping ;
+    cov:clauseNumber "el-s" ;
+    rdfs:label "clause el-s"@en .
+
+aam:Rule-el-samp a aam:ElementMapping ;
+    cov:clauseNumber "el-samp" ;
+    rdfs:label "clause el-samp"@en .
+
+aam:Rule-el-script a aam:ElementMapping ;
+    cov:clauseNumber "el-script" ;
+    rdfs:label "clause el-script"@en .
+
+aam:Rule-el-search a aam:ElementMapping ;
+    cov:clauseNumber "el-search" ;
+    rdfs:label "clause el-search"@en .
+
+aam:Rule-el-section a aam:ElementMapping ;
+    cov:clauseNumber "el-section" ;
+    rdfs:label "clause el-section"@en .
+
+aam:Rule-el-select-listbox a aam:ElementMapping ;
+    cov:clauseNumber "el-select-listbox" ;
+    rdfs:label "clause el-select-listbox"@en .
+
+aam:Rule-el-select-combobox a aam:ElementMapping ;
+    cov:clauseNumber "el-select-combobox" ;
+    rdfs:label "clause el-select-combobox"@en .
+
+aam:Rule-el-slot a aam:ElementMapping ;
+    cov:clauseNumber "el-slot" ;
+    rdfs:label "clause el-slot"@en .
+
+aam:Rule-el-small a aam:ElementMapping ;
+    cov:clauseNumber "el-small" ;
+    rdfs:label "clause el-small"@en .
+
+aam:Rule-el-source a aam:ElementMapping ;
+    cov:clauseNumber "el-source" ;
+    rdfs:label "clause el-source"@en .
+
+aam:Rule-el-span a aam:ElementMapping ;
+    cov:clauseNumber "el-span" ;
+    rdfs:label "clause el-span"@en .
+
+aam:Rule-el-strong a aam:ElementMapping ;
+    cov:clauseNumber "el-strong" ;
+    rdfs:label "clause el-strong"@en .
+
+aam:Rule-el-style a aam:ElementMapping ;
+    cov:clauseNumber "el-style" ;
+    rdfs:label "clause el-style"@en .
+
+aam:Rule-el-sub a aam:ElementMapping ;
+    cov:clauseNumber "el-sub" ;
+    rdfs:label "clause el-sub"@en .
+
+aam:Rule-el-summary a aam:ElementMapping ;
+    cov:clauseNumber "el-summary" ;
+    rdfs:label "clause el-summary"@en .
+
+aam:Rule-el-sup a aam:ElementMapping ;
+    cov:clauseNumber "el-sup" ;
+    rdfs:label "clause el-sup"@en .
+
+aam:Rule-el-svg a aam:ElementMapping ;
+    cov:clauseNumber "el-svg" ;
+    rdfs:label "clause el-svg"@en .
+
+aam:Rule-el-table a aam:ElementMapping ;
+    cov:clauseNumber "el-table" ;
+    rdfs:label "clause el-table"@en .
+
+aam:Rule-el-tbody a aam:ElementMapping ;
+    cov:clauseNumber "el-tbody" ;
+    rdfs:label "clause el-tbody"@en .
+
+aam:Rule-el-td a aam:ElementMapping ;
+    cov:clauseNumber "el-td" ;
+    rdfs:label "clause el-td"@en .
+
+aam:Rule-el-td-gridcell a aam:ElementMapping ;
+    cov:clauseNumber "el-td-gridcell" ;
+    rdfs:label "clause el-td-gridcell"@en .
+
+aam:Rule-el-template a aam:ElementMapping ;
+    cov:clauseNumber "el-template" ;
+    rdfs:label "clause el-template"@en .
+
+aam:Rule-el-textarea a aam:ElementMapping ;
+    cov:clauseNumber "el-textarea" ;
+    rdfs:label "clause el-textarea"@en .
+
+aam:Rule-el-tfoot a aam:ElementMapping ;
+    cov:clauseNumber "el-tfoot" ;
+    rdfs:label "clause el-tfoot"@en .
+
+aam:Rule-el-th a aam:ElementMapping ;
+    cov:clauseNumber "el-th" ;
+    rdfs:label "clause el-th"@en .
+
+aam:Rule-el-th-gridcell a aam:ElementMapping ;
+    cov:clauseNumber "el-th-gridcell" ;
+    rdfs:label "clause el-th-gridcell"@en .
+
+aam:Rule-el-th-columnheader a aam:ElementMapping ;
+    cov:clauseNumber "el-th-columnheader" ;
+    rdfs:label "clause el-th-columnheader"@en .
+
+aam:Rule-el-th-rowheader a aam:ElementMapping ;
+    cov:clauseNumber "el-th-rowheader" ;
+    rdfs:label "clause el-th-rowheader"@en .
+
+aam:Rule-el-thead a aam:ElementMapping ;
+    cov:clauseNumber "el-thead" ;
+    rdfs:label "clause el-thead"@en .
+
+aam:Rule-el-time a aam:ElementMapping ;
+    cov:clauseNumber "el-time" ;
+    rdfs:label "clause el-time"@en .
+
+aam:Rule-el-title a aam:ElementMapping ;
+    cov:clauseNumber "el-title" ;
+    rdfs:label "clause el-title"@en .
+
+aam:Rule-el-tr a aam:ElementMapping ;
+    cov:clauseNumber "el-tr" ;
+    rdfs:label "clause el-tr"@en .
+
+aam:Rule-el-track a aam:ElementMapping ;
+    cov:clauseNumber "el-track" ;
+    rdfs:label "clause el-track"@en .
+
+aam:Rule-el-u a aam:ElementMapping ;
+    cov:clauseNumber "el-u" ;
+    rdfs:label "clause el-u"@en .
+
+aam:Rule-el-ul a aam:ElementMapping ;
+    cov:clauseNumber "el-ul" ;
+    rdfs:label "clause el-ul"@en .
+
+aam:Rule-el-var a aam:ElementMapping ;
+    cov:clauseNumber "el-var" ;
+    rdfs:label "clause el-var"@en .
+
+aam:Rule-el-video a aam:ElementMapping ;
+    cov:clauseNumber "el-video" ;
+    rdfs:label "clause el-video"@en .
+
+aam:Rule-el-wbr a aam:ElementMapping ;
+    cov:clauseNumber "el-wbr" ;
+    rdfs:label "clause el-wbr"@en .
+
+aam:Rule-x3-6-html-attribute-state-and-property-mappings a aam:StatePropertyMapping ;
+    cov:clauseNumber "x3-6-html-attribute-state-and-property-mappings" ;
+    rdfs:label "clause x3-6-html-attribute-state-and-property-mappings"@en .
+
+aam:Rule-att-abbr a aam:AttributeMapping ;
+    cov:clauseNumber "att-abbr" ;
+    rdfs:label "clause att-abbr"@en .
+
+aam:Rule-att-accept a aam:AttributeMapping ;
+    cov:clauseNumber "att-accept" ;
+    rdfs:label "clause att-accept"@en .
+
+aam:Rule-att-accept-charset a aam:AttributeMapping ;
+    cov:clauseNumber "att-accept-charset" ;
+    rdfs:label "clause att-accept-charset"@en .
+
+aam:Rule-att-accesskey a aam:AttributeMapping ;
+    cov:clauseNumber "att-accesskey" ;
+    rdfs:label "clause att-accesskey"@en .
+
+aam:Rule-att-action a aam:AttributeMapping ;
+    cov:clauseNumber "att-action" ;
+    rdfs:label "clause att-action"@en .
+
+aam:Rule-att-allow a aam:AttributeMapping ;
+    cov:clauseNumber "att-allow" ;
+    rdfs:label "clause att-allow"@en .
+
+aam:Rule-att-allowfullscreen a aam:AttributeMapping ;
+    cov:clauseNumber "att-allowfullscreen" ;
+    rdfs:label "clause att-allowfullscreen"@en .
+
+aam:Rule-att-alt a aam:AttributeMapping ;
+    cov:clauseNumber "att-alt" ;
+    rdfs:label "clause att-alt"@en .
+
+aam:Rule-att-as a aam:AttributeMapping ;
+    cov:clauseNumber "att-as" ;
+    rdfs:label "clause att-as"@en .
+
+aam:Rule-att-async a aam:AttributeMapping ;
+    cov:clauseNumber "att-async" ;
+    rdfs:label "clause att-async"@en .
+
+aam:Rule-att-autocapitalize a aam:AttributeMapping ;
+    cov:clauseNumber "att-autocapitalize" ;
+    rdfs:label "clause att-autocapitalize"@en .
+
+aam:Rule-att-autocomplete-form a aam:AttributeMapping ;
+    cov:clauseNumber "att-autocomplete-form" ;
+    rdfs:label "clause att-autocomplete-form"@en .
+
+aam:Rule-att-autocomplete a aam:AttributeMapping ;
+    cov:clauseNumber "att-autocomplete" ;
+    rdfs:label "clause att-autocomplete"@en .
+
+aam:Rule-att-autofocus a aam:AttributeMapping ;
+    cov:clauseNumber "att-autofocus" ;
+    rdfs:label "clause att-autofocus"@en .
+
+aam:Rule-att-autoplay a aam:AttributeMapping ;
+    cov:clauseNumber "att-autoplay" ;
+    rdfs:label "clause att-autoplay"@en .
+
+aam:Rule-att-blocking a aam:AttributeMapping ;
+    cov:clauseNumber "att-blocking" ;
+    rdfs:label "clause att-blocking"@en .
+
+aam:Rule-att-charset-meta a aam:AttributeMapping ;
+    cov:clauseNumber "att-charset-meta" ;
+    rdfs:label "clause att-charset-meta"@en .
+
+aam:Rule-att-checked a aam:AttributeMapping ;
+    cov:clauseNumber "att-checked" ;
+    rdfs:label "clause att-checked"@en .
+
+aam:Rule-att-checked-absent a aam:AttributeMapping ;
+    cov:clauseNumber "att-checked-absent" ;
+    rdfs:label "clause att-checked-absent"@en .
+
+aam:Rule-att-cite a aam:AttributeMapping ;
+    cov:clauseNumber "att-cite" ;
+    rdfs:label "clause att-cite"@en .
+
+aam:Rule-att-class a aam:AttributeMapping ;
+    cov:clauseNumber "att-class" ;
+    rdfs:label "clause att-class"@en .
+
+aam:Rule-att-color a aam:AttributeMapping ;
+    cov:clauseNumber "att-color" ;
+    rdfs:label "clause att-color"@en .
+
+aam:Rule-att-cols a aam:AttributeMapping ;
+    cov:clauseNumber "att-cols" ;
+    rdfs:label "clause att-cols"@en .
+
+aam:Rule-att-colspan a aam:AttributeMapping ;
+    cov:clauseNumber "att-colspan" ;
+    rdfs:label "clause att-colspan"@en .
+
+aam:Rule-att-command-popovers a aam:AttributeMapping ;
+    cov:clauseNumber "att-command-popovers" ;
+    rdfs:label "clause att-command-popovers"@en .
+
+aam:Rule-att-command-dialogs a aam:AttributeMapping ;
+    cov:clauseNumber "att-command-dialogs" ;
+    rdfs:label "clause att-command-dialogs"@en .
+
+aam:Rule-att-commandfor a aam:AttributeMapping ;
+    cov:clauseNumber "att-commandfor" ;
+    rdfs:label "clause att-commandfor"@en .
+
+aam:Rule-att-content a aam:AttributeMapping ;
+    cov:clauseNumber "att-content" ;
+    rdfs:label "clause att-content"@en .
+
+aam:Rule-att-contenteditable a aam:AttributeMapping ;
+    cov:clauseNumber "att-contenteditable" ;
+    rdfs:label "clause att-contenteditable"@en .
+
+aam:Rule-att-controls a aam:AttributeMapping ;
+    cov:clauseNumber "att-controls" ;
+    rdfs:label "clause att-controls"@en .
+
+aam:Rule-att-coords a aam:AttributeMapping ;
+    cov:clauseNumber "att-coords" ;
+    rdfs:label "clause att-coords"@en .
+
+aam:Rule-att-crossorigin a aam:AttributeMapping ;
+    cov:clauseNumber "att-crossorigin" ;
+    rdfs:label "clause att-crossorigin"@en .
+
+aam:Rule-att-data a aam:AttributeMapping ;
+    cov:clauseNumber "att-data" ;
+    rdfs:label "clause att-data"@en .
+
+aam:Rule-att-datetime-delins a aam:AttributeMapping ;
+    cov:clauseNumber "att-datetime-delins" ;
+    rdfs:label "clause att-datetime-delins"@en .
+
+aam:Rule-att-datetime-time a aam:AttributeMapping ;
+    cov:clauseNumber "att-datetime-time" ;
+    rdfs:label "clause att-datetime-time"@en .
+
+aam:Rule-att-decoding a aam:AttributeMapping ;
+    cov:clauseNumber "att-decoding" ;
+    rdfs:label "clause att-decoding"@en .
+
+aam:Rule-att-default a aam:AttributeMapping ;
+    cov:clauseNumber "att-default" ;
+    rdfs:label "clause att-default"@en .
+
+aam:Rule-att-defer a aam:AttributeMapping ;
+    cov:clauseNumber "att-defer" ;
+    rdfs:label "clause att-defer"@en .
+
+aam:Rule-att-dir a aam:AttributeMapping ;
+    cov:clauseNumber "att-dir" ;
+    rdfs:label "clause att-dir"@en .
+
+aam:Rule-att-dir-bdo a aam:AttributeMapping ;
+    cov:clauseNumber "att-dir-bdo" ;
+    rdfs:label "clause att-dir-bdo"@en .
+
+aam:Rule-att-dirname a aam:AttributeMapping ;
+    cov:clauseNumber "att-dirname" ;
+    rdfs:label "clause att-dirname"@en .
+
+aam:Rule-att-disabled a aam:AttributeMapping ;
+    cov:clauseNumber "att-disabled" ;
+    rdfs:label "clause att-disabled"@en .
+
+aam:Rule-att-disabled-fieldset a aam:AttributeMapping ;
+    cov:clauseNumber "att-disabled-fieldset" ;
+    rdfs:label "clause att-disabled-fieldset"@en .
+
+aam:Rule-att-disabled-link a aam:AttributeMapping ;
+    cov:clauseNumber "att-disabled-link" ;
+    rdfs:label "clause att-disabled-link"@en .
+
+aam:Rule-att-download a aam:AttributeMapping ;
+    cov:clauseNumber "att-download" ;
+    rdfs:label "clause att-download"@en .
+
+aam:Rule-att-draggable a aam:AttributeMapping ;
+    cov:clauseNumber "att-draggable" ;
+    rdfs:label "clause att-draggable"@en .
+
+aam:Rule-att-enctype a aam:AttributeMapping ;
+    cov:clauseNumber "att-enctype" ;
+    rdfs:label "clause att-enctype"@en .
+
+aam:Rule-att-enterkeyhint a aam:AttributeMapping ;
+    cov:clauseNumber "att-enterkeyhint" ;
+    rdfs:label "clause att-enterkeyhint"@en .
+
+aam:Rule-att-fetchpriority a aam:AttributeMapping ;
+    cov:clauseNumber "att-fetchpriority" ;
+    rdfs:label "clause att-fetchpriority"@en .
+
+aam:Rule-att-for-label a aam:AttributeMapping ;
+    cov:clauseNumber "att-for-label" ;
+    rdfs:label "clause att-for-label"@en .
+
+aam:Rule-att-for-output a aam:AttributeMapping ;
+    cov:clauseNumber "att-for-output" ;
+    rdfs:label "clause att-for-output"@en .
+
+aam:Rule-att-form a aam:AttributeMapping ;
+    cov:clauseNumber "att-form" ;
+    rdfs:label "clause att-form"@en .
+
+aam:Rule-att-formaction a aam:AttributeMapping ;
+    cov:clauseNumber "att-formaction" ;
+    rdfs:label "clause att-formaction"@en .
+
+aam:Rule-att-formenctype a aam:AttributeMapping ;
+    cov:clauseNumber "att-formenctype" ;
+    rdfs:label "clause att-formenctype"@en .
+
+aam:Rule-att-formmethod a aam:AttributeMapping ;
+    cov:clauseNumber "att-formmethod" ;
+    rdfs:label "clause att-formmethod"@en .
+
+aam:Rule-att-formnovalidate a aam:AttributeMapping ;
+    cov:clauseNumber "att-formnovalidate" ;
+    rdfs:label "clause att-formnovalidate"@en .
+
+aam:Rule-att-formtarget a aam:AttributeMapping ;
+    cov:clauseNumber "att-formtarget" ;
+    rdfs:label "clause att-formtarget"@en .
+
+aam:Rule-att-headers a aam:AttributeMapping ;
+    cov:clauseNumber "att-headers" ;
+    rdfs:label "clause att-headers"@en .
+
+aam:Rule-att-height a aam:AttributeMapping ;
+    cov:clauseNumber "att-height" ;
+    rdfs:label "clause att-height"@en .
+
+aam:Rule-att-hidden a aam:AttributeMapping ;
+    cov:clauseNumber "att-hidden" ;
+    rdfs:label "clause att-hidden"@en .
+
+aam:Rule-att-high a aam:AttributeMapping ;
+    cov:clauseNumber "att-high" ;
+    rdfs:label "clause att-high"@en .
+
+aam:Rule-att-href a aam:AttributeMapping ;
+    cov:clauseNumber "att-href" ;
+    rdfs:label "clause att-href"@en .
+
+aam:Rule-att-href-link a aam:AttributeMapping ;
+    cov:clauseNumber "att-href-link" ;
+    rdfs:label "clause att-href-link"@en .
+
+aam:Rule-att-hreflang a aam:AttributeMapping ;
+    cov:clauseNumber "att-hreflang" ;
+    rdfs:label "clause att-hreflang"@en .
+
+aam:Rule-att-http-equiv a aam:AttributeMapping ;
+    cov:clauseNumber "att-http-equiv" ;
+    rdfs:label "clause att-http-equiv"@en .
+
+aam:Rule-att-id a aam:AttributeMapping ;
+    cov:clauseNumber "att-id" ;
+    rdfs:label "clause att-id"@en .
+
+aam:Rule-att-inert a aam:AttributeMapping ;
+    cov:clauseNumber "att-inert" ;
+    rdfs:label "clause att-inert"@en .
+
+aam:Rule-att-indeterminate a aam:AttributeMapping ;
+    cov:clauseNumber "att-indeterminate" ;
+    rdfs:label "clause att-indeterminate"@en .
+
+aam:Rule-att-ismap a aam:AttributeMapping ;
+    cov:clauseNumber "att-ismap" ;
+    rdfs:label "clause att-ismap"@en .
+
+aam:Rule-att-itemid a aam:AttributeMapping ;
+    cov:clauseNumber "att-itemid" ;
+    rdfs:label "clause att-itemid"@en .
+
+aam:Rule-att-itemprop a aam:AttributeMapping ;
+    cov:clauseNumber "att-itemprop" ;
+    rdfs:label "clause att-itemprop"@en .
+
+aam:Rule-att-itemref a aam:AttributeMapping ;
+    cov:clauseNumber "att-itemref" ;
+    rdfs:label "clause att-itemref"@en .
+
+aam:Rule-att-itemscope a aam:AttributeMapping ;
+    cov:clauseNumber "att-itemscope" ;
+    rdfs:label "clause att-itemscope"@en .
+
+aam:Rule-att-itemtype a aam:AttributeMapping ;
+    cov:clauseNumber "att-itemtype" ;
+    rdfs:label "clause att-itemtype"@en .
+
+aam:Rule-att-kind a aam:AttributeMapping ;
+    cov:clauseNumber "att-kind" ;
+    rdfs:label "clause att-kind"@en .
+
+aam:Rule-att-label a aam:AttributeMapping ;
+    cov:clauseNumber "att-label" ;
+    rdfs:label "clause att-label"@en .
+
+aam:Rule-att-lang a aam:AttributeMapping ;
+    cov:clauseNumber "att-lang" ;
+    rdfs:label "clause att-lang"@en .
+
+aam:Rule-att-list a aam:AttributeMapping ;
+    cov:clauseNumber "att-list" ;
+    rdfs:label "clause att-list"@en .
+
+aam:Rule-att-loop a aam:AttributeMapping ;
+    cov:clauseNumber "att-loop" ;
+    rdfs:label "clause att-loop"@en .
+
+aam:Rule-att-low a aam:AttributeMapping ;
+    cov:clauseNumber "att-low" ;
+    rdfs:label "clause att-low"@en .
+
+aam:Rule-att-max-input a aam:AttributeMapping ;
+    cov:clauseNumber "att-max-input" ;
+    rdfs:label "clause att-max-input"@en .
+
+aam:Rule-att-max a aam:AttributeMapping ;
+    cov:clauseNumber "att-max" ;
+    rdfs:label "clause att-max"@en .
+
+aam:Rule-att-maxlength a aam:AttributeMapping ;
+    cov:clauseNumber "att-maxlength" ;
+    rdfs:label "clause att-maxlength"@en .
+
+aam:Rule-att-media a aam:AttributeMapping ;
+    cov:clauseNumber "att-media" ;
+    rdfs:label "clause att-media"@en .
+
+aam:Rule-att-method a aam:AttributeMapping ;
+    cov:clauseNumber "att-method" ;
+    rdfs:label "clause att-method"@en .
+
+aam:Rule-att-min-input a aam:AttributeMapping ;
+    cov:clauseNumber "att-min-input" ;
+    rdfs:label "clause att-min-input"@en .
+
+aam:Rule-att-min a aam:AttributeMapping ;
+    cov:clauseNumber "att-min" ;
+    rdfs:label "clause att-min"@en .
+
+aam:Rule-att-minlength a aam:AttributeMapping ;
+    cov:clauseNumber "att-minlength" ;
+    rdfs:label "clause att-minlength"@en .
+
+aam:Rule-att-multiple-input a aam:AttributeMapping ;
+    cov:clauseNumber "att-multiple-input" ;
+    rdfs:label "clause att-multiple-input"@en .
+
+aam:Rule-att-multiple-select a aam:AttributeMapping ;
+    cov:clauseNumber "att-multiple-select" ;
+    rdfs:label "clause att-multiple-select"@en .
+
+aam:Rule-att-muted a aam:AttributeMapping ;
+    cov:clauseNumber "att-muted" ;
+    rdfs:label "clause att-muted"@en .
+
+aam:Rule-att-name a aam:AttributeMapping ;
+    cov:clauseNumber "att-name" ;
+    rdfs:label "clause att-name"@en .
+
+aam:Rule-att-name-form a aam:AttributeMapping ;
+    cov:clauseNumber "att-name-form" ;
+    rdfs:label "clause att-name-form"@en .
+
+aam:Rule-att-name-iframe a aam:AttributeMapping ;
+    cov:clauseNumber "att-name-iframe" ;
+    rdfs:label "clause att-name-iframe"@en .
+
+aam:Rule-att-name-map a aam:AttributeMapping ;
+    cov:clauseNumber "att-name-map" ;
+    rdfs:label "clause att-name-map"@en .
+
+aam:Rule-att-name-meta a aam:AttributeMapping ;
+    cov:clauseNumber "att-name-meta" ;
+    rdfs:label "clause att-name-meta"@en .
+
+aam:Rule-att-name-slot a aam:AttributeMapping ;
+    cov:clauseNumber "att-name-slot" ;
+    rdfs:label "clause att-name-slot"@en .
+
+aam:Rule-att-nomodule a aam:AttributeMapping ;
+    cov:clauseNumber "att-nomodule" ;
+    rdfs:label "clause att-nomodule"@en .
+
+aam:Rule-att-nonce a aam:AttributeMapping ;
+    cov:clauseNumber "att-nonce" ;
+    rdfs:label "clause att-nonce"@en .
+
+aam:Rule-att-novalidate a aam:AttributeMapping ;
+    cov:clauseNumber "att-novalidate" ;
+    rdfs:label "clause att-novalidate"@en .
+
+aam:Rule-att-open-details a aam:AttributeMapping ;
+    cov:clauseNumber "att-open-details" ;
+    rdfs:label "clause att-open-details"@en .
+
+aam:Rule-att-open-dialog a aam:AttributeMapping ;
+    cov:clauseNumber "att-open-dialog" ;
+    rdfs:label "clause att-open-dialog"@en .
+
+aam:Rule-att-optimum a aam:AttributeMapping ;
+    cov:clauseNumber "att-optimum" ;
+    rdfs:label "clause att-optimum"@en .
+
+aam:Rule-att-pattern a aam:AttributeMapping ;
+    cov:clauseNumber "att-pattern" ;
+    rdfs:label "clause att-pattern"@en .
+
+aam:Rule-att-ping a aam:AttributeMapping ;
+    cov:clauseNumber "att-ping" ;
+    rdfs:label "clause att-ping"@en .
+
+aam:Rule-att-placeholder a aam:AttributeMapping ;
+    cov:clauseNumber "att-placeholder" ;
+    rdfs:label "clause att-placeholder"@en .
+
+aam:Rule-att-playsinline a aam:AttributeMapping ;
+    cov:clauseNumber "att-playsinline" ;
+    rdfs:label "clause att-playsinline"@en .
+
+aam:Rule-att-popover a aam:AttributeMapping ;
+    cov:clauseNumber "att-popover" ;
+    rdfs:label "clause att-popover"@en .
+
+aam:Rule-att-popovertarget a aam:AttributeMapping ;
+    cov:clauseNumber "att-popovertarget" ;
+    rdfs:label "clause att-popovertarget"@en .
+
+aam:Rule-att-popovertargetaction a aam:AttributeMapping ;
+    cov:clauseNumber "att-popovertargetaction" ;
+    rdfs:label "clause att-popovertargetaction"@en .
+
+aam:Rule-att-poster a aam:AttributeMapping ;
+    cov:clauseNumber "att-poster" ;
+    rdfs:label "clause att-poster"@en .
+
+aam:Rule-att-preload a aam:AttributeMapping ;
+    cov:clauseNumber "att-preload" ;
+    rdfs:label "clause att-preload"@en .
+
+aam:Rule-att-readonly a aam:AttributeMapping ;
+    cov:clauseNumber "att-readonly" ;
+    rdfs:label "clause att-readonly"@en .
+
+aam:Rule-att-referrerpolicy a aam:AttributeMapping ;
+    cov:clauseNumber "att-referrerpolicy" ;
+    rdfs:label "clause att-referrerpolicy"@en .
+
+aam:Rule-att-rel a aam:AttributeMapping ;
+    cov:clauseNumber "att-rel" ;
+    rdfs:label "clause att-rel"@en .
+
+aam:Rule-att-required a aam:AttributeMapping ;
+    cov:clauseNumber "att-required" ;
+    rdfs:label "clause att-required"@en .
+
+aam:Rule-att-reversed a aam:AttributeMapping ;
+    cov:clauseNumber "att-reversed" ;
+    rdfs:label "clause att-reversed"@en .
+
+aam:Rule-att-rows a aam:AttributeMapping ;
+    cov:clauseNumber "att-rows" ;
+    rdfs:label "clause att-rows"@en .
+
+aam:Rule-att-rowspan a aam:AttributeMapping ;
+    cov:clauseNumber "att-rowspan" ;
+    rdfs:label "clause att-rowspan"@en .
+
+aam:Rule-att-sandbox a aam:AttributeMapping ;
+    cov:clauseNumber "att-sandbox" ;
+    rdfs:label "clause att-sandbox"@en .
+
+aam:Rule-att-scope a aam:AttributeMapping ;
+    cov:clauseNumber "att-scope" ;
+    rdfs:label "clause att-scope"@en .
+
+aam:Rule-att-selected a aam:AttributeMapping ;
+    cov:clauseNumber "att-selected" ;
+    rdfs:label "clause att-selected"@en .
+
+aam:Rule-att-shape a aam:AttributeMapping ;
+    cov:clauseNumber "att-shape" ;
+    rdfs:label "clause att-shape"@en .
+
+aam:Rule-att-size a aam:AttributeMapping ;
+    cov:clauseNumber "att-size" ;
+    rdfs:label "clause att-size"@en .
+
+aam:Rule-att-sizes a aam:AttributeMapping ;
+    cov:clauseNumber "att-sizes" ;
+    rdfs:label "clause att-sizes"@en .
+
+aam:Rule-att-sizes-img-source a aam:AttributeMapping ;
+    cov:clauseNumber "att-sizes-img-source" ;
+    rdfs:label "clause att-sizes-img-source"@en .
+
+aam:Rule-att-slot a aam:AttributeMapping ;
+    cov:clauseNumber "att-slot" ;
+    rdfs:label "clause att-slot"@en .
+
+aam:Rule-att-span a aam:AttributeMapping ;
+    cov:clauseNumber "att-span" ;
+    rdfs:label "clause att-span"@en .
+
+aam:Rule-att-spellcheck a aam:AttributeMapping ;
+    cov:clauseNumber "att-spellcheck" ;
+    rdfs:label "clause att-spellcheck"@en .
+
+aam:Rule-att-src-media a aam:AttributeMapping ;
+    cov:clauseNumber "att-src-media" ;
+    rdfs:label "clause att-src-media"@en .
+
+aam:Rule-att-srcdoc a aam:AttributeMapping ;
+    cov:clauseNumber "att-srcdoc" ;
+    rdfs:label "clause att-srcdoc"@en .
+
+aam:Rule-att-srclang a aam:AttributeMapping ;
+    cov:clauseNumber "att-srclang" ;
+    rdfs:label "clause att-srclang"@en .
+
+aam:Rule-att-srcset a aam:AttributeMapping ;
+    cov:clauseNumber "att-srcset" ;
+    rdfs:label "clause att-srcset"@en .
+
+aam:Rule-att-start a aam:AttributeMapping ;
+    cov:clauseNumber "att-start" ;
+    rdfs:label "clause att-start"@en .
+
+aam:Rule-att-step a aam:AttributeMapping ;
+    cov:clauseNumber "att-step" ;
+    rdfs:label "clause att-step"@en .
+
+aam:Rule-att-style a aam:AttributeMapping ;
+    cov:clauseNumber "att-style" ;
+    rdfs:label "clause att-style"@en .
+
+aam:Rule-att-tabindex a aam:AttributeMapping ;
+    cov:clauseNumber "att-tabindex" ;
+    rdfs:label "clause att-tabindex"@en .
+
+aam:Rule-att-target a aam:AttributeMapping ;
+    cov:clauseNumber "att-target" ;
+    rdfs:label "clause att-target"@en .
+
+aam:Rule-att-target-base a aam:AttributeMapping ;
+    cov:clauseNumber "att-target-base" ;
+    rdfs:label "clause att-target-base"@en .
+
+aam:Rule-att-target-form a aam:AttributeMapping ;
+    cov:clauseNumber "att-target-form" ;
+    rdfs:label "clause att-target-form"@en .
+
+aam:Rule-att-title a aam:AttributeMapping ;
+    cov:clauseNumber "att-title" ;
+    rdfs:label "clause att-title"@en .
+
+aam:Rule-att-title-abbr a aam:AttributeMapping ;
+    cov:clauseNumber "att-title-abbr" ;
+    rdfs:label "clause att-title-abbr"@en .
+
+aam:Rule-att-title-link a aam:AttributeMapping ;
+    cov:clauseNumber "att-title-link" ;
+    rdfs:label "clause att-title-link"@en .
+
+aam:Rule-att-title-style a aam:AttributeMapping ;
+    cov:clauseNumber "att-title-style" ;
+    rdfs:label "clause att-title-style"@en .
+
+aam:Rule-att-translate a aam:AttributeMapping ;
+    cov:clauseNumber "att-translate" ;
+    rdfs:label "clause att-translate"@en .
+
+aam:Rule-att-type-hyperlink a aam:AttributeMapping ;
+    cov:clauseNumber "att-type-hyperlink" ;
+    rdfs:label "clause att-type-hyperlink"@en .
+
+aam:Rule-att-type-button a aam:AttributeMapping ;
+    cov:clauseNumber "att-type-button" ;
+    rdfs:label "clause att-type-button"@en .
+
+aam:Rule-att-type-embed a aam:AttributeMapping ;
+    cov:clauseNumber "att-type-embed" ;
+    rdfs:label "clause att-type-embed"@en .
+
+aam:Rule-att-type-input a aam:AttributeMapping ;
+    cov:clauseNumber "att-type-input" ;
+    rdfs:label "clause att-type-input"@en .
+
+aam:Rule-att-type-ol a aam:AttributeMapping ;
+    cov:clauseNumber "att-type-ol" ;
+    rdfs:label "clause att-type-ol"@en .
+
+aam:Rule-att-usemap a aam:AttributeMapping ;
+    cov:clauseNumber "att-usemap" ;
+    rdfs:label "clause att-usemap"@en .
+
+aam:Rule-att-value-button a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-button" ;
+    rdfs:label "clause att-value-button"@en .
+
+aam:Rule-att-value-data a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-data" ;
+    rdfs:label "clause att-value-data"@en .
+
+aam:Rule-att-value-input a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-input" ;
+    rdfs:label "clause att-value-input"@en .
+
+aam:Rule-att-value-input-buttons a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-input-buttons" ;
+    rdfs:label "clause att-value-input-buttons"@en .
+
+aam:Rule-att-value-input-checkbox-hidden-radio a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-input-checkbox-hidden-radio" ;
+    rdfs:label "clause att-value-input-checkbox-hidden-radio"@en .
+
+aam:Rule-att-value-input-color a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-input-color" ;
+    rdfs:label "clause att-value-input-color"@en .
+
+aam:Rule-att-value-input-image a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-input-image" ;
+    rdfs:label "clause att-value-input-image"@en .
+
+aam:Rule-att-value-li a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-li" ;
+    rdfs:label "clause att-value-li"@en .
+
+aam:Rule-att-value-meter a aam:AttributeMapping ;
+    cov:clauseNumber "att-value-meter" ;
+    rdfs:label "clause att-value-meter"@en .
+
+aam:Rule-att-width a aam:AttributeMapping ;
+    cov:clauseNumber "att-width" ;
+    rdfs:label "clause att-width"@en .
+
+aam:Rule-att-wrap a aam:AttributeMapping ;
+    cov:clauseNumber "att-wrap" ;
+    rdfs:label "clause att-wrap"@en .
+
+aam:Rule-x4-1-1-input-type-text-input-type-password-input-type-number-input-type-search-input-type-tel-input-type-email-input-type-url-and-textarea-elements-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-1-input-type-text-input-type-password-input-type-number-input-type-search-input-type-tel-input-type-email-input-type-url-and-textarea-elements-accessible-name-computation" ;
+    rdfs:label "clause x4-1-1-input-type-text-input-type-password-input-type-number-input-type-search-input-type-tel-input-type-email-input-type-url-and-textarea-elements-accessible-name-computation"@en .
+
+aam:Rule-x4-1-2-input-type-button-input-type-submit-and-input-type-reset-elements-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-2-input-type-button-input-type-submit-and-input-type-reset-elements-accessible-name-computation" ;
+    rdfs:label "clause x4-1-2-input-type-button-input-type-submit-and-input-type-reset-elements-accessible-name-computation"@en .
+
+aam:Rule-x4-1-3-input-type-image-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-3-input-type-image-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-3-input-type-image-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-4-button-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-4-button-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-4-button-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-5-fieldset-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-5-fieldset-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-5-fieldset-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-6-output-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-6-output-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-6-output-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-7-other-form-elements-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-7-other-form-elements-accessible-name-computation" ;
+    rdfs:label "clause x4-1-7-other-form-elements-accessible-name-computation"@en .
+
+aam:Rule-x4-1-8-summary-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-8-summary-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-8-summary-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-9-figure-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-9-figure-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-9-figure-element-accessible-name-computation"@en .
+
+aam:Rule-el-img-name a aam:ComputationRule ;
+    cov:clauseNumber "el-img-name" ;
+    rdfs:label "clause el-img-name"@en .
+
+aam:Rule-x4-1-11-table-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-11-table-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-11-table-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-12-tr-td-th-elements-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-12-tr-td-th-elements-accessible-name-computation" ;
+    rdfs:label "clause x4-1-12-tr-td-th-elements-accessible-name-computation"@en .
+
+aam:Rule-x4-1-13-a-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-13-a-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-13-a-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-14-area-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-14-area-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-14-area-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-15-iframe-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-15-iframe-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-15-iframe-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-16-section-and-grouping-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-16-section-and-grouping-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-16-section-and-grouping-element-accessible-name-computation"@en .
+
+aam:Rule-x4-1-17-text-level-element-accessible-name-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-1-17-text-level-element-accessible-name-computation" ;
+    rdfs:label "clause x4-1-17-text-level-element-accessible-name-computation"@en .
+
+aam:Rule-x4-2-accessible-description-computation a aam:ComputationRule ;
+    cov:clauseNumber "x4-2-accessible-description-computation" ;
+    rdfs:label "clause x4-2-accessible-description-computation"@en .
+
+aam:Rule-html-aam-1-0-x5-privacy-considerations a aam:MappingRule ;
+    cov:clauseNumber "html-aam-1.0#x5-privacy-considerations" ;
+    rdfs:label "clause html-aam-1.0#x5-privacy-considerations"@en .
+
+aam:Rule-html-aam-1-0-x6-security-considerations a aam:MappingRule ;
+    cov:clauseNumber "html-aam-1.0#x6-security-considerations" ;
+    rdfs:label "clause html-aam-1.0#x6-security-considerations"@en .
+
+aam:Rule-rules-wd a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "rules-wd" ;
+    rdfs:label "clause rules-wd"@en .
+
+aam:Rule-x2-aria-semantics-that-extend-and-diverge-from-html a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x2-aria-semantics-that-extend-and-diverge-from-html" ;
+    rdfs:label "clause x2-aria-semantics-that-extend-and-diverge-from-html"@en .
+
+aam:Rule-x3-1-avoid-overriding-interactive-elements-with-non-interactive-roles a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x3-1-avoid-overriding-interactive-elements-with-non-interactive-roles" ;
+    rdfs:label "clause x3-1-avoid-overriding-interactive-elements-with-non-interactive-roles"@en .
+
+aam:Rule-x3-2-avoid-specifying-redundant-roles a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x3-2-avoid-specifying-redundant-roles" ;
+    rdfs:label "clause x3-2-avoid-specifying-redundant-roles"@en .
+
+aam:Rule-side-effects a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "side-effects" ;
+    rdfs:label "clause side-effects"@en .
+
+aam:Rule-x3-4-adhere-to-the-rules-of-aria a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x3-4-adhere-to-the-rules-of-aria" ;
+    rdfs:label "clause x3-4-adhere-to-the-rules-of-aria"@en .
+
+aam:Rule-x3-5-adhere-to-the-rules-of-html a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x3-5-adhere-to-the-rules-of-html" ;
+    rdfs:label "clause x3-5-adhere-to-the-rules-of-html"@en .
+
+aam:Rule-docconformance a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "docconformance" ;
+    rdfs:label "clause docconformance"@en .
+
+aam:Rule-docconformance-naming a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "docconformance-naming" ;
+    rdfs:label "clause docconformance-naming"@en .
+
+aam:Rule-docconformance-attr a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "docconformance-attr" ;
+    rdfs:label "clause docconformance-attr"@en .
+
+aam:Rule-docconformance-deprecated a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "docconformance-deprecated" ;
+    rdfs:label "clause docconformance-deprecated"@en .
+
+aam:Rule-x4-3-1-deprecated-aria-roles a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x4-3-1-deprecated-aria-roles" ;
+    rdfs:label "clause x4-3-1-deprecated-aria-roles"@en .
+
+aam:Rule-x4-3-2-deprecated-dpub-aria-roles a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x4-3-2-deprecated-dpub-aria-roles" ;
+    rdfs:label "clause x4-3-2-deprecated-dpub-aria-roles"@en .
+
+aam:Rule-x4-3-3-deprecated-aria-attributes a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x4-3-3-deprecated-aria-attributes" ;
+    rdfs:label "clause x4-3-3-deprecated-aria-attributes"@en .
+
+aam:Rule-case-sensitivity a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "case-sensitivity" ;
+    rdfs:label "clause case-sensitivity"@en .
+
+aam:Rule-x5-allowed-descendants-of-aria-roles a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x5-allowed-descendants-of-aria-roles" ;
+    rdfs:label "clause x5-allowed-descendants-of-aria-roles"@en .
+
+aam:Rule-x6-1-conformance-checking-requirements a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x6-1-conformance-checking-requirements" ;
+    rdfs:label "clause x6-1-conformance-checking-requirements"@en .
+
+aam:Rule-x7-privacy-and-security-considerations a aam:HtmlAriaConstraint ;
+    cov:clauseNumber "x7-privacy-and-security-considerations" ;
+    rdfs:label "clause x7-privacy-and-security-considerations"@en .
+
+aam:Rule-x1-1-history-and-purpose a aam:SvgMappingRule ;
+    cov:clauseNumber "x1-1-history-and-purpose" ;
+    rdfs:label "clause x1-1-history-and-purpose"@en .
+
+aam:Rule-x1-2-relationship-to-other-specifications a aam:SvgMappingRule ;
+    cov:clauseNumber "x1-2-relationship-to-other-specifications" ;
+    rdfs:label "clause x1-2-relationship-to-other-specifications"@en .
+
+aam:Rule-x1-3-accessibility-apis a aam:SvgMappingRule ;
+    cov:clauseNumber "x1-3-accessibility-apis" ;
+    rdfs:label "clause x1-3-accessibility-apis"@en .
+
+aam:Rule-x1-4-the-accessibility-tree-and-the-dom-tree a aam:SvgMappingRule ;
+    cov:clauseNumber "x1-4-the-accessibility-tree-and-the-dom-tree" ;
+    rdfs:label "clause x1-4-the-accessibility-tree-and-the-dom-tree"@en .
+
+aam:Rule-x2-1-normative-user-agent-implementation-requirements-for-svg a aam:SvgMappingRule ;
+    cov:clauseNumber "x2-1-normative-user-agent-implementation-requirements-for-svg" ;
+    rdfs:label "clause x2-1-normative-user-agent-implementation-requirements-for-svg"@en .
+
+aam:Rule-x3-supporting-keyboard-navigation a aam:SvgMappingRule ;
+    cov:clauseNumber "x3-supporting-keyboard-navigation" ;
+    rdfs:label "clause x3-supporting-keyboard-navigation"@en .
+
+aam:Rule-svg-aam-1-0-x4-1-general-rules-for-exposing-wai-aria-semantics a aam:SvgMappingRule ;
+    cov:clauseNumber "svg-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics" ;
+    rdfs:label "clause svg-aam-1.0#x4-1-general-rules-for-exposing-wai-aria-semantics"@en .
+
+aam:Rule-x4-1-1-excluding-elements-from-the-accessibility-tree a aam:SvgMappingRule ;
+    cov:clauseNumber "x4-1-1-excluding-elements-from-the-accessibility-tree" ;
+    rdfs:label "clause x4-1-1-excluding-elements-from-the-accessibility-tree"@en .
+
+aam:Rule-x4-1-2-including-elements-in-the-accessibility-tree a aam:SvgMappingRule ;
+    cov:clauseNumber "x4-1-2-including-elements-in-the-accessibility-tree" ;
+    rdfs:label "clause x4-1-2-including-elements-in-the-accessibility-tree"@en .
+
+aam:Rule-x4-2-conflicts-between-native-markup-semantics-and-wai-aria a aam:ConflictRule ;
+    cov:clauseNumber "x4-2-conflicts-between-native-markup-semantics-and-wai-aria" ;
+    rdfs:label "clause x4-2-conflicts-between-native-markup-semantics-and-wai-aria"@en .
+
+aam:Rule-x4-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties a aam:StatePropertyMapping ;
+    cov:clauseNumber "x4-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties" ;
+    rdfs:label "clause x4-3-exposing-attributes-that-do-not-directly-map-to-accessibility-api-properties"@en .
+
+aam:Rule-x5-1-general-rules a aam:SvgMappingRule ;
+    cov:clauseNumber "x5-1-general-rules" ;
+    rdfs:label "clause x5-1-general-rules"@en .
+
+aam:Rule-role-map-a a aam:RoleMapping ;
+    cov:clauseNumber "role-map-a" ;
+    rdfs:label "clause role-map-a"@en .
+
+aam:Rule-role-map-animate a aam:RoleMapping ;
+    cov:clauseNumber "role-map-animate" ;
+    rdfs:label "clause role-map-animate"@en .
+
+aam:Rule-role-map-animatemotion a aam:RoleMapping ;
+    cov:clauseNumber "role-map-animatemotion" ;
+    rdfs:label "clause role-map-animatemotion"@en .
+
+aam:Rule-role-map-animatetransform a aam:RoleMapping ;
+    cov:clauseNumber "role-map-animatetransform" ;
+    rdfs:label "clause role-map-animatetransform"@en .
+
+aam:Rule-role-map-circle a aam:RoleMapping ;
+    cov:clauseNumber "role-map-circle" ;
+    rdfs:label "clause role-map-circle"@en .
+
+aam:Rule-role-clippath a aam:SvgMappingRule ;
+    cov:clauseNumber "role-clippath" ;
+    rdfs:label "clause role-clippath"@en .
+
+aam:Rule-role-map-defs a aam:RoleMapping ;
+    cov:clauseNumber "role-map-defs" ;
+    rdfs:label "clause role-map-defs"@en .
+
+aam:Rule-role-map-desc a aam:RoleMapping ;
+    cov:clauseNumber "role-map-desc" ;
+    rdfs:label "clause role-map-desc"@en .
+
+aam:Rule-role-map-ellipse a aam:RoleMapping ;
+    cov:clauseNumber "role-map-ellipse" ;
+    rdfs:label "clause role-map-ellipse"@en .
+
+aam:Rule-role-map-feblend a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feblend" ;
+    rdfs:label "clause role-map-feblend"@en .
+
+aam:Rule-role-map-feColorMatrix a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feColorMatrix" ;
+    rdfs:label "clause role-map-feColorMatrix"@en .
+
+aam:Rule-role-map-feComponentTransfer a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feComponentTransfer" ;
+    rdfs:label "clause role-map-feComponentTransfer"@en .
+
+aam:Rule-role-map-feComposite a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feComposite" ;
+    rdfs:label "clause role-map-feComposite"@en .
+
+aam:Rule-role-map-feConvolveMatrix a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feConvolveMatrix" ;
+    rdfs:label "clause role-map-feConvolveMatrix"@en .
+
+aam:Rule-role-map-fediffuselighting a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fediffuselighting" ;
+    rdfs:label "clause role-map-fediffuselighting"@en .
+
+aam:Rule-role-map-fedisplacementmap a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fedisplacementmap" ;
+    rdfs:label "clause role-map-fedisplacementmap"@en .
+
+aam:Rule-role-map-fedistantlight a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fedistantlight" ;
+    rdfs:label "clause role-map-fedistantlight"@en .
+
+aam:Rule-role-map-fedropshadow a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fedropshadow" ;
+    rdfs:label "clause role-map-fedropshadow"@en .
+
+aam:Rule-role-map-feflood a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feflood" ;
+    rdfs:label "clause role-map-feflood"@en .
+
+aam:Rule-role-map-fefunca a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fefunca" ;
+    rdfs:label "clause role-map-fefunca"@en .
+
+aam:Rule-role-map-fefuncb a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fefuncb" ;
+    rdfs:label "clause role-map-fefuncb"@en .
+
+aam:Rule-role-map-fefuncg a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fefuncg" ;
+    rdfs:label "clause role-map-fefuncg"@en .
+
+aam:Rule-role-map-fefuncr a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fefuncr" ;
+    rdfs:label "clause role-map-fefuncr"@en .
+
+aam:Rule-role-map-fegaussianblur a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fegaussianblur" ;
+    rdfs:label "clause role-map-fegaussianblur"@en .
+
+aam:Rule-role-map-feimage a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feimage" ;
+    rdfs:label "clause role-map-feimage"@en .
+
+aam:Rule-role-map-femerge a aam:RoleMapping ;
+    cov:clauseNumber "role-map-femerge" ;
+    rdfs:label "clause role-map-femerge"@en .
+
+aam:Rule-role-map-femergeNode a aam:RoleMapping ;
+    cov:clauseNumber "role-map-femergeNode" ;
+    rdfs:label "clause role-map-femergeNode"@en .
+
+aam:Rule-role-map-femorphology a aam:RoleMapping ;
+    cov:clauseNumber "role-map-femorphology" ;
+    rdfs:label "clause role-map-femorphology"@en .
+
+aam:Rule-role-map-feoffset a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feoffset" ;
+    rdfs:label "clause role-map-feoffset"@en .
+
+aam:Rule-role-map-fepointlight a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fepointlight" ;
+    rdfs:label "clause role-map-fepointlight"@en .
+
+aam:Rule-role-map-fespecularlighting a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fespecularlighting" ;
+    rdfs:label "clause role-map-fespecularlighting"@en .
+
+aam:Rule-role-map-fespotlight a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fespotlight" ;
+    rdfs:label "clause role-map-fespotlight"@en .
+
+aam:Rule-role-map-fetile a aam:RoleMapping ;
+    cov:clauseNumber "role-map-fetile" ;
+    rdfs:label "clause role-map-fetile"@en .
+
+aam:Rule-role-map-feturbulence a aam:RoleMapping ;
+    cov:clauseNumber "role-map-feturbulence" ;
+    rdfs:label "clause role-map-feturbulence"@en .
+
+aam:Rule-role-map-filter a aam:RoleMapping ;
+    cov:clauseNumber "role-map-filter" ;
+    rdfs:label "clause role-map-filter"@en .
+
+aam:Rule-role-map-foreignobject a aam:RoleMapping ;
+    cov:clauseNumber "role-map-foreignobject" ;
+    rdfs:label "clause role-map-foreignobject"@en .
+
+aam:Rule-role-map-g a aam:RoleMapping ;
+    cov:clauseNumber "role-map-g" ;
+    rdfs:label "clause role-map-g"@en .
+
+aam:Rule-svg-aam-1-0-role-map-image a aam:RoleMapping ;
+    cov:clauseNumber "svg-aam-1.0#role-map-image" ;
+    rdfs:label "clause svg-aam-1.0#role-map-image"@en .
+
+aam:Rule-role-map-line a aam:RoleMapping ;
+    cov:clauseNumber "role-map-line" ;
+    rdfs:label "clause role-map-line"@en .
+
+aam:Rule-role-map-lineargradient a aam:RoleMapping ;
+    cov:clauseNumber "role-map-lineargradient" ;
+    rdfs:label "clause role-map-lineargradient"@en .
+
+aam:Rule-role-map-marker a aam:RoleMapping ;
+    cov:clauseNumber "role-map-marker" ;
+    rdfs:label "clause role-map-marker"@en .
+
+aam:Rule-role-map-mask a aam:RoleMapping ;
+    cov:clauseNumber "role-map-mask" ;
+    rdfs:label "clause role-map-mask"@en .
+
+aam:Rule-role-map-metadata a aam:RoleMapping ;
+    cov:clauseNumber "role-map-metadata" ;
+    rdfs:label "clause role-map-metadata"@en .
+
+aam:Rule-role-map-mpath a aam:RoleMapping ;
+    cov:clauseNumber "role-map-mpath" ;
+    rdfs:label "clause role-map-mpath"@en .
+
+aam:Rule-role-map-path a aam:RoleMapping ;
+    cov:clauseNumber "role-map-path" ;
+    rdfs:label "clause role-map-path"@en .
+
+aam:Rule-role-map-pattern a aam:RoleMapping ;
+    cov:clauseNumber "role-map-pattern" ;
+    rdfs:label "clause role-map-pattern"@en .
+
+aam:Rule-role-map-polygon a aam:RoleMapping ;
+    cov:clauseNumber "role-map-polygon" ;
+    rdfs:label "clause role-map-polygon"@en .
+
+aam:Rule-role-map-polyline a aam:RoleMapping ;
+    cov:clauseNumber "role-map-polyline" ;
+    rdfs:label "clause role-map-polyline"@en .
+
+aam:Rule-role-map-radialgradient a aam:RoleMapping ;
+    cov:clauseNumber "role-map-radialgradient" ;
+    rdfs:label "clause role-map-radialgradient"@en .
+
+aam:Rule-role-map-rect a aam:RoleMapping ;
+    cov:clauseNumber "role-map-rect" ;
+    rdfs:label "clause role-map-rect"@en .
+
+aam:Rule-role-map-script a aam:RoleMapping ;
+    cov:clauseNumber "role-map-script" ;
+    rdfs:label "clause role-map-script"@en .
+
+aam:Rule-role-map-set a aam:RoleMapping ;
+    cov:clauseNumber "role-map-set" ;
+    rdfs:label "clause role-map-set"@en .
+
+aam:Rule-role-map-stop a aam:RoleMapping ;
+    cov:clauseNumber "role-map-stop" ;
+    rdfs:label "clause role-map-stop"@en .
+
+aam:Rule-role-map-style a aam:RoleMapping ;
+    cov:clauseNumber "role-map-style" ;
+    rdfs:label "clause role-map-style"@en .
+
+aam:Rule-role-map-svg a aam:RoleMapping ;
+    cov:clauseNumber "role-map-svg" ;
+    rdfs:label "clause role-map-svg"@en .
+
+aam:Rule-svg-aam-1-0-role-map-switch a aam:RoleMapping ;
+    cov:clauseNumber "svg-aam-1.0#role-map-switch" ;
+    rdfs:label "clause svg-aam-1.0#role-map-switch"@en .
+
+aam:Rule-role-map-symbol a aam:RoleMapping ;
+    cov:clauseNumber "role-map-symbol" ;
+    rdfs:label "clause role-map-symbol"@en .
+
+aam:Rule-role-map-text a aam:RoleMapping ;
+    cov:clauseNumber "role-map-text" ;
+    rdfs:label "clause role-map-text"@en .
+
+aam:Rule-role-map-textpath a aam:RoleMapping ;
+    cov:clauseNumber "role-map-textpath" ;
+    rdfs:label "clause role-map-textpath"@en .
+
+aam:Rule-role-map-title a aam:RoleMapping ;
+    cov:clauseNumber "role-map-title" ;
+    rdfs:label "clause role-map-title"@en .
+
+aam:Rule-role-map-tspan a aam:RoleMapping ;
+    cov:clauseNumber "role-map-tspan" ;
+    rdfs:label "clause role-map-tspan"@en .
+
+aam:Rule-role-map-use a aam:RoleMapping ;
+    cov:clauseNumber "role-map-use" ;
+    rdfs:label "clause role-map-use"@en .
+
+aam:Rule-role-map-view a aam:RoleMapping ;
+    cov:clauseNumber "role-map-view" ;
+    rdfs:label "clause role-map-view"@en .
+
+aam:Rule-x6-state-and-property-mapping a aam:StatePropertyMapping ;
+    cov:clauseNumber "x6-state-and-property-mapping" ;
+    rdfs:label "clause x6-state-and-property-mapping"@en .
+
+aam:Rule-x7-1-name-and-description a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-1-name-and-description" ;
+    rdfs:label "clause x7-1-name-and-description"@en .
+
+aam:Rule-x7-2-widget-values a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-2-widget-values" ;
+    rdfs:label "clause x7-2-widget-values"@en .
+
+aam:Rule-x7-3-relations a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-3-relations" ;
+    rdfs:label "clause x7-3-relations"@en .
+
+aam:Rule-x7-4-group-position a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-4-group-position" ;
+    rdfs:label "clause x7-4-group-position"@en .
+
+aam:Rule-x7-5-use-element-shadow-trees a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-5-use-element-shadow-trees" ;
+    rdfs:label "clause x7-5-use-element-shadow-trees"@en .
+
+aam:Rule-x7-6-svg-views a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-6-svg-views" ;
+    rdfs:label "clause x7-6-svg-views"@en .
+
+aam:Rule-x7-7-declarative-animation a aam:SvgMappingRule ;
+    cov:clauseNumber "x7-7-declarative-animation" ;
+    rdfs:label "clause x7-7-declarative-animation"@en .
+
+aam:Rule-x8-actions a aam:SvgMappingRule ;
+    cov:clauseNumber "x8-actions" ;
+    rdfs:label "clause x8-actions"@en .
+
+aam:Rule-x9-events a aam:EventRule ;
+    cov:clauseNumber "x9-events" ;
+    rdfs:label "clause x9-events"@en .
+
+aam:Rule-x10-special-document-handling-procedures a aam:SvgMappingRule ;
+    cov:clauseNumber "x10-special-document-handling-procedures" ;
+    rdfs:label "clause x10-special-document-handling-procedures"@en .
+
+aam:Rule-x11-security-and-privacy-considerations a aam:SvgMappingRule ;
+    cov:clauseNumber "x11-security-and-privacy-considerations" ;
+    rdfs:label "clause x11-security-and-privacy-considerations"@en .
+
+aam:Rule-a-2-issue-summary a aam:SvgMappingRule ;
+    cov:clauseNumber "a-2-issue-summary" ;
+    rdfs:label "clause a-2-issue-summary"@en .
+

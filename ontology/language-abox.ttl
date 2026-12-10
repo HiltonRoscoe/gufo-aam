@@ -1,0 +1,77 @@
+@prefix aam: <https://hiltonroscoe.com/ns/gufo/aam#> .
+@prefix cov: <https://hiltonroscoe.com/ns/gufo/coverage#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/aam#language-abox> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/aam#> ;
+    dc:title "gUFO-Accessibility API Mappings language examples"@en ;
+    rdfs:comment "Positive examples for the language module. The two core editions are different individuals."@en .
+
+cov:clauseNumber a owl:AnnotationProperty .
+
+aam:coreMappingLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "core mapping language"@en .
+
+aam:accnameLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "accessible name language"@en .
+
+aam:htmlMappingLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "HTML mapping language"@en .
+
+aam:svgMappingLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "SVG mapping language"@en .
+
+aam:graphicsMappingLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "graphics mapping language"@en .
+
+aam:dpubLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "digital publishing role language"@en .
+
+aam:htmlAriaLanguage a aam:AccessibilityMappingLanguage ;
+    rdfs:label "ARIA in HTML language"@en .
+
+aam:coreAam12 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "Core Accessibility API Mappings 1.2"@en ;
+    markup:defines aam:coreMappingLanguage ;
+    owl:differentFrom aam:coreAam11 .
+
+aam:coreAam11 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "Core Accessibility API Mappings 1.1"@en ;
+    markup:defines aam:coreMappingLanguage ;
+    owl:differentFrom aam:coreAam12 .
+
+aam:accname12 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "Accessible Name and Description Computation 1.2"@en ;
+    markup:defines aam:accnameLanguage ;
+    owl:differentFrom aam:accname11 .
+
+aam:accname11 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "Accessible Name and Description Computation 1.1"@en ;
+    markup:defines aam:accnameLanguage ;
+    owl:differentFrom aam:accname12 .
+
+aam:htmlAam10 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "HTML Accessibility API Mappings 1.0"@en ;
+    markup:defines aam:htmlMappingLanguage .
+
+aam:svgAam10 a markup:NormativePublication , markup:HostSpecification ;
+    rdfs:label "SVG Accessibility API Mappings 1.0"@en ;
+    markup:defines aam:svgMappingLanguage .
+
+aam:graphicsAam10 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "Graphics Accessibility API Mappings 1.0"@en ;
+    markup:defines aam:graphicsMappingLanguage .
+
+aam:dpubAria11 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "Digital Publishing WAI-ARIA Module 1.1"@en ;
+    markup:defines aam:dpubLanguage .
+
+aam:htmlAria10 a markup:Recommendation , markup:HostSpecification ;
+    rdfs:label "ARIA in HTML"@en ;
+    markup:defines aam:htmlAriaLanguage .
+
+aam:sampleAgent a aam:ConformingUserAgent ;
+    rdfs:label "sample conforming user agent"@en .
